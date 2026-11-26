@@ -1,5 +1,6 @@
-/* Accueil : portrait qui sort du noir, orienteur, quatre accompagnements, méthode, formules, Mélanie,
-   méthodes signées, avis, appel final. */
+/* Accueil v2, huit sections : portrait qui sort du noir, orienteur en deux questions (trajectoire d'or),
+   trois accompagnements, Mélanie, avis, comment ça se passe (trois temps et trois formules), méthodes et
+   certificats, appel final. Fonds en blocs : noir · ivoire, ivoire · noir, noir · ivoire · noir, noir. */
 import { html, brut } from '../../outils/gabarit.mjs';
 import { titre, surtitre, etoiles, fin } from '../gabarits/blocs.mjs';
 
@@ -9,7 +10,11 @@ const sigle = (m) => html`<span class="sigle-lettres">${[...m.sigle].map((ch, i)
 
 export default (c) => {
   const o = c.donnees.offre;
-  const seanceLien = (s) => c.url('seance', 'demande', `seance=${s.seance}&sujet=${encodeURIComponent(s.sujet)}`);
+  const k = c.site.contact;
+  const donneesOrienteur = {
+    situations: o.situations.map((s) => ({ cle: s.cle, libelle: s.libelle, titre: s.titre, detail: s.detail, lien: c.url('seance', 'demande', `seance=${s.seance}&sujet=${encodeURIComponent(s.sujet)}`), voir: c.url(s.page, s.ancre) })),
+    formules: o.formules.map((f) => ({ cle: f.cle, titre: f.titre, court: f.court })),
+  };
   return html`
 <section class="oa ecran" id="debut">
   <div class="oa-portrait" data-iris-centre data-effet="halo" data-souris data-grille="manipuler">
@@ -35,39 +40,93 @@ export default (c) => {
       ${surtitre(c, 'accueil.orienteurSurtitre')}
       ${titre(c, 'accueil.orienteur')}
       <p class="orienteur-texte">${c.t('accueil.orienteurTexte')}</p>
-      <ul class="orienteur-liste" data-anime="cascade" aria-label="${c.s('accueil.orienteurListe')}">${o.situations.map((s, i) => html`<li><button type="button" class="orienteur-choix" data-situation="${s.cle}" aria-pressed="${i === 0 ? 'true' : 'false'}" aria-controls="orienteur-fiche">${s.libelle}</button></li>`)}</ul>
+      <div class="orienteur-question" role="group" aria-labelledby="oq1">
+        <p class="orienteur-q" id="oq1"><span class="orienteur-qn" aria-hidden="true">1</span>${c.t('accueil.orienteurQ1')}</p>
+        <ul class="orienteur-liste orienteur-liste--situations" data-anime="cascade">${o.situations.map((s) => html`<li><button type="button" class="orienteur-choix" data-situation="${s.cle}" aria-pressed="false" aria-controls="orienteur-fiche">${s.libelle}</button></li>`)}</ul>
+      </div>
+      <div class="orienteur-question" role="group" aria-labelledby="oq2">
+        <p class="orienteur-q" id="oq2"><span class="orienteur-qn" aria-hidden="true">2</span>${c.t('accueil.orienteurQ2')}</p>
+        <ul class="orienteur-liste orienteur-liste--formules">${o.formules.map((f) => html`<li><button type="button" class="orienteur-choix" data-formule="${f.cle}" aria-pressed="false" aria-controls="orienteur-fiche">${f.choix}</button></li>`)}</ul>
+      </div>
     </div>
-    <div class="orienteur-fiche" id="orienteur-fiche" aria-live="polite" data-visuel data-effet="orienteur">
-      ${o.situations.map((s, i) => html`<article class="fiche" data-fiche="${s.cle}"${i === 0 ? '' : brut(' hidden')}>
-        <p class="fiche-pour">${c.t('accueil.orienteurPour')} · <span>${s.libelle}</span></p>
-        <h3 class="fiche-titre">${s.titre}</h3>
-        <p class="fiche-detail">${s.detail}</p>
-        <p class="fiche-pole">${c.t('accueil.orienteurPole')} ${s.pole}</p>
-        <p class="fiche-actions">
-          <a class="bouton" href="${seanceLien(s)}" data-libelle="${c.libelle('seance')}">${s.seance === 'diagnostic' ? c.t('accueil.orienteurSeanceDiag') : c.t('accueil.orienteurSeancePoint')}</a>
-          ${c.lien(s.page, { ancre: s.ancre, classe: 'lien-fleche', texte: c.t('accueil.orienteurVoir') })}
-        </p>
-      </article>`)}
-      <span class="fiche-anneau" aria-hidden="true"></span>
+    <div class="orienteur-fiche" id="orienteur-fiche" data-visuel data-effet="orienteur" data-etape="0">
+      <div class="trajectoire" aria-hidden="true">
+        <svg viewBox="0 0 600 110">
+          <path class="traj-fond" d="M30 84 C 150 84, 190 30, 300 30 S 470 86, 570 44"/>
+          <path class="traj-or" d="M30 84 C 150 84, 190 30, 300 30 S 470 86, 570 44" pathLength="100" stroke-dasharray="100 100" stroke-dashoffset="100"/>
+          <circle class="traj-n traj-n1" cx="30" cy="84" r="8"/>
+          <circle class="traj-n traj-n2" cx="300" cy="30" r="8"/>
+          <circle class="traj-n traj-n3" cx="570" cy="44" r="10"/>
+        </svg>
+        <ol class="traj-etiquettes"><li>${c.t('accueil.orienteurVous')}</li><li data-ref="etiquette-formule">${c.t('accueil.orienteurFormule')}</li><li>${c.t('accueil.orienteurSeance')}</li></ol>
+      </div>
+      <div class="fiche" aria-live="polite">
+        <p class="fiche-pour" data-ref="pour">${c.t('accueil.orienteurSurtitre')}</p>
+        <h3 class="fiche-titre" data-ref="titre">${c.t('accueil.orienteurAttente')}</h3>
+        <p class="fiche-detail" data-ref="detail">${c.t('accueil.orienteurAttenteTexte')}</p>
+        <p class="fiche-formule" data-ref="formule" hidden></p>
+        <p class="fiche-actions"><a class="bouton" data-ref="lien" href="${c.url('seance', 'demande')}" data-libelle="${c.libelle('seance')}">${c.t('accueil.orienteurReserver')}</a> <a class="lien-fleche fiche-voir" data-ref="voir" href="${c.url('carriere')}" data-libelle="${c.libelle('carriere')}" hidden>${c.t('accueil.orienteurVoir')}</a></p>
+        <p class="fiche-ensuite">${c.t('accueil.orienteurEnsuite')}</p>
+        <span hidden data-ref="texte-etape2">${c.t('accueil.orienteurEtape2')}</span>
+      </div>
     </div>
   </div>
+  <script type="application/json" id="orienteur-donnees">${brut(JSON.stringify(donneesOrienteur).replace(/</g, '\\u003c'))}</script>
 </section>
 
-<section class="poles" id="accompagnements">
+<section class="clair poles suite" id="accompagnements">
   <div class="conteneur">
     ${surtitre(c, 'accueil.polesSurtitre')}
-    ${titre(c, 'accueil.poles', { classe: 'titre-large' })}
+    ${titre(c, 'accueil.poles', { apres: false })}
   </div>
-  <div class="poles-piste" tabindex="0" role="region" aria-label="${c.s('accueil.polesSurtitre')}">
+  <div class="poles-piste" tabindex="0" role="region" aria-label="${c.s('accueil.polesSurtitre')}" data-piste>
     ${o.poles.map((p, i) => html`<article class="pole" data-fx="vitesse" data-fx-force="2" style="--i:${i}">
-      ${c.media({ nom: p.image, alt: p.alt, cadrage: p.cadrage, classe: 'pole-media', ratio: '4 / 5', sizes: '(max-width: 760px) 78vw, 24vw', attrs: 'data-fx="zoom"' })}
+      ${c.media({ nom: p.image, alt: p.alt, cadrage: p.cadrage, classe: 'pole-media', ratio: '4 / 5', sizes: '(max-width: 760px) 80vw, 31vw', attrs: 'data-fx="zoom"' })}
       <div class="pole-texte">
         <h3 class="pole-titre">${p.titre}</h3>
         <p class="pole-mots">${p.mots}</p>
         <p>${p.texte}</p>
-        ${c.lien(p.page, { ancre: p.ancre, classe: 'lien-fleche', texte: html`${c.t('accueil.polesVoir')}<span class="visuellement-cache"> : ${p.titre}</span>` })}
+        ${c.lien(p.page, { ancre: p.ancre, classe: 'lien-fleche', texte: c.t('accueil.polesVoir'), attrs: `aria-label="${c.s('accueil.polesVoir')} : ${p.titre}"` })}
       </div>
     </article>`)}
+  </div>
+  <p class="poles-points" aria-hidden="true" data-points>${o.poles.map((_, i) => html`<span${i === 0 ? brut(' class="actif"') : ''}></span>`)}</p>
+</section>
+
+<section class="melanie" id="melanie">
+  <div class="conteneur melanie-grille">
+    ${c.media({ nom: 'portrait-sourire', alt: c.s('accueil.altMelanie'), cadrage: '46% 32%', classe: 'melanie-media', ratio: '4 / 5', sizes: '(max-width: 900px) 100vw, 40vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
+    <div class="melanie-texte">
+      ${surtitre(c, 'accueil.melanieSurtitre')}
+      ${titre(c, 'accueil.melanie', { apres: false, classe: 'titre-large', accent: true })}
+      <blockquote class="melanie-citation"><p>${c.t('accueil.melanieCitation')}</p></blockquote>
+      <ul class="roles" data-effet="roles" aria-label="${c.s('accueil.melanieRolesLabel')}">
+        <li>${c.t('accueil.melanieRole')}</li><li>${c.t('accueil.melanieRole2')}</li><li>${c.t('accueil.melanieRole3')}</li>
+      </ul>
+      <p>${c.t('accueil.melanieTexte1')}</p>
+      <p>${c.t('accueil.melanieTexte2')}</p>
+      <dl class="chiffres">
+        <div><dt><span data-compteur="10">10</span>+</dt><dd>${c.t('accueil.chiffre1')}</dd></div>
+        <div><dt><span data-compteur="13">13</span></dt><dd>${c.t('accueil.chiffre2')}</dd></div>
+        <div><dt><span data-compteur="1000">1 000</span>+</dt><dd>${c.t('accueil.chiffre3')}</dd></div>
+        <div><dt><span data-compteur="30">30</span>+</dt><dd>${c.t('accueil.chiffre4')}</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="avis suite" id="avis">
+  <div class="conteneur avis-grille">
+    <div class="avis-tete">
+      ${surtitre(c, 'accueil.avisSurtitre')}
+      ${titre(c, 'accueil.avis')}
+      <div class="avis-note" data-effet="etoiles" data-visuel>${etoiles()}<p><strong>${c.t('commun.avisNote')}</strong> · ${c.t('commun.avisGoogle')}</p></div>
+      <p><a class="lien-fleche" href="${o.avisLien}" target="_blank" rel="noopener">${c.t('commun.avisLien')}<span class="visuellement-cache"> ${c.s('commun.nouvelOnglet')}</span></a></p>
+    </div>
+    <div class="avis-liste">${o.avis.map((a, i) => html`<figure class="citation${i === 0 ? ' citation--grande' : ''}">
+      <blockquote><p data-anime="mots">${a.texte}</p></blockquote>
+      <figcaption>${a.nom}</figcaption>
+    </figure>`)}</div>
   </div>
 </section>
 
@@ -79,58 +138,29 @@ export default (c) => {
       <p>${c.t('accueil.etapesTexte')}</p>
     </div>
     <div class="etapes-corps">
-    <div class="etapes-fil" data-effet="etapes" data-visuel aria-hidden="true"><span class="etapes-trait"></span><span class="etapes-point"></span></div>
-    <ol class="etapes-liste">${o.etapes.map((e) => html`<li class="etape">
-      <span class="etape-n" aria-hidden="true">${e.n}</span>
-      <h3>${e.titre}${e.offert ? html` <span class="pastille-or">${e.offert}</span>` : ''}</h3>
-      <p>${e.texte}</p>
-    </li>`)}</ol>
+      <div class="etapes-fil" data-effet="etapes" data-visuel aria-hidden="true"><span class="etapes-trait"></span><span class="etapes-point"></span></div>
+      <ol class="etapes-liste">${o.etapes.map((e) => html`<li class="etape">
+        <span class="etape-n" aria-hidden="true">${e.n}</span>
+        <h3>${e.titre}</h3>
+        <p class="etape-duree">${e.duree}</p>
+        <p>${e.texte}</p>
+      </li>`)}</ol>
     </div>
-  </div>
-</section>
-
-<section class="formules" id="formules">
-  <div class="conteneur">
-    <div class="formules-tete">
-      ${surtitre(c, 'accueil.formulesSurtitre')}
-      ${titre(c, 'accueil.formules', { apres: false })}
-      <p>${c.t('accueil.formulesTexte')}</p>
+    <div class="formules-bloc" id="formules">
+      <h3 class="formules-titre">${c.t('accueil.formulesTitre')}</h3>
+      <ul class="formules-liste" data-effet="formules" data-visuel tabindex="0" aria-label="${c.s('accueil.formulesTitre')}">${o.formules.map((f) => html`<li class="formule formule--${f.cle}">
+        <div class="formule-scene" aria-hidden="true">${Array.from({ length: f.points }, (_, i) => html`<span class="formule-point${f.cle === 'main' && i === 1 ? ' formule-point--melanie' : ''}" style="--i:${i}"></span>`)}</div>
+        <p class="formule-qui">${f.qui}</p>
+        <h4>${f.titre}</h4>
+        <p class="formule-sous">${f.sous}</p>
+        <p>${f.texte}</p>
+      </li>`)}</ul>
     </div>
-    <ul class="formules-liste" data-effet="formules" data-visuel>${o.formules.map((f) => html`<li class="formule formule--${f.cle}">
-      <div class="formule-scene" aria-hidden="true">${Array.from({ length: f.points }, (_, i) => html`<span class="formule-point" style="--i:${i}"></span>`)}</div>
-      <h3>${f.titre}</h3>
-      <p class="formule-sous">${f.sous}</p>
-      <p>${f.texte}</p>
-    </li>`)}</ul>
-  </div>
-</section>
-
-<section class="clair melanie" id="melanie">
-  <div class="conteneur melanie-grille">
-    ${c.media({ nom: 'portrait-sourire', alt: c.s('accueil.altMelanie'), cadrage: '46% 32%', classe: 'melanie-media', ratio: '4 / 5', sizes: '(max-width: 760px) 100vw, 40vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
-    <div class="melanie-texte">
-      ${surtitre(c, 'accueil.melanieSurtitre')}
-      ${titre(c, 'accueil.melanie', { apres: false, classe: 'titre-large' })}
-      <ul class="roles" data-effet="roles" aria-label="${c.s('accueil.melanieRolesLabel')}">
-        <li>${c.t('accueil.melanieRole')}</li><li>${c.t('accueil.melanieRole2')}</li><li>${c.t('accueil.melanieRole3')}</li>
-      </ul>
-      <p>${c.t('accueil.melanieTexte1')}</p>
-      <p>${c.t('accueil.melanieTexte2')}</p>
-      <dl class="chiffres-or">
-        <div><dt><span data-compteur="10">10</span>+</dt><dd>${c.t('accueil.chiffre1')}</dd></div>
-        <div><dt><span data-compteur="13">13</span></dt><dd>${c.t('accueil.chiffre2')}</dd></div>
-        <div><dt><span data-compteur="1000">1 000</span>+</dt><dd>${c.t('accueil.chiffre3')}</dd></div>
-        <div><dt><span data-compteur="30">30</span>+</dt><dd>${c.t('accueil.chiffre4')}</dd></div>
-      </dl>
+    <div class="budget">
+      <p class="budget-titre">${c.t('accueil.budgetTitre')}</p>
+      <p class="budget-texte">${c.t('accueil.budgetTexte')}</p>
+      ${c.lien('seance', { ancre: 'demande', classe: 'lien-fleche', texte: c.t('accueil.budgetAction') })}
     </div>
-  </div>
-  <div class="conteneur diplomes" id="diplomes">
-    <h3 class="diplomes-titre">${c.t('accueil.diplomesTitre')}</h3>
-    <p class="diplomes-aide"><span class="aide-toucher">${c.t('accueil.diplomesAide')}</span><span class="aide-souris">${c.t('accueil.diplomesAideSouris')}</span></p>
-    <ul class="diplomes-liste" data-anime="cascade">${o.diplomes.map((d, i) => html`<li><button type="button" class="diplome" data-visionneuse="${i}" aria-haspopup="dialog">
-      ${c.media({ nom: d.image, alt: '', ratio: '10 / 7', classe: 'diplome-media', sizes: '(max-width: 760px) 44vw, 220px' })}
-      <span class="diplome-titre">${d.titre}</span><span class="diplome-detail">${d.detail}</span>
-    </button></li>`)}</ul>
   </div>
 </section>
 
@@ -138,31 +168,31 @@ export default (c) => {
   <div class="conteneur">
     <div class="methodes-tete">
       ${surtitre(c, 'accueil.methodesSurtitre')}
-      ${titre(c, 'accueil.methodes')}
+      ${titre(c, 'accueil.methodes', { apres: false })}
       <p>${c.t('accueil.methodesTexte')}</p>
     </div>
-    <ul class="sigles" data-effet="sigles" data-visuel>${o.methodes.map((m) => html`<li class="sigle">
+    <ul class="sigles" data-effet="sigles" data-visuel>${o.methodes.filter((m) => m.grand).map((m) => html`<li class="sigle">
       <p class="sigle-nom" aria-label="${m.sigle}${m.marque}">${sigle(m)}<sup aria-hidden="true">${m.marque}</sup></p>
       <p class="sigle-sert">${m.sert}</p>
     </li>`)}</ul>
-    <div class="approches">
-      <h3>${c.t('accueil.approchesTitre')}</h3>
-      <ul data-anime="cascade">${o.approches.map((a) => html`<li>${a}</li>`)}</ul>
+    <div class="methodes-bas">
+      <div class="sigles-autres">
+        <h3>${c.t('accueil.methodesAutres')}</h3>
+        <ul>${o.methodes.filter((m) => !m.grand).map((m) => html`<li><span class="sa-nom">${m.sigle}${m.marque}</span><span class="sa-sert">${m.sert}</span></li>`)}</ul>
+      </div>
+      <div class="approches">
+        <h3>${c.t('accueil.approchesTitre')}</h3>
+        <p>${o.approches.join(' · ')}</p>
+      </div>
     </div>
-  </div>
-</section>
-
-<section class="clair avis" id="avis">
-  <div class="conteneur avis-grille">
-    <div class="avis-tete">
-      ${surtitre(c, 'accueil.avisSurtitre')}
-      ${titre(c, 'accueil.avis')}
-      <div class="avis-note" data-effet="etoiles" data-visuel>${etoiles()}<p><strong>${c.t('commun.avisNote')}</strong> · ${c.t('commun.avisGoogle')}</p></div>
+    <div class="diplomes" id="diplomes">
+      <h3 class="diplomes-titre">${c.t('accueil.diplomesTitre')}</h3>
+      <p class="diplomes-aide"><span class="aide-toucher">${c.t('accueil.diplomesAide')}</span><span class="aide-souris">${c.t('accueil.diplomesAideSouris')}</span></p>
+      <ul class="diplomes-liste" data-effet="diplomes">${o.diplomes.map((d, i) => html`<li style="--i:${i}"><button type="button" class="diplome" data-visionneuse="${i}" aria-haspopup="dialog">
+        ${c.media({ nom: d.image, alt: '', ratio: '10 / 7', classe: 'diplome-media', sizes: '(max-width: 760px) 44vw, 220px' })}
+        <span class="diplome-titre">${d.titre}</span><span class="diplome-detail">${d.detail}</span>
+      </button></li>`)}</ul>
     </div>
-    <div class="avis-liste">${o.avis.map((a) => html`<figure class="citation">
-      <blockquote><p data-anime="mots">${a.texte}</p></blockquote>
-      <figcaption>${a.nom}</figcaption>
-    </figure>`)}</div>
   </div>
 </section>
 

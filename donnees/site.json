@@ -2,7 +2,7 @@
   "nom": "Mélanie Neumann",
   "adresse": "https://melanie-neumann-maquette.vercel.app",
   "siteActuel": "www.melanie-neumann.fr",
-  "version": 1,
+  "version": 2,
   "langues": [
     "fr"
   ],
@@ -41,5 +41,13 @@
     "/assets/fonts/manrope-latin-400-normal.woff2"
   ],
   "imagePartage": "portrait-carnet-1280.webp",
-  "curseur": true
+  "curseur": true,
+  "navigationAncres": [
+    {
+      "apres": "carriere",
+      "page": "carriere",
+      "ancre": "bilans",
+      "texte": "commun.navBilans"
+    }
+  ]
 }

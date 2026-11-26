@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1" data-curseur>
+<html lang="fr" data-v="2" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -36,14 +36,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <link rel="preload" href="/assets/fonts/dm-serif-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/dm-serif-display-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/manrope-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#0E0C0A">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -74,9 +74,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="entete-nom"><span>Mélanie Neumann</span><small>Carrière &amp; Bien-être</small></span>
     </a>
     <nav data-nav aria-label="Navigation principale">
-      <ul><li><a href="/carriere" data-libelle="Carrière &amp; talents">Carrière &amp; talents</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/bien-etre" data-libelle="Bien-être" aria-current="page">Bien-être</a></li></ul>
+      <ul><li><a href="/carriere" data-libelle="Carrière &amp; talents">Carrière &amp; talents</a></li><li><a href="/carriere#bilans" data-libelle="Carrière &amp; talents">Bilans</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/bien-etre" data-libelle="Bien-être" aria-current="page">Bien-être</a></li></ul>
     </nav>
     <div class="entete-actions">
+      <a class="entete-tel" href="tel:+33623155532" aria-label="Appeler 06 23 15 55 32">06 23 15 55 32</a>
       <a class="bouton entete-action" href="/seance#demande" data-libelle="Séance offerte">Séance offerte</a>
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
       <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
@@ -101,7 +102,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <span id="menu-ferme" aria-hidden="true"></span>
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
-  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/carriere" class="menu-lien" data-libelle="Carrière &amp; talents">Carrière &amp; talents</a></li><li style="--i:2"><a href="/entreprises" class="menu-lien" data-libelle="Entreprises">Entreprises</a></li><li style="--i:3"><a href="/bien-etre" class="menu-lien" data-libelle="Bien-être" aria-current="page">Bien-être</a></li><li style="--i:4"><a href="/seance" class="menu-lien" data-libelle="Séance offerte">Séance offerte</a></li></ul>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/carriere" class="menu-lien" data-libelle="Carrière &amp; talents">Carrière &amp; talents</a></li><li style="--i:2"><a href="/carriere#bilans" class="menu-lien" data-libelle="Carrière &amp; talents">Bilans</a></li><li style="--i:3"><a href="/entreprises" class="menu-lien" data-libelle="Entreprises">Entreprises</a></li><li style="--i:4"><a href="/bien-etre" class="menu-lien" data-libelle="Bien-être" aria-current="page">Bien-être</a></li><li style="--i:5"><a href="/seance" class="menu-lien" data-libelle="Séance offerte">Séance offerte</a></li></ul>
   <p class="menu-actions"><a class="bouton" href="/seance#demande" data-libelle="Séance offerte">Réserver ma séance offerte</a> <a class="bouton bouton--contour" href="tel:+33623155532">Appeler 06 23 15 55 32</a></p>
 </div>
 <main id="contenu" tabindex="-1">
@@ -115,41 +116,72 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p class="surtitre masque-ecran-tres-bas" data-ouv>Développement personnel · gestion du stress · QVT</p>
     <h1 class="po-titre"><span class="po-l"><span class="po-li">Retrouver</span></span><span class="po-l"><span class="po-li">son <em>équilibre</em></span></span></h1>
     <p class="po-intro masque-ecran-bas" data-ouv>Mieux se connaître, préserver son énergie, apprivoiser son stress, concilier vie professionnelle et vie familiale : pour les particuliers et pour les entreprises.</p>
-    <p class="po-actions" data-ouv><a href="/seance?seance=point-carriere#demande" class="bouton" data-libelle="Séance offerte" data-action-principale data-survol="magnetique">Réserver ma séance offerte</a></p>
+    <p class="po-actions" data-ouv><a href="/seance?seance=bien-etre#demande" class="bouton" data-libelle="Séance offerte" data-action-principale data-survol="magnetique">Réserver ma séance offerte</a></p>
     <p class="po-info" data-info-cle data-ouv><span class="point-or" aria-hidden="true"></span>1 h offerte · au cabinet ou en visio</p>
   </div>
 </section>
-<section class="clair questions" id="questions">
+<section class="clair questions" id="questions" data-questions>
   <div class="conteneur q-grille">
-    <div>
+    <div class="q-tete">
       <p class="surtitre ">Les questions qu’on se pose</p>
-      <h2 class="titre-section " data-anime="lignes">Vous vous <span class="colle"><em>reconnaissez</em> ?</span></h2>
+      <h2 class="titre-section " data-anime="lignes">Vous vous <span class="colle">reconnaissez ?</span></h2>
+      <p class="q-texte">Cochez celles qui vous parlent : elles seront reprises dans votre demande.</p>
+      <p class="q-compte" aria-live="polite" data-q-compte data-zero="Aucune question cochée pour l’instant." data-un="1 question vous parle." data-plusieurs="{n} questions vous parlent.">Aucune question cochée pour l’instant.</p>
+      <p><a class="bouton" href="/seance?seance=bien-etre&amp;sujet=Bien-%C3%AAtre#demande" data-libelle="Séance offerte" data-q-lien>En parler en séance offerte</a></p>
     </div>
-    <ul class="q-liste" data-anime="cascade" data-visuel><li>Mieux me connaître et entretenir une relation plus équilibrée avec moi-même</li><li>Adopter un mode de vie plus sain et équilibrer mes différentes sphères de vie</li><li>Apprendre à déconnecter et préserver mon énergie</li><li>Gérer mes émotions et renforcer ma confiance en moi</li><li>Comprendre et gérer mon stress</li><li>Vivre sereinement ma parentalité et préserver l’équilibre familial</li><li>Apaiser les tensions et les conflits familiaux</li><li>Améliorer la qualité de vie au travail</li></ul>
+    <ul class="q-liste" data-anime="cascade" data-visuel><li><label class="q-case"><input type="checkbox" name="question" value="0"><span>Mieux me connaître et entretenir une relation plus équilibrée avec moi-même</span></label></li><li><label class="q-case"><input type="checkbox" name="question" value="1"><span>Adopter un mode de vie plus sain et équilibrer mes différentes sphères de vie</span></label></li><li><label class="q-case"><input type="checkbox" name="question" value="2"><span>Apprendre à déconnecter et préserver mon énergie</span></label></li><li><label class="q-case"><input type="checkbox" name="question" value="3"><span>Gérer mes émotions et renforcer ma confiance en moi</span></label></li><li><label class="q-case"><input type="checkbox" name="question" value="4"><span>Comprendre et gérer mon stress</span></label></li><li><label class="q-case"><input type="checkbox" name="question" value="5"><span>Vivre sereinement ma parentalité et préserver l’équilibre familial</span></label></li><li><label class="q-case"><input type="checkbox" name="question" value="6"><span>Apaiser les tensions et les conflits familiaux</span></label></li><li><label class="q-case"><input type="checkbox" name="question" value="7"><span>Améliorer la qualité de vie au travail</span></label></li></ul>
   </div>
 </section>
-<section class="equilibre" id="objectifs">
+<section class="clair equilibre suite" id="objectifs">
   <div class="conteneur eq-grille">
     <div>
       <p class="surtitre ">Cinq objectifs</p>
-      <h2 class="titre-section " data-anime="lignes">Une vie <em>équilibrée</em></h2>
+      <h2 class="titre-section " data-anime="lignes">Une vie équilibrée</h2>
       <dl class="eq-liste" data-anime="cascade"><div><dt>Consultation</dt><dd>Un Coaching Flash, en séance unique, pour prendre une décision, débloquer une situation ou amorcer un changement.</dd></div><div><dt>Équilibre</dt><dd>Vie équilibrée (S.A.N.T.É.©), équilibre stratégique entre vie professionnelle et personnelle, déconnexion utile, psychologie positive.</dd></div><div><dt>Stress</dt><dd>Reconnaître le stress et les émotions, lâcher-prise, pleine conscience, ancrage mental et corporel.</dd></div><div><dt>Parentalité</dt><dd>Concilier responsabilités familiales et vie professionnelle, gérer les conflits familiaux (SERUM®).</dd></div><div><dt>Qualité de vie</dt><dd>Diagnostic QVCT, bien-être en entreprise, gestion de conflits.</dd></div></dl>
     </div>
-    <figure class="sante" data-effet="spheres" data-visuel>
-      <svg class="anneau" viewBox="0 0 300 300" aria-hidden="true">
-    <circle cx="150" cy="150" r="120" fill="none" stroke="rgba(244,238,227,.12)" stroke-width="18"/>
-    <circle class="anneau-arc" cx="150" cy="150" r="120" fill="none" stroke="#D2A54E" stroke-width="18" stroke-linecap="round" stroke-dasharray="140.8 613.2" stroke-dashoffset="0.0" transform="rotate(-90 150 150)" style="--i:0"/><circle class="anneau-arc" cx="150" cy="150" r="120" fill="none" stroke="#D2A54E" stroke-width="18" stroke-linecap="round" stroke-dasharray="140.8 613.2" stroke-dashoffset="-150.8" transform="rotate(-90 150 150)" style="--i:1"/><circle class="anneau-arc" cx="150" cy="150" r="120" fill="none" stroke="#D2A54E" stroke-width="18" stroke-linecap="round" stroke-dasharray="140.8 613.2" stroke-dashoffset="-301.6" transform="rotate(-90 150 150)" style="--i:2"/><circle class="anneau-arc" cx="150" cy="150" r="120" fill="none" stroke="#D2A54E" stroke-width="18" stroke-linecap="round" stroke-dasharray="140.8 613.2" stroke-dashoffset="-452.4" transform="rotate(-90 150 150)" style="--i:3"/><circle class="anneau-arc" cx="150" cy="150" r="120" fill="none" stroke="#D2A54E" stroke-width="18" stroke-linecap="round" stroke-dasharray="140.8 613.2" stroke-dashoffset="-603.2" transform="rotate(-90 150 150)" style="--i:4"/>
-    <text x="150" y="160" text-anchor="middle" class="anneau-texte">S.A.N.T.É.</text>
-  </svg>
+    <figure class="roue" data-effet="roue" data-visuel>
+      <p class="roue-methode">La méthode S.A.N.T.É.©</p>
+      <h3 class="roue-titre">Votre roue S.A.N.T.É.</h3>
+      <p class="roue-texte">Réglez chaque repère de 1 à 5 : la forme dessine votre équilibre du moment.</p>
+      <div class="roue-corps">
+        <svg class="roue-svg" viewBox="0 0 320 320" aria-hidden="true">
+  <polygon class="roue-anneau" points="160.0,136.4 182.4,152.7 173.9,179.1 146.1,179.1 137.6,152.7"/><polygon class="roue-anneau" points="160.0,112.8 204.9,145.4 187.7,198.2 132.3,198.2 115.1,145.4"/><polygon class="roue-anneau" points="160.0,89.2 227.3,138.1 201.6,217.3 118.4,217.3 92.7,138.1"/><polygon class="roue-anneau" points="160.0,65.6 249.8,130.8 215.5,236.4 104.5,236.4 70.2,130.8"/><polygon class="roue-anneau" points="160.0,42.0 272.2,123.5 229.4,255.5 90.6,255.5 47.8,123.5"/>
+  <line class="roue-axe" x1="160" y1="160" x2="160.0" y2="42.0"/><line class="roue-axe" x1="160" y1="160" x2="272.2" y2="123.5"/><line class="roue-axe" x1="160" y1="160" x2="229.4" y2="255.5"/><line class="roue-axe" x1="160" y1="160" x2="90.6" y2="255.5"/><line class="roue-axe" x1="160" y1="160" x2="47.8" y2="123.5"/>
+  <polygon class="roue-forme" data-roue-forme points="160.0,89.2 227.3,138.1 201.6,217.3 118.4,217.3 92.7,138.1"/>
+  <circle class="roue-point" data-roue-point="0" cx="160.0" cy="89.2" r="6"/><circle class="roue-point" data-roue-point="1" cx="227.3" cy="138.1" r="6"/><circle class="roue-point" data-roue-point="2" cx="201.6" cy="217.3" r="6"/><circle class="roue-point" data-roue-point="3" cx="118.4" cy="217.3" r="6"/><circle class="roue-point" data-roue-point="4" cx="92.7" cy="138.1" r="6"/>
+  <text class="roue-n" x="160.0" y="26.8" text-anchor="middle">1</text><text class="roue-n" x="292.4" y="123.0" text-anchor="middle">2</text><text class="roue-n" x="241.8" y="278.6" text-anchor="middle">3</text><text class="roue-n" x="78.2" y="278.6" text-anchor="middle">4</text><text class="roue-n" x="27.6" y="123.0" text-anchor="middle">5</text>
+</svg>
+        <div class="roue-reglages"><div class="roue-ligne">
+          <label for="roue-0"><span class="roue-ln" aria-hidden="true">1</span>Sommeil</label>
+          <input id="roue-0" type="range" min="1" max="5" step="1" value="3" data-roue="0" data-nom="Sommeil" aria-valuetext="3 sur 5">
+          <output for="roue-0" data-roue-valeur="0">3</output>
+        </div><div class="roue-ligne">
+          <label for="roue-1"><span class="roue-ln" aria-hidden="true">2</span>Alimentation</label>
+          <input id="roue-1" type="range" min="1" max="5" step="1" value="3" data-roue="1" data-nom="Alimentation" aria-valuetext="3 sur 5">
+          <output for="roue-1" data-roue-valeur="1">3</output>
+        </div><div class="roue-ligne">
+          <label for="roue-2"><span class="roue-ln" aria-hidden="true">3</span>Activité physique</label>
+          <input id="roue-2" type="range" min="1" max="5" step="1" value="3" data-roue="2" data-nom="Activité physique" aria-valuetext="3 sur 5">
+          <output for="roue-2" data-roue-valeur="2">3</output>
+        </div><div class="roue-ligne">
+          <label for="roue-3"><span class="roue-ln" aria-hidden="true">4</span>Gestion du stress</label>
+          <input id="roue-3" type="range" min="1" max="5" step="1" value="3" data-roue="3" data-nom="Gestion du stress" aria-valuetext="3 sur 5">
+          <output for="roue-3" data-roue-valeur="3">3</output>
+        </div><div class="roue-ligne">
+          <label for="roue-4"><span class="roue-ln" aria-hidden="true">5</span>Cadre de vie</label>
+          <input id="roue-4" type="range" min="1" max="5" step="1" value="3" data-roue="4" data-nom="Cadre de vie" aria-valuetext="3 sur 5">
+          <output for="roue-4" data-roue-valeur="4">3</output>
+        </div></div>
+      </div>
       <figcaption>
-        <p class="sante-titre">La méthode S.A.N.T.É.©</p>
-        <p class="sante-texte">Les bases d’une vie saine, revues une à une.</p>
-        <ol class="sante-liste"><li style="--i:0">Sommeil</li><li style="--i:1">Alimentation</li><li style="--i:2">Activité physique</li><li style="--i:3">Gestion du stress</li><li style="--i:4">Cadre de vie</li></ol>
+        <p class="roue-bilan" aria-live="polite" data-roue-bilan data-bas="Le repère le plus bas aujourd’hui : {x}." data-egal="Vos cinq repères sont au même niveau." data-sur="sur 5">Vos cinq repères sont au même niveau.</p>
+        <p><a class="bouton" href="/seance?seance=bien-etre&amp;sujet=Bien-%C3%AAtre#demande" data-libelle="Séance offerte" data-roue-lien>En parler en séance offerte</a></p>
+        <p class="roue-note">Rien n’est enregistré ni envoyé : c’est un repère pour en parler, pas un diagnostic.</p>
       </figcaption>
     </figure>
   </div>
 </section>
-<section class="clair mediation" id="mediation">
+<section class="mediation" id="mediation">
   <div class="conteneur med-grille">
     <figure class="media med-media" data-grok data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
   <picture>
@@ -158,21 +190,21 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
     <div>
       <p class="surtitre ">Médiation artistique</p>
-      <h2 class="titre-section " data-anime="lignes">S’exprimer <em>autrement</em></h2>
+      <h2 class="titre-section " data-anime="lignes">S’exprimer autrement</h2>
       <p class="med-texte" data-anime="mots">Lâcher-prise, pleine conscience, ancrage mental et corporel : la médiation artistique complète les outils du coaching pour apprivoiser le stress et les émotions.</p>
       <div class="med-consult">
         <h3>Consultations individuelles</h3>
-        <ul><li><strong>Coaching Flash</strong> · Séance unique : une décision, un déblocage, un changement à amorcer.</li><li><strong>Coaching Équilibre</strong> · Séances à la demande : mieux se connaître, ancrer un changement dans sa vie personnelle.</li></ul>
+        <dl><div><dt>Coaching Flash</dt><dd>Séance unique : une décision, un déblocage, un changement à amorcer.</dd></div><div><dt>Coaching Équilibre</dt><dd>Séances à la demande : mieux se connaître, ancrer un changement dans sa vie personnelle.</dd></div></dl>
       </div>
       <p class="med-note">Ces accompagnements ne remplacent pas un suivi médical ou psychologique.</p>
     </div>
   </div>
 </section>
-<section class="qvct" id="qvct">
+<section class="qvct suite" id="qvct">
   <div class="conteneur qv-grille">
     <div>
       <p class="surtitre ">En entreprise</p>
-      <h2 class="titre-section " data-anime="lignes">La qualité de vie <em>au travail</em></h2>
+      <h2 class="titre-section " data-anime="lignes">La qualité de vie au travail</h2>
       <ol class="qv-liste" data-anime="cascade"><li><span class="diag-n" aria-hidden="true">1</span><div><h3>Diagnostic QVCT</h3><p>Identifier les points forts et les axes d’amélioration.</p></div></li><li><span class="diag-n" aria-hidden="true">2</span><div><h3>Bien-être en entreprise</h3><p>Prévenir les risques psychosociaux.</p></div></li><li><span class="diag-n" aria-hidden="true">3</span><div><h3>Gestion de conflits</h3><p>Avec la méthode SERUM®, pour comprendre les dynamiques relationnelles.</p></div></li></ol>
     </div>
     <figure class="media qv-media" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
@@ -186,13 +218,19 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="fin-lueur" data-effet="lueur" data-visuel aria-hidden="true"><span></span></div>
   <div class="conteneur fin-grille">
     <div>
-      <h2 class="fin-titre" data-anime="lignes">Commençons par une heure, <em>offerte.</em></h2>
-      <p class="fin-texte">Une heure pour faire le point, au cabinet à Épinal ou en visio. Confidentielle, sans engagement, réponse sous 48 heures.</p>
+      <h2 class="fin-titre" data-anime="lignes">Votre équilibre commence par une heure, <em>offerte.</em></h2>
+      <p class="fin-texte">Stress, énergie, équilibre de vie : une heure pour faire le point, au cabinet à Épinal ou en visio.</p>
+      <p class="fin-actions"><a href="/seance?seance=bien-etre#demande" class="bouton" data-libelle="Séance offerte" data-survol="magnetique">Réserver ma séance offerte</a></p>
     </div>
-    <ul class="fin-seances" data-anime="cascade">
-      <li><a href="/seance?seance=point-carriere#demande" class="fin-carte" data-libelle="Séance offerte"><span class="fin-carte-titre">Séance point carrière</span><span class="fin-carte-texte">Emploi, poste, reconversion, création : faire le point sur votre parcours.</span><span class="fin-carte-fleche" aria-hidden="true">→</span></a></li>
-      <li><a href="/seance?seance=diagnostic#demande" class="fin-carte" data-libelle="Séance offerte"><span class="fin-carte-titre">Séance diagnostic entrepreneur</span><span class="fin-carte-texte">Tarifs, pilotage, clients, leadership : prendre du recul sur votre activité.</span><span class="fin-carte-fleche" aria-hidden="true">→</span></a></li>
-    </ul>
+    <div class="fin-suite">
+      <p class="fin-suite-titre">Et ensuite</p>
+      <ol class="fin-etapes" data-anime="cascade">
+        <li><span class="fin-n" aria-hidden="true">1</span>Vous remplissez la demande, en deux minutes.</li>
+        <li><span class="fin-n" aria-hidden="true">2</span>Réponse sous 48 heures, par SMS ou par e-mail.</li>
+        <li><span class="fin-n" aria-hidden="true">3</span>Une heure offerte, au cabinet ou en visio.</li>
+      </ol>
+      <p class="fin-budget">Le programme et son budget se décident ensemble, à l’issue de cette heure.</p>
+    </div>
   </div>
 </section>
 </main>
@@ -209,7 +247,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
     <nav aria-label="Le site">
       <p class="pied-titre">Le site</p>
-      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/carriere" data-libelle="Carrière &amp; talents">Carrière &amp; talents</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/bien-etre" data-libelle="Bien-être" aria-current="page">Bien-être</a></li><li><a href="/seance" data-libelle="Séance offerte">Séance offerte</a></li></ul>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/carriere" data-libelle="Carrière &amp; talents">Carrière &amp; talents</a></li><li><a href="/carriere#bilans" data-libelle="Carrière &amp; talents">Bilans</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/bien-etre" data-libelle="Bien-être" aria-current="page">Bien-être</a></li><li><a href="/seance" data-libelle="Séance offerte">Séance offerte</a></li></ul>
     </nav>
     <div>
       <p class="pied-titre">Suivre Mélanie</p>

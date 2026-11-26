@@ -2,9 +2,9 @@
  "poles": [
   {
    "cle": "carriere",
-   "titre": "Carrière",
-   "mots": "Orientation · Emploi · Transitions",
-   "texte": "Trouver sa voie, décrocher un emploi, évoluer, changer de poste ou de métier.",
+   "titre": "Carrière & talents",
+   "mots": "Orientation · Emploi · Bilans · VAE",
+   "texte": "Trouver sa voie, décrocher un emploi, faire le point par un bilan, évoluer ou changer de métier.",
    "page": "carriere",
    "ancre": "",
    "image": "grok/accueil-carriere",
@@ -13,8 +13,8 @@
   },
   {
    "cle": "entreprise",
-   "titre": "Entreprise",
-   "mots": "Création · Management · Appui RH",
+   "titre": "Entreprises & dirigeants",
+   "mots": "Création · Pilotage · Management · RH",
    "texte": "Créer, diriger, recruter, faire grandir une équipe et sécuriser les transitions.",
    "page": "entreprises",
    "ancre": "",
@@ -23,21 +23,10 @@
    "cadrage": "50% 45%"
   },
   {
-   "cle": "talents",
-   "titre": "Talents",
-   "mots": "Bilans · Profils · Compétences",
-   "texte": "Bilan de compétences, d’orientation ou de carrière, profils de personnalité, VAE.",
-   "page": "carriere",
-   "ancre": "bilans",
-   "image": "grok/accueil-talents",
-   "alt": "Des cartes vierges classées en groupes sur une table en noyer",
-   "cadrage": "50% 50%"
-  },
-  {
    "cle": "bienetre",
-   "titre": "Bien-être",
-   "mots": "Qualité de vie · Équilibre · Épanouissement",
-   "texte": "Mieux se connaître, gérer son stress, retrouver l’équilibre, au travail comme à la maison.",
+   "titre": "Bien-être & équilibre",
+   "mots": "Stress · Équilibre · Qualité de vie",
+   "texte": "Mieux se connaître, apprivoiser le stress, retrouver l’équilibre, au travail comme à la maison.",
    "page": "bien-etre",
    "ancre": "",
    "image": "grok/accueil-bienetre",
@@ -50,19 +39,22 @@
    "n": "1",
    "titre": "Entretien découverte",
    "offert": "Offert",
-   "texte": "Un premier échange pour poser le diagnostic : vos besoins, vos attentes, vos objectifs et les modalités qui vous conviennent."
+   "texte": "Un premier échange pour poser le diagnostic : vos besoins, vos attentes, vos objectifs et les modalités qui vous conviennent.",
+   "duree": "1 h, offerte"
   },
   {
    "n": "2",
    "titre": "Programme adapté",
    "offert": "",
-   "texte": "Nous choisissons ensemble les prestations, ou nous les construisons à deux à partir des thèmes retenus."
+   "texte": "Nous choisissons ensemble les prestations, ou nous les construisons à deux, avec le programme et son budget.",
+   "duree": "D’une à 24 séances"
   },
   {
    "n": "3",
    "titre": "Déroulé",
    "offert": "",
-   "texte": "Contractualisation, démarrage, outils et supports mis à votre disposition, points et ajustements réguliers."
+   "texte": "Contractualisation, démarrage, outils et supports mis à votre disposition, points et ajustements réguliers.",
+   "duree": "Points réguliers"
   }
  ],
  "formules": [
@@ -71,63 +63,80 @@
    "titre": "Coup de Pouce",
    "sous": "Méthode ponctuelle",
    "texte": "Une séance unique, avec un support pédagogique, en séance ou en autonomie : pour débloquer une situation ou amorcer un changement.",
-   "points": 1
+   "points": 1,
+   "qui": "Vous",
+   "choix": "Une séance pour débloquer",
+   "court": "une séance unique, avec un support pédagogique"
   },
   {
    "cle": "main",
    "titre": "Main dans la Main",
    "sous": "Méthode accompagnée",
    "texte": "Des séances individuelles et personnalisées, au rythme de votre projet.",
-   "points": 2
+   "points": 2,
+   "qui": "Vous et Mélanie",
+   "choix": "Pas à pas, avec Mélanie",
+   "court": "des séances individuelles, au rythme de votre projet"
   },
   {
    "cle": "cote",
    "titre": "Côte à Côte",
    "sous": "Méthode collective guidée",
    "texte": "Des séances de groupe, d’équipe ou de famille, avec une animation, un programme et une durée adaptés.",
-   "points": 7
+   "points": 7,
+   "qui": "Votre groupe, votre équipe ou votre famille",
+   "choix": "En groupe, en équipe ou en famille",
+   "court": "des séances collectives, avec un programme adapté"
   }
  ],
  "methodes": [
   {
    "sigle": "SERUM",
    "marque": "®",
-   "sert": "Profil de personnalité et profil professionnel"
+   "sert": "Profil de personnalité et profil professionnel",
+   "grand": true
   },
   {
    "sigle": "ORIENTACTION",
    "marque": "®",
-   "sert": "Bilan de compétences et parcours VAE"
+   "sert": "Bilan de compétences et parcours VAE",
+   "grand": true
   },
   {
    "sigle": "B.I.L.A.N.",
    "marque": "©",
-   "sert": "Bilan d’orientation"
+   "sert": "Bilan d’orientation",
+   "grand": true
   },
   {
    "sigle": "V.I.P.",
    "marque": "©",
-   "sert": "Bilan de dirigeant et Bilan Signature"
+   "sert": "Bilan de dirigeant et Bilan Signature",
+   "grand": true
   },
   {
    "sigle": "E.M.P.L.O.I.",
    "marque": "©",
-   "sert": "Recherche d’emploi"
+   "sert": "Recherche d’emploi",
+   "grand": false
   },
   {
    "sigle": "I.M.P.A.C.T.",
    "marque": "©",
-   "sert": "Impact professionnel et prise de parole"
+   "sert": "Impact professionnel et prise de parole",
+   "grand": false
   },
   {
    "sigle": "S.A.N.T.É.",
    "marque": "©",
-   "sert": "Hygiène de vie et équilibre"
+   "sert": "Hygiène de vie et équilibre",
+   "grand": false
   },
   {
    "sigle": "360",
    "marque": "©",
-   "sert": "Bilan de carrière, audit à 360°"
+   "sert": "Bilan de carrière, audit à 360°",
+   "grand": false
   }
  ],
  "approches": [
@@ -199,47 +208,25 @@
   },
   {
    "cle": "evoluer",
-   "libelle": "Je veux évoluer",
+   "libelle": "Je veux évoluer ou me reconvertir",
    "pole": "Carrière & talents",
    "page": "carriere",
    "ancre": "bilans",
-   "titre": "Bilan de carrière ou de compétences",
-   "detail": "Faire le point, valider vos acquis par la VAE, préparer une promotion : de 3 à 8 séances selon le bilan.",
+   "titre": "Bilan de compétences ou de carrière",
+   "detail": "Faire le point, valider vos acquis par la VAE ou définir un nouveau projet : bilan de carrière en 3 séances (360©) ou de compétences en 5 à 8 (ORIENTACTION®).",
    "seance": "point-carriere",
-   "sujet": "Évolution"
+   "sujet": "Bilan de compétences"
   },
   {
-   "cle": "reconversion",
-   "libelle": "Je veux me reconvertir",
-   "pole": "Carrière & talents",
-   "page": "carriere",
-   "ancre": "bilans",
-   "titre": "Bilan de compétences",
-   "detail": "5 à 8 séances pour faire le point sur vos aspirations et vos atouts, et définir un nouveau projet professionnel (méthode ORIENTACTION®).",
-   "seance": "point-carriere",
-   "sujet": "Reconversion"
-  },
-  {
-   "cle": "creer",
-   "libelle": "Je crée mon entreprise",
-   "pole": "Entreprises & dirigeants",
-   "page": "entreprises",
-   "ancre": "thematiques",
-   "titre": "Création d’entreprise",
-   "detail": "De l’idée au lancement : création d’entreprise (méthode C.R.E.A.) et audit de création, pour partir sur des bases solides.",
-   "seance": "diagnostic",
-   "sujet": "Création d’entreprise"
-  },
-  {
-   "cle": "diriger",
-   "libelle": "Je dirige une activité",
+   "cle": "entreprendre",
+   "libelle": "Je crée ou je dirige une activité",
    "pole": "Entreprises & dirigeants",
    "page": "entreprises",
    "ancre": "coachings",
-   "titre": "Coaching de dirigeant",
-   "detail": "3 à 10 séances autour d’objectifs définis : vision, pilotage, tarifs, clients, leadership. Bilan de dirigeant en 3 séances (V.I.P.©).",
+   "titre": "Création et coaching de dirigeant",
+   "detail": "De l’idée au lancement (méthode C.R.E.A.), puis 3 à 10 séances de coaching : vision, pilotage, tarifs, clients, leadership.",
    "seance": "diagnostic",
-   "sujet": "Pilotage d’activité"
+   "sujet": "Création d’entreprise"
   },
   {
    "cle": "equipe",
@@ -260,8 +247,9 @@
    "ancre": "objectifs",
    "titre": "Coaching Équilibre",
    "detail": "Des séances à la demande pour mieux vous connaître, apprivoiser le stress et équilibrer vos sphères de vie.",
-   "seance": "point-carriere",
+   "seance": "bien-etre",
    "sujet": "Bien-être"
   }
- ]
+ ],
+ "avisLien": "https://www.google.com/search?q=NEUMANN+M%C3%A9lanie+Coaching+%26+Formation+%C3%89pinal+avis"
 }

@@ -1,0 +1,30 @@
+{
+  "depot": "melanie-neumann-maquette",
+  "resume": "Coach carrière, bilans de compétences et conseil RH à Épinal, en noir chaud, ivoire et or repris de ses visuels de blog. Les deux portraits studio sur fond noir sortent du noir de la page, éclairés par une lumière d'or au pointeur ; l'intro fait filer un point d'or jusqu'au visage. Un seul système sur six pages, des outils utiles (orienteur, demande en étapes) et de petites animations dans chaque section.",
+  "source": "script d'audit de la skill v11.1 (standard, passe des formats, puis complet après validation), inventaire de la bibliothèque et lecture des captures",
+  "c": [
+    [12, "Ouverture forte : portrait studio qui se fond dans le noir, halo d'or au pointeur, titre DM Serif très grand ; pas de grande scène spectaculaire."],
+    [14, "Palette tenue sur six pages (noir dominant, ivoire pour les sections pratiques, or des boutons, bronze sur ivoire), photos Grok cohérentes en lumière dorée."],
+    [12, "Un effet par section, propre au sujet : sigles qui s'allument, points d'or des formules, pastilles de séances, réglette, anneau S.A.N.T.É., cadran de l'heure offerte."],
+    [8, "Orienteur à huit situations avec lien direct vers la bonne séance, visionneuse des certificats, demande en trois étapes préremplie."],
+    [14, "Audit complet : 0 échec sur 13 tailles et trois modes ; Safari non testé."],
+    [9, "Faits repris du site (chiffres, méthodes, avis, séances offertes) ; aucun prix inventé, sigles non développés, mention médicale à valider."],
+    [9, "0 % d'images lentes au défilement, ouvertures en 2,5 s environ, images WebP sous 300 Ko."],
+    [4, "En ligne sur l'adresse courte ; protection Vercel à désactiver au moment de l'audit."],
+    [4, "axe sans erreur, focus gardé dans le menu et la visionneuse, contrastes mesurés ; formulaire tiré du module."]
+  ],
+  "forts": [
+    "Portraits de la cliente sur fond noir intégrés sans cadre : la photo devient la page.",
+    "Pages intérieures au niveau de l'accueil, chacune avec sa composition d'ouverture (verbes géants, écran scindé, plein cadre, cadran).",
+    "Orienteur utile : chaque situation mène à la séance offerte préremplie."
+  ],
+  "bloquants": [],
+  "importants": [
+    ["Tarifs absents", "Le site de la cliente n'en donne pas ; la maquette dit qu'ils sont définis à l'entretien découverte.", "fourni par la cliente"]
+  ],
+  "finition": [
+    ["Sections « objectifs » typographiques", "Cartes blanches sans image sur Carrière et Entreprises ; à illustrer si la cliente fournit des photos.", "faible"],
+    ["Voile doré", "Grand disque or entre les pages : à surveiller si la cliente le trouve trop présent.", "faible"]
+  ],
+  "mesures": [["Pages", "6 (accueil, 3 pôles, séance offerte, 404)"], ["Temps de travail v1", "environ 1 h 40 pour 2 h"]]
+}

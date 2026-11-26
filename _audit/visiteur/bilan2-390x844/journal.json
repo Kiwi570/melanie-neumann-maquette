@@ -1,0 +1,125 @@
+{
+ "mission": "bilan2",
+ "taille": "390x844",
+ "depart": "/",
+ "erreurs": [],
+ "etapes": [
+  {
+   "k": 0,
+   "geste": "arrivée",
+   "resultat": "ok",
+   "gestes": 0,
+   "secondes": 3.1,
+   "adresse": "/",
+   "y": 0,
+   "hauteurPage": 11705,
+   "titres": [
+    "h1 Soyez l’artiste de votre trajectoire"
+   ],
+   "actions": [
+    "Mélanie Neumann CARRIÈRE & BIEN-ÊTRE",
+    "Menu",
+    "Réserver ma séance offerte",
+    "Appeler",
+    "Séance offerte"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 23 15 55 32"
+   ],
+   "menuOuvert": false,
+   "capture": "etape-0.png"
+  },
+  {
+   "k": 1,
+   "geste": "menu",
+   "resultat": "ok",
+   "gestes": 1,
+   "secondes": 3.9,
+   "adresse": "/",
+   "y": 0,
+   "hauteurPage": 11705,
+   "titres": [
+    "h1 Soyez l’artiste de votre trajectoire"
+   ],
+   "actions": [
+    "Mélanie Neumann CARRIÈRE & BIEN-ÊTRE",
+    "Fermer",
+    "Accueil",
+    "Carrière & talents",
+    "Entreprises",
+    "Bien-être",
+    "Séance offerte",
+    "Réserver ma séance offerte",
+    "Appeler 06 23 15 55 32",
+    "Appeler"
+   ],
+   "prixVus": [],
+   "telephonesVus": [
+    "06 23 15 55 32"
+   ],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 23 15 55 32"
+   ],
+   "menuOuvert": true
+  },
+  {
+   "k": 2,
+   "geste": "cliquer Carrière & talents",
+   "resultat": "ok",
+   "gestes": 2,
+   "secondes": 6,
+   "adresse": "/carriere",
+   "y": 0,
+   "hauteurPage": 8982,
+   "titres": [
+    "h1 Carrière & talents : s’aligner, s’orienter, évoluer, changer S’aligner S’oriente"
+   ],
+   "actions": [
+    "Mélanie Neumann CARRIÈRE & BIEN-ÊTRE",
+    "Menu",
+    "Réserver ma séance point carrière",
+    "Appeler",
+    "Séance offerte"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 23 15 55 32"
+   ],
+   "menuOuvert": false
+  },
+  {
+   "k": 3,
+   "geste": "defiler 2",
+   "resultat": "ok",
+   "gestes": 4,
+   "secondes": 8.4,
+   "adresse": "/carriere",
+   "y": 1434,
+   "hauteurPage": 8982,
+   "titres": [
+    "h2 Ce que vous venez chercher",
+    "h3 S’aligner",
+    "h3 S’orienter",
+    "h3 Évoluer"
+   ],
+   "actions": [
+    "Appeler",
+    "Séance offerte"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 23 15 55 32"
+   ],
+   "menuOuvert": false,
+   "capture": "etape-3.png"
+  }
+ ]
+}

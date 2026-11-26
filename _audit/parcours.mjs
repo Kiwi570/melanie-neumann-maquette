@@ -3,25 +3,56 @@ export default async function ({ contexte, attendrePret, attendre, BASE, R, T })
   for (const taille of ['390×844', '1366×768']) {
     const { ctx, page } = await contexte({ taille: T(taille) });
     try {
-      /* Orienteur : chaque situation affiche sa fiche, avec un lien vers la bonne séance offerte. */
+      /* Orienteur en deux questions : chaque réponse recompose la fiche, la trajectoire va jusqu'au bout, le lien vise la bonne séance. */
       await page.goto(BASE + '/', { waitUntil: 'load' });
       await attendrePret(page);
-      const choix = page.locator('[data-situation]');
+      const attendu = await page.evaluate(() => JSON.parse(document.getElementById('orienteur-donnees').textContent));
+      const choix = page.locator('[data-situation]'), formules = page.locator('[data-formule]');
       const n = await choix.count();
+      if (n !== attendu.situations.length) R.echec('orienteur', `${n} situations pour ${attendu.situations.length} attendues`, { page: '/', taille });
       for (let i = 0; i < n; i++) {
         const b = choix.nth(i);
         await b.scrollIntoViewIfNeeded();
         await b.click();
-        await attendre(150);
-        const r = await page.evaluate((cle) => {
-          const visibles = [...document.querySelectorAll('[data-fiche]')].filter((f) => !f.hidden);
-          const lien = visibles[0] && visibles[0].querySelector('a.bouton');
-          return { n: visibles.length, bonne: visibles[0] && visibles[0].dataset.fiche === cle, lien: lien && lien.getAttribute('href') };
-        }, await b.getAttribute('data-situation'));
-        if (r.n !== 1 || !r.bonne) R.echec('orienteur', `situation ${i + 1} : ${r.n} fiche(s) visible(s), bonne fiche : ${r.bonne}`, { page: '/', taille });
-        if (!r.lien || !/seance\?seance=(point-carriere|diagnostic)/.test(r.lien)) R.echec('orienteur', `situation ${i + 1} : lien de séance incorrect (${r.lien})`, { page: '/', taille });
+        const f = formules.nth(i % 3);
+        await f.scrollIntoViewIfNeeded();
+        await f.click();
+        await attendre(1100);
+        const r = await page.evaluate(() => {
+          const fiche = document.querySelector('[data-effet="orienteur"]');
+          return { titre: fiche.querySelector('[data-ref="titre"]').textContent.trim(), lien: fiche.querySelector('[data-ref="lien"]').getAttribute('href'), etape: fiche.dataset.etape,
+            formule: !fiche.querySelector('[data-ref="formule"]').hidden, trait: +getComputedStyle(fiche.querySelector('.traj-or')).strokeDashoffset.replace('px', '') };
+        });
+        const s = attendu.situations[i];
+        if (r.titre !== s.titre) R.echec('orienteur', `situation ${i + 1} : titre « ${r.titre} » au lieu de « ${s.titre} »`, { page: '/', taille });
+        if (!r.lien || !/seance\?seance=(point-carriere|diagnostic|bien-etre)&sujet=/.test(r.lien)) R.echec('orienteur', `situation ${i + 1} : lien de séance incorrect (${r.lien})`, { page: '/', taille });
+        if (r.etape !== '3' || !r.formule || r.trait > 1) R.echec('orienteur', `situation ${i + 1} : trajectoire incomplète (étape ${r.etape}, trait ${r.trait})`, { page: '/', taille });
       }
 
+      /* Bien-être : la roue et les questions cochées partent dans le lien de la séance, puis dans la demande. */
+      await page.goto(BASE + '/bien-etre', { waitUntil: 'load' });
+      await attendrePret(page);
+      const reglage = page.locator('[data-roue="0"]');
+      await reglage.scrollIntoViewIfNeeded();
+      await reglage.fill('1');
+      await attendre(150);
+      const roue = await page.evaluate(() => ({ lien: document.querySelector('[data-roue-lien]').getAttribute('href'), bilan: document.querySelector('[data-roue-bilan]').textContent, forme: document.querySelector('[data-roue-forme]').getAttribute('points') }));
+      if (!/note=/.test(roue.lien) || !/sommeil/i.test(decodeURIComponent(roue.lien))) R.echec('roue', `le lien n’emporte pas les réglages (${roue.lien})`, { page: '/bien-etre', taille });
+      if (!/sommeil/i.test(roue.bilan)) R.echec('roue', `le repère le plus bas n’est pas annoncé (${roue.bilan})`, { page: '/bien-etre', taille });
+      const caseQ = page.locator('label.q-case').first();
+      await caseQ.scrollIntoViewIfNeeded();
+      await caseQ.click();
+      await attendre(150);
+      const q = await page.evaluate(() => ({ compte: document.querySelector('[data-q-compte]').textContent, lien: document.querySelector('[data-q-lien]').getAttribute('href') }));
+      if (!/^1 /.test(q.compte) || !/note=/.test(q.lien)) R.echec('questions', `case cochée non prise en compte (${q.compte})`, { page: '/bien-etre', taille });
+      await page.goto(BASE + q.lien, { waitUntil: 'load' });
+      await attendrePret(page);
+      await attendre(400);
+      const pre2 = await page.evaluate(() => ({ seance: document.querySelector('input[name="seance"]:checked')?.value, note: document.querySelector('textarea[name="clarifier"]').value }));
+      if (pre2.seance !== 'bien-etre' || pre2.note.length < 10) R.echec('demande', `préremplissage bien-être incomplet (${pre2.seance}, ${pre2.note.length} caractères)`, { page: '/seance', taille });
+
+      await page.goto(BASE + '/', { waitUntil: 'load' });
+      await attendrePret(page);
       /* Visionneuse : ouverture, flèche, Échap, focus rendu à la vignette. */
       const vignette = page.locator('[data-visionneuse="0"]');
       await vignette.scrollIntoViewIfNeeded();

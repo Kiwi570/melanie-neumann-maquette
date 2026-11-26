@@ -29,8 +29,9 @@ export default (c) => {
     </div>
   </div>
   <ul class="conteneur ph-choix" data-ouv>
-    <li><button type="button" class="ph-carte" data-choix-seance="point-carriere"><span class="ph-carte-titre">${c.t('seance.choixPoint')}</span><span>${c.t('seance.choixPointTexte')}</span></button></li>
-    <li><button type="button" class="ph-carte" data-choix-seance="diagnostic"><span class="ph-carte-titre">${c.t('seance.choixDiag')}</span><span>${c.t('seance.choixDiagTexte')}</span></button></li>
+    <li><button type="button" class="ph-carte" data-choix-seance="point-carriere"><span class="ph-carte-titre">${c.t('seance.choixCarriere')}</span><span>${c.t('seance.choixCarriereTexte')}</span></button></li>
+    <li><button type="button" class="ph-carte" data-choix-seance="diagnostic"><span class="ph-carte-titre">${c.t('seance.choixEntreprise')}</span><span>${c.t('seance.choixEntrepriseTexte')}</span></button></li>
+    <li><button type="button" class="ph-carte" data-choix-seance="bien-etre"><span class="ph-carte-titre">${c.t('seance.choixEquilibre')}</span><span>${c.t('seance.choixEquilibreTexte')}</span></button></li>
   </ul>
 </section>
 
@@ -109,7 +110,7 @@ export default (c) => {
   </div>
 </section>
 
-<section class="deroule" id="deroule">
+<section class="clair deroule suite" id="deroule">
   <div class="conteneur der-grille">
     <div>
       ${surtitre(c, 'seance.deroulementSurtitre')}
@@ -120,14 +121,14 @@ export default (c) => {
   </div>
 </section>
 
-<section class="clair contact" id="contact">
+<section class="contact" id="contact">
   <div class="conteneur ct-grille">
     <div>
       ${surtitre(c, 'seance.contactSurtitre')}
       ${titre(c, 'seance.contact', { apres: false })}
       <figure class="rayons" data-effet="rayons" data-visuel>
         <svg viewBox="0 0 320 320" aria-hidden="true">
-          ${[150, 112, 74].map((r, i) => html`<circle class="rayon" cx="160" cy="160" r="${r}" fill="none" stroke="${i ? 'rgba(131,94,30,.45)' : 'rgba(131,94,30,.25)'}" stroke-width="1.5" stroke-dasharray="${i ? '0' : '4 6'}" style="--i:${i}"/>`)}
+          ${[150, 112, 74].map((r, i) => html`<circle class="rayon" cx="160" cy="160" r="${r}" fill="none" stroke="${i ? 'rgba(210,165,78,.5)' : 'rgba(210,165,78,.3)'}" stroke-width="1.5" stroke-dasharray="${i ? '0' : '4 6'}" style="--i:${i}"/>`)}
           <circle cx="160" cy="160" r="12" fill="#D2A54E"/>
           <circle cx="160" cy="160" r="26" fill="none" stroke="#D2A54E" stroke-width="1.5" opacity=".6"/>
         </svg>
@@ -137,6 +138,7 @@ export default (c) => {
         </figcaption>
       </figure>
       <p class="carte-legende">${c.t('seance.carteLegende')}</p>
+      <p><a class="lien-fleche" href="https://www.openstreetmap.org/search?query=${encodeURIComponent(k.adresse)}" target="_blank" rel="noopener">${T.itineraire}<span class="visuellement-cache"> ${c.s('commun.nouvelOnglet')}</span></a></p>
     </div>
     <div>
       <dl class="coordonnees">

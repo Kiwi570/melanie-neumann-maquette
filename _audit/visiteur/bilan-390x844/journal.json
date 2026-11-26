@@ -1,0 +1,126 @@
+{
+ "mission": "bilan",
+ "taille": "390x844",
+ "depart": "/",
+ "erreurs": [],
+ "etapes": [
+  {
+   "k": 0,
+   "geste": "arrivée",
+   "resultat": "ok",
+   "gestes": 0,
+   "secondes": 3,
+   "adresse": "/",
+   "y": 0,
+   "hauteurPage": 11705,
+   "titres": [
+    "h1 Soyez l’artiste de votre trajectoire"
+   ],
+   "actions": [
+    "Mélanie Neumann CARRIÈRE & BIEN-ÊTRE",
+    "Menu",
+    "Réserver ma séance offerte",
+    "Appeler",
+    "Séance offerte"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 23 15 55 32"
+   ],
+   "menuOuvert": false,
+   "capture": "etape-0.png"
+  },
+  {
+   "k": 1,
+   "geste": "menu",
+   "resultat": "ok",
+   "gestes": 1,
+   "secondes": 3.8,
+   "adresse": "/",
+   "y": 0,
+   "hauteurPage": 11705,
+   "titres": [
+    "h1 Soyez l’artiste de votre trajectoire"
+   ],
+   "actions": [
+    "Mélanie Neumann CARRIÈRE & BIEN-ÊTRE",
+    "Fermer",
+    "Accueil",
+    "Carrière & talents",
+    "Entreprises",
+    "Bien-être",
+    "Séance offerte",
+    "Réserver ma séance offerte",
+    "Appeler 06 23 15 55 32",
+    "Appeler"
+   ],
+   "prixVus": [],
+   "telephonesVus": [
+    "06 23 15 55 32"
+   ],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 23 15 55 32"
+   ],
+   "menuOuvert": true
+  },
+  {
+   "k": 2,
+   "geste": "cliquer Carrière",
+   "resultat": "ok",
+   "gestes": 2,
+   "secondes": 6,
+   "adresse": "/",
+   "y": 0,
+   "hauteurPage": 11705,
+   "titres": [
+    "h1 Soyez l’artiste de votre trajectoire"
+   ],
+   "actions": [
+    "Mélanie Neumann CARRIÈRE & BIEN-ÊTRE",
+    "Menu",
+    "Réserver ma séance offerte",
+    "Appeler",
+    "Séance offerte"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 23 15 55 32"
+   ],
+   "menuOuvert": false
+  },
+  {
+   "k": 3,
+   "geste": "defiler 3",
+   "resultat": "ok",
+   "gestes": 5,
+   "secondes": 9.6,
+   "adresse": "/",
+   "y": 2151,
+   "hauteurPage": 11705,
+   "titres": [
+    "h2 Un accompagnement global et personnalisé, tout au long de votre parcours",
+    "h3 Carrière",
+    "h3 Entreprise"
+   ],
+   "actions": [
+    "Découvrir : Carrière",
+    "Découvrir : Entreprise",
+    "Appeler",
+    "Séance offerte"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 23 15 55 32"
+   ],
+   "menuOuvert": false,
+   "capture": "etape-3.png"
+  }
+ ]
+}

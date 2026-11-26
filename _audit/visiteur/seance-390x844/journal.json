@@ -1,0 +1,62 @@
+{
+ "mission": "seance",
+ "taille": "390x844",
+ "depart": "/",
+ "erreurs": [],
+ "etapes": [
+  {
+   "k": 0,
+   "geste": "arrivée",
+   "resultat": "ok",
+   "gestes": 0,
+   "secondes": 3.7,
+   "adresse": "/",
+   "y": 0,
+   "hauteurPage": 11705,
+   "titres": [
+    "h1 Soyez l’artiste de votre trajectoire"
+   ],
+   "actions": [
+    "Mélanie Neumann CARRIÈRE & BIEN-ÊTRE",
+    "Menu",
+    "Réserver ma séance offerte",
+    "Appeler",
+    "Séance offerte"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 23 15 55 32"
+   ],
+   "menuOuvert": false,
+   "capture": "etape-0.png"
+  },
+  {
+   "k": 1,
+   "geste": "cliquer Réserver ma séance offerte",
+   "resultat": "ok",
+   "gestes": 1,
+   "secondes": 5.9,
+   "adresse": "/seance#demande",
+   "y": 1036,
+   "hauteurPage": 6673,
+   "titres": [
+    "h2 Trois étapes, deux minutes",
+    "h3 Quelle séance vous ressemble ?"
+   ],
+   "actions": [
+    "Mélanie Neumann CARRIÈRE & BIEN-ÊTRE",
+    "Menu"
+   ],
+   "prixVus": [],
+   "telephonesVus": [],
+   "prixDansLaPage": [],
+   "telephones": [
+    "06 23 15 55 32"
+   ],
+   "menuOuvert": false,
+   "capture": "etape-1.png"
+  }
+ ]
+}

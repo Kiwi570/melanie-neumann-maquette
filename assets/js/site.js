@@ -1,7 +1,7 @@
 /* Effets propres à la maquette de Mélanie Neumann (direction « Noir & or, révéler »).
    Le socle gère l'ouverture, les transitions, l'en-tête, le menu, les mesures et la bibliothèque d'effets.
    Chaque effet propre porte data-effet="nom-du-plan" dans les pages. */
-import { demarrer, versObjet, etat, quand, suivre, lacher, aller } from './socle/index.js?v=1';
+import { demarrer, versObjet, etat, quand, suivre, lacher, aller } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -64,26 +64,72 @@ function halo() {
   });
 }
 
-/* ---------- orienteur : la fiche de recommandation se recompose ---------- */
+/* ---------- orienteur : deux questions, une trajectoire d'or qui se trace vers la séance offerte ---------- */
 function orienteur() {
   const fiche = $('[data-effet="orienteur"]');
-  if (!fiche) return;
-  const boutons = $$('[data-situation]');
-  const fiches = $$('[data-fiche]', fiche);
-  boutons.forEach((b) => b.addEventListener('click', () => {
-    const cle = b.dataset.situation;
-    boutons.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-    fiches.forEach((f) => { f.hidden = f.dataset.fiche !== cle; });
-    const ouverte = fiches.find((f) => !f.hidden);
-    if (gsap && ouverte) gsap.fromTo(ouverte.children, { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.05, ease: 'power3.out', overwrite: true });
-    if (gsap) gsap.fromTo($('.fiche-anneau', fiche), { scale: 0.92 }, { scale: 1, duration: 0.8, ease: 'power3.out' });
-    ST && ST.refresh();
-  }));
+  const source = $('#orienteur-donnees');
+  if (!fiche || !source) return;
+  const D = JSON.parse(source.textContent);
+  const ref = (n) => $(`[data-ref="${n}"]`, fiche);
+  const trait = $('.traj-or', fiche);
+  const choixS = $$('[data-situation]'), choixF = $$('[data-formule]');
+  let situation = null, formule = null, etape = 0, attente = 0, arrivee = false;
+  const tracer = (n) => {
+    const cible = [100, 88, 50, 0][n];
+    fiche.dataset.etape = String(n);
+    if (gsap) gsap.to(trait, { strokeDashoffset: cible, duration: n > etape ? 0.9 : 0.4, ease: 'power2.inOut', overwrite: true });
+    else trait.style.strokeDashoffset = String(cible);
+    etape = n;
+  };
+  const rendre = () => {
+    const s = D.situations.find((x) => x.cle === situation), f = D.formules.find((x) => x.cle === formule);
+    if (s) {
+      ref('pour').textContent = s.libelle;
+      ref('titre').textContent = s.titre;
+      ref('detail').textContent = s.detail;
+      ref('lien').setAttribute('href', s.lien);
+      ref('voir').setAttribute('href', s.voir);
+      ref('voir').hidden = false;
+    }
+    const lf = ref('formule');
+    if (f) {
+      lf.hidden = false;
+      lf.replaceChildren(Object.assign(document.createElement('strong'), { textContent: f.titre }), document.createTextNode(` : ${f.court}.`));
+      ref('etiquette-formule').textContent = f.titre;
+    } else if (s) {
+      lf.hidden = false;
+      lf.textContent = ref('texte-etape2').textContent;
+    }
+    tracer(s && f ? 3 : s || f ? 2 : 1);
+    /* Sur téléphone, la fiche est sous les questions : une fois les deux réponses données, on y descend. */
+    if (s && f && petit() && fiche.getBoundingClientRect().top > innerHeight * 0.55) aller(fiche);
+    if (gsap) gsap.fromTo($$('.fiche > *:not([hidden])', fiche), { y: 12, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, stagger: 0.04, ease: 'power3.out', overwrite: true });
+    /* Positions recalculées tout de suite, puis une fois la fiche posée (polices, retours à la ligne). */
+    if (ST) { ST.refresh(); clearTimeout(attente); attente = setTimeout(() => ST.refresh(), 380); }
+  };
+  const presser = (liste, b) => liste.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  choixS.forEach((b) => b.addEventListener('click', () => { situation = b.dataset.situation; presser(choixS, b); rendre(); }));
+  choixF.forEach((b) => b.addEventListener('click', () => { formule = b.dataset.formule; presser(choixF, b); rendre(); }));
   if (gsap && ST) {
     const zone = fiche.closest('section');
     gsap.fromTo(fiche, { y: 46 }, { y: -10, ease: 'none', scrollTrigger: { trigger: zone, start: 'top bottom', end: 'bottom top', scrub: true } });
-    gsap.fromTo($('.fiche-anneau', fiche), { rotate: -25 }, { rotate: 25, ease: 'none', scrollTrigger: { trigger: zone, start: 'top bottom', end: 'bottom top', scrub: true } });
+    /* En arrivant : le trait part de « Vous » (premier tronçon). */
+    ST.create({ trigger: fiche, start: 'top 80%', onEnter: () => { if (!arrivee && !etape) { arrivee = true; tracer(1); } } });
   }
+}
+
+/* ---------- accompagnements : sur téléphone, les points suivent la carte visible ---------- */
+function piste() {
+  const p = $('[data-piste]'), points = $$('[data-points] span');
+  if (!p || !points.length) return;
+  const cartes = $$('.pole', p);
+  let raf = 0;
+  const maj = () => {
+    raf = 0;
+    const x = p.scrollLeft, n = cartes.reduce((best, c, i) => (Math.abs(c.offsetLeft - p.offsetLeft - x) < Math.abs(cartes[best].offsetLeft - p.offsetLeft - x) ? i : best), 0);
+    points.forEach((s, i) => s.classList.toggle('actif', i === n));
+  };
+  p.addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(maj); }, { passive: true });
 }
 
 /* ---------- etapes : un point d'or parcourt les trois temps ---------- */
@@ -249,17 +295,60 @@ function reglettes() {
   });
 }
 
-/* ---------- spheres : les cinq repères de S.A.N.T.É. complètent l'anneau (bien-être) ---------- */
-function spheres() {
-  const fig = $('[data-effet="spheres"]');
-  if (!fig || !gsap || !ST) return;
-  const arcs = $$('.anneau-arc', fig);
-  const tl = gsap.timeline({ scrollTrigger: { trigger: fig, start: 'top 85%', end: 'center 50%', scrub: 0.5 } });
-  arcs.forEach((a, i) => {
-    const fin = a.getAttribute('stroke-dasharray'), C = 2 * Math.PI * +a.getAttribute('r');
-    tl.fromTo(a, { attr: { 'stroke-dasharray': `0 ${C.toFixed(1)}` } }, { attr: { 'stroke-dasharray': fin }, duration: 1, ease: 'none' }, i * 0.6);
-  });
-  tl.fromTo($$('.sante-liste li', fig), { y: 12 }, { y: 0, stagger: 0.6, duration: 0.6 }, 0);
+/* ---------- roue : la roue S.A.N.T.É. se règle ; la forme d'or suit, et le lien emporte les réglages ---------- */
+function roue() {
+  const fig = $('[data-effet="roue"]');
+  if (!fig) return;
+  const ranges = $$('[data-roue]', fig), forme = $('[data-roue-forme]', fig), points = $$('[data-roue-point]', fig);
+  const bilan = $('[data-roue-bilan]', fig), lien = $('[data-roue-lien]', fig), base = lien.getAttribute('href');
+  const R = 118, C = 160;
+  const pt = (i, v) => { const a = (-90 + i * 72) * Math.PI / 180, r = (R * v) / 5; return [C + r * Math.cos(a), C + r * Math.sin(a)]; };
+  const vals = ranges.map((r) => +r.value);
+  const echelle = { k: 1 };
+  const dessiner = () => {
+    const p = vals.map((v, i) => pt(i, v * echelle.k));
+    forme.setAttribute('points', p.map((q) => q.map((n) => n.toFixed(1)).join(',')).join(' '));
+    points.forEach((c, i) => { c.setAttribute('cx', p[i][0].toFixed(1)); c.setAttribute('cy', p[i][1].toFixed(1)); });
+  };
+  const sur = bilan.dataset.sur;
+  const maj = () => {
+    ranges.forEach((r, i) => { vals[i] = +r.value; r.setAttribute('aria-valuetext', `${r.value} ${sur}`); $(`[data-roue-valeur="${i}"]`, fig).textContent = r.value; });
+    dessiner();
+    const min = Math.min(...vals), bas = ranges.filter((r, i) => vals[i] === min).map((r) => r.dataset.nom);
+    bilan.textContent = bas.length === vals.length ? bilan.dataset.egal : bilan.dataset.bas.replace('{x}', bas.join(', ').toLowerCase());
+    const note = `Roue S.A.N.T.É. : ${ranges.map((r, i) => `${r.dataset.nom.toLowerCase()} ${vals[i]}/5`).join(', ')}`;
+    lien.setAttribute('href', base.replace('#', `&note=${encodeURIComponent(note)}#`));
+  };
+  ranges.forEach((r) => r.addEventListener('input', maj));
+  maj();
+  /* Au défilement, la forme grandit depuis le centre jusqu'aux réglages. */
+  if (gsap && ST) gsap.fromTo(echelle, { k: 0.2 }, { k: 1, ease: 'none', onUpdate: dessiner, scrollTrigger: { trigger: fig, start: 'top 85%', end: 'center 55%', scrub: 0.5 } });
+}
+
+/* ---------- questions : celles qui sont cochées partent dans la demande ---------- */
+function questions() {
+  const z = $('[data-questions]');
+  if (!z) return;
+  const cases = $$('input[name="question"]', z), compte = $('[data-q-compte]', z), lien = $('[data-q-lien]', z), base = lien.getAttribute('href');
+  const maj = () => {
+    const cochees = cases.filter((x) => x.checked).map((x) => x.closest('label').textContent.trim());
+    const n = cochees.length;
+    compte.textContent = n === 0 ? compte.dataset.zero : n === 1 ? compte.dataset.un : compte.dataset.plusieurs.replace('{n}', n);
+    lien.setAttribute('href', n ? base.replace('#', `&note=${encodeURIComponent(cochees.join(' ; '))}#`) : base);
+  };
+  cases.forEach((x) => x.addEventListener('change', maj));
+  maj();
+}
+
+/* ---------- diplomes : les certificats, posés de travers, se redressent en arrivant ---------- */
+function diplomes() {
+  const ul = $('[data-effet="diplomes"]');
+  if (!ul || !gsap || !ST) return;
+  /* Seules les vignettes s'inclinent (les textes restent droits) ; la carte monte un peu. */
+  const vignettes = $$('.diplome-media', ul), items = $$('li', ul);
+  const st = { trigger: ul, start: 'top 95%', end: 'top 50%', scrub: 0.5 };
+  gsap.fromTo(vignettes, { rotate: (i) => [-3.5, 3, -2.5, 3.5, -3][i % 5] }, { rotate: 0, ease: 'none', stagger: 0.06, scrollTrigger: st });
+  gsap.fromTo(items, { y: (i) => 24 + (i % 2) * 12 }, { y: 0, ease: 'none', stagger: 0.06, scrollTrigger: { ...st } });
 }
 
 /* ---------- cadran : l'heure offerte se trace, puis tourne doucement au défilement ---------- */
@@ -288,9 +377,10 @@ async function demande() {
   const cocher = (v) => { const r = $(`input[name="seance"][value="${CSS.escape(v)}"]`, root); if (r) r.checked = true; };
   if (p.get('seance')) cocher(p.get('seance'));
   if (p.get('sujet')) { const s = $('select[name="sujet"]', root); if (s && [...s.options].some((o) => o.value === p.get('sujet'))) s.value = p.get('sujet'); }
+  if (p.get('note')) { const t = $('textarea[name="clarifier"]', root); if (t) t.value = p.get('note').slice(0, 600); }
   $$('[data-choix-seance]').forEach((b) => b.addEventListener('click', () => { cocher(b.dataset.choixSeance); aller(root); }));
   root.addEventListener('formulaire:envoye', () => { const fin = $('.fpe__fin', root); if (fin) setTimeout(() => aller(fin), 80); });
-  try { const m = await import('./modules/formulaire-par-etapes.js?v=1'); m.init(root, { defilement: true }); } catch (err) { console.error('[site] formulaire', err); }
+  try { const m = await import('./modules/formulaire-par-etapes.js?v=2'); m.init(root, { defilement: true }); } catch (err) { console.error('[site] formulaire', err); }
 }
 
 /* ---------- Ouverture commune : lignes du titre, puis le reste du premier écran ---------- */
@@ -304,7 +394,7 @@ function premierEcran(tl, a) {
 
 demarrer({
   preparer() {
-    [halo, orienteur, etapes, formules, roles, sigles, etoiles, lueur, visionneuse, verbes, seances, reglettes, spheres, cadran, rayons, demande].forEach((f) => { try { f(); } catch (err) { console.error('[site]', f.name, err); } });
+    [halo, orienteur, piste, etapes, formules, roles, sigles, etoiles, lueur, visionneuse, diplomes, verbes, seances, reglettes, roue, questions, cadran, rayons, demande].forEach((f) => { try { f(); } catch (err) { console.error('[site]', f.name, err); } });
   },
   /* Intro : un point d'or s'allume, le nom apparaît, le point file vers l'objet de la page et le noir s'ouvre en cercle depuis lui. */
   jouer() {

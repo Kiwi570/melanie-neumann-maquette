@@ -3,6 +3,9 @@
 import { html, brut } from '../../outils/gabarit.mjs';
 
 const navigation = (c) => c.site.navigation.filter((cle) => c.pages[cle] && (c.pages[cle].langues || c.langues).includes(c.l));
+/* Raccourcis vers une section, insérés juste après leur page (site.json, navigationAncres) : « Bilans » après Carrière. */
+const ancres = (c, cle, classe = '') => (c.site.navigationAncres || []).filter((a) => a.apres === cle).map((a) => html`<a href="${c.url(a.page, a.ancre)}"${classe ? brut(` class="${classe}"`) : ''} data-libelle="${c.libelle(a.page)}">${c.t(a.texte)}</a>`);
+const avecAncres = (c, cles, rendre, classe) => cles.flatMap((k) => [rendre(k), ...ancres(c, k, classe)]);
 
 function tete(c) {
   const p = c.page, cle = p.cle;
@@ -56,10 +59,11 @@ function entete(c) {
       <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="entete-nom"><span>${c.site.nom}</span><small>${c.t('commun.sousNom')}</small></span>
     </a>
     <nav data-nav aria-label="${c.s('commun.navigation')}">
-      <ul>${navigation(c).filter((k) => k !== 'accueil' && k !== (c.site.actionEntete || {}).page).map((k) => html`<li>${c.lien(k)}</li>`)}</ul>
+      <ul>${avecAncres(c, navigation(c).filter((k) => k !== 'accueil' && k !== (c.site.actionEntete || {}).page), (k) => c.lien(k)).map((a) => html`<li>${a}</li>`)}</ul>
     </nav>
     <div class="entete-actions">
       ${autreLangue.map((a) => html`<a class="entete-langue" href="${a.url}" hreflang="${a.l}" lang="${a.l}" data-langue="${a.l}" aria-label="${c.s('commun.langueAutre')}">${a.l}</a>`)}
+      <a class="entete-tel" href="tel:${c.site.contact.telephoneLien}" aria-label="${c.s('commun.appeler')} ${c.site.contact.telephone}">${c.site.contact.telephone}</a>
       ${c.site.actionEntete ? html`<a class="bouton entete-action" href="${c.url(c.site.actionEntete.page, c.site.actionEntete.ancre || '')}" data-libelle="${c.libelle(c.site.actionEntete.page)}">${c.t('commun.actionEntete')}</a>` : ''}
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="${c.s('commun.menu')}" data-libelle-fermer="${c.s('commun.fermer')}"><span data-libelle-bouton>${c.t('commun.menu')}</span></button>
       <a class="menu-sansjs" href="#menu" data-menu-lien>${c.t('commun.menu')}</a>
@@ -84,7 +88,7 @@ function entete(c) {
 <span id="menu-ferme" aria-hidden="true"></span>
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="${c.s('commun.menu')}">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">${c.t('commun.fermer')}</a></p>
-  <ul>${navigation(c).map((k, i) => html`<li style="--i:${i}">${c.lien(k, { classe: 'menu-lien' })}</li>`)}</ul>
+  <ul>${avecAncres(c, navigation(c), (k) => c.lien(k, { classe: 'menu-lien' }), 'menu-lien').map((a, i) => html`<li style="--i:${i}">${a}</li>`)}</ul>
   <p class="menu-actions"><a class="bouton" href="${c.url('seance', 'demande')}" data-libelle="${c.libelle('seance')}">${c.t('commun.finReserver')}</a> <a class="bouton bouton--contour" href="tel:${c.site.contact.telephoneLien}">${c.t('commun.appeler')} ${c.site.contact.telephone}</a></p>
   ${autreLangue.map((a) => html`<p><a class="entete-langue" href="${a.url}" hreflang="${a.l}" lang="${a.l}" data-langue="${a.l}">${c.s('commun.langueAutre')}</a></p>`)}
 </div>`;
@@ -106,7 +110,7 @@ function pied(c) {
     </div>
     <nav aria-label="${c.s('commun.sommaire')}">
       <p class="pied-titre">${c.t('commun.sommaire')}</p>
-      <ul>${navigation(c).map((p) => html`<li>${c.lien(p)}</li>`)}</ul>
+      <ul>${avecAncres(c, navigation(c), (p) => c.lien(p)).map((a) => html`<li>${a}</li>`)}</ul>
     </nav>
     <div>
       <p class="pied-titre">${c.t('commun.reseaux')}</p>

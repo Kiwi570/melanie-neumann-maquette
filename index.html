@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1" data-curseur>
+<html lang="fr" data-v="2" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -36,14 +36,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <link rel="preload" href="/assets/fonts/dm-serif-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/dm-serif-display-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/manrope-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#0E0C0A">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -74,9 +74,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="entete-nom"><span>Mélanie Neumann</span><small>Carrière &amp; Bien-être</small></span>
     </a>
     <nav data-nav aria-label="Navigation principale">
-      <ul><li><a href="/carriere" data-libelle="Carrière &amp; talents">Carrière &amp; talents</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/bien-etre" data-libelle="Bien-être">Bien-être</a></li></ul>
+      <ul><li><a href="/carriere" data-libelle="Carrière &amp; talents">Carrière &amp; talents</a></li><li><a href="/carriere#bilans" data-libelle="Carrière &amp; talents">Bilans</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/bien-etre" data-libelle="Bien-être">Bien-être</a></li></ul>
     </nav>
     <div class="entete-actions">
+      <a class="entete-tel" href="tel:+33623155532" aria-label="Appeler 06 23 15 55 32">06 23 15 55 32</a>
       <a class="bouton entete-action" href="/seance#demande" data-libelle="Séance offerte">Séance offerte</a>
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
       <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
@@ -101,7 +102,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <span id="menu-ferme" aria-hidden="true"></span>
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
-  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/carriere" class="menu-lien" data-libelle="Carrière &amp; talents">Carrière &amp; talents</a></li><li style="--i:2"><a href="/entreprises" class="menu-lien" data-libelle="Entreprises">Entreprises</a></li><li style="--i:3"><a href="/bien-etre" class="menu-lien" data-libelle="Bien-être">Bien-être</a></li><li style="--i:4"><a href="/seance" class="menu-lien" data-libelle="Séance offerte">Séance offerte</a></li></ul>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/carriere" class="menu-lien" data-libelle="Carrière &amp; talents">Carrière &amp; talents</a></li><li style="--i:2"><a href="/carriere#bilans" class="menu-lien" data-libelle="Carrière &amp; talents">Bilans</a></li><li style="--i:3"><a href="/entreprises" class="menu-lien" data-libelle="Entreprises">Entreprises</a></li><li style="--i:4"><a href="/bien-etre" class="menu-lien" data-libelle="Bien-être">Bien-être</a></li><li style="--i:5"><a href="/seance" class="menu-lien" data-libelle="Séance offerte">Séance offerte</a></li></ul>
   <p class="menu-actions"><a class="bouton" href="/seance#demande" data-libelle="Séance offerte">Réserver ma séance offerte</a> <a class="bouton bouton--contour" href="tel:+33623155532">Appeler 06 23 15 55 32</a></p>
 </div>
 <main id="contenu" tabindex="-1">
@@ -130,211 +131,104 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="conteneur orienteur-grille">
     <div class="orienteur-tete">
       <p class="surtitre ">Par où commencer</p>
-      <h2 class="titre-section " data-anime="lignes">Où en <span class="colle"><em>êtes-vous</em> ?</span></h2>
-      <p class="orienteur-texte">Choisissez la situation qui vous ressemble : voici l’accompagnement par lequel on commence le plus souvent.</p>
-      <ul class="orienteur-liste" data-anime="cascade" aria-label="Votre situation"><li><button type="button" class="orienteur-choix" data-situation="voie" aria-pressed="true" aria-controls="orienteur-fiche">Je cherche ma voie</button></li><li><button type="button" class="orienteur-choix" data-situation="emploi" aria-pressed="false" aria-controls="orienteur-fiche">Je cherche un emploi</button></li><li><button type="button" class="orienteur-choix" data-situation="evoluer" aria-pressed="false" aria-controls="orienteur-fiche">Je veux évoluer</button></li><li><button type="button" class="orienteur-choix" data-situation="reconversion" aria-pressed="false" aria-controls="orienteur-fiche">Je veux me reconvertir</button></li><li><button type="button" class="orienteur-choix" data-situation="creer" aria-pressed="false" aria-controls="orienteur-fiche">Je crée mon entreprise</button></li><li><button type="button" class="orienteur-choix" data-situation="diriger" aria-pressed="false" aria-controls="orienteur-fiche">Je dirige une activité</button></li><li><button type="button" class="orienteur-choix" data-situation="equipe" aria-pressed="false" aria-controls="orienteur-fiche">Je manage une équipe</button></li><li><button type="button" class="orienteur-choix" data-situation="equilibre" aria-pressed="false" aria-controls="orienteur-fiche">Je veux retrouver l’équilibre</button></li></ul>
+      <h2 class="titre-section " data-anime="lignes">Où en <span class="colle">êtes-vous ?</span></h2>
+      <p class="orienteur-texte">Deux questions, et votre point de départ se dessine.</p>
+      <div class="orienteur-question" role="group" aria-labelledby="oq1">
+        <p class="orienteur-q" id="oq1"><span class="orienteur-qn" aria-hidden="true">1</span>Votre situation</p>
+        <ul class="orienteur-liste orienteur-liste--situations" data-anime="cascade"><li><button type="button" class="orienteur-choix" data-situation="voie" aria-pressed="false" aria-controls="orienteur-fiche">Je cherche ma voie</button></li><li><button type="button" class="orienteur-choix" data-situation="emploi" aria-pressed="false" aria-controls="orienteur-fiche">Je cherche un emploi</button></li><li><button type="button" class="orienteur-choix" data-situation="evoluer" aria-pressed="false" aria-controls="orienteur-fiche">Je veux évoluer ou me reconvertir</button></li><li><button type="button" class="orienteur-choix" data-situation="entreprendre" aria-pressed="false" aria-controls="orienteur-fiche">Je crée ou je dirige une activité</button></li><li><button type="button" class="orienteur-choix" data-situation="equipe" aria-pressed="false" aria-controls="orienteur-fiche">Je manage une équipe</button></li><li><button type="button" class="orienteur-choix" data-situation="equilibre" aria-pressed="false" aria-controls="orienteur-fiche">Je veux retrouver l’équilibre</button></li></ul>
+      </div>
+      <div class="orienteur-question" role="group" aria-labelledby="oq2">
+        <p class="orienteur-q" id="oq2"><span class="orienteur-qn" aria-hidden="true">2</span>Votre façon d’avancer</p>
+        <ul class="orienteur-liste orienteur-liste--formules"><li><button type="button" class="orienteur-choix" data-formule="pouce" aria-pressed="false" aria-controls="orienteur-fiche">Une séance pour débloquer</button></li><li><button type="button" class="orienteur-choix" data-formule="main" aria-pressed="false" aria-controls="orienteur-fiche">Pas à pas, avec Mélanie</button></li><li><button type="button" class="orienteur-choix" data-formule="cote" aria-pressed="false" aria-controls="orienteur-fiche">En groupe, en équipe ou en famille</button></li></ul>
+      </div>
     </div>
-    <div class="orienteur-fiche" id="orienteur-fiche" aria-live="polite" data-visuel data-effet="orienteur">
-      <article class="fiche" data-fiche="voie">
-        <p class="fiche-pour">Pour vous · <span>Je cherche ma voie</span></p>
-        <h3 class="fiche-titre">Bilan d’orientation</h3>
-        <p class="fiche-detail">5 séances pour identifier vos talents, choisir une voie et construire votre projet (méthode B.I.L.A.N.©).</p>
-        <p class="fiche-pole">Pôle Carrière &amp; talents</p>
-        <p class="fiche-actions">
-          <a class="bouton" href="/seance?seance=point-carriere&amp;sujet=Orientation#demande" data-libelle="Séance offerte">Séance point carrière offerte</a>
-          <a href="/carriere#bilans" class="lien-fleche" data-libelle="Carrière &amp; talents">Voir le détail</a>
-        </p>
-      </article><article class="fiche" data-fiche="emploi" hidden>
-        <p class="fiche-pour">Pour vous · <span>Je cherche un emploi</span></p>
-        <h3 class="fiche-titre">Recherche d’emploi</h3>
-        <p class="fiche-detail">Analyse des offres, CV, lettre, préparation des entretiens, pitch de parcours et prise de poste (méthode E.M.P.L.O.I.©).</p>
-        <p class="fiche-pole">Pôle Carrière &amp; talents</p>
-        <p class="fiche-actions">
-          <a class="bouton" href="/seance?seance=point-carriere&amp;sujet=Emploi#demande" data-libelle="Séance offerte">Séance point carrière offerte</a>
-          <a href="/carriere#thematiques" class="lien-fleche" data-libelle="Carrière &amp; talents">Voir le détail</a>
-        </p>
-      </article><article class="fiche" data-fiche="evoluer" hidden>
-        <p class="fiche-pour">Pour vous · <span>Je veux évoluer</span></p>
-        <h3 class="fiche-titre">Bilan de carrière ou de compétences</h3>
-        <p class="fiche-detail">Faire le point, valider vos acquis par la VAE, préparer une promotion : de 3 à 8 séances selon le bilan.</p>
-        <p class="fiche-pole">Pôle Carrière &amp; talents</p>
-        <p class="fiche-actions">
-          <a class="bouton" href="/seance?seance=point-carriere&amp;sujet=%C3%89volution#demande" data-libelle="Séance offerte">Séance point carrière offerte</a>
-          <a href="/carriere#bilans" class="lien-fleche" data-libelle="Carrière &amp; talents">Voir le détail</a>
-        </p>
-      </article><article class="fiche" data-fiche="reconversion" hidden>
-        <p class="fiche-pour">Pour vous · <span>Je veux me reconvertir</span></p>
-        <h3 class="fiche-titre">Bilan de compétences</h3>
-        <p class="fiche-detail">5 à 8 séances pour faire le point sur vos aspirations et vos atouts, et définir un nouveau projet professionnel (méthode ORIENTACTION®).</p>
-        <p class="fiche-pole">Pôle Carrière &amp; talents</p>
-        <p class="fiche-actions">
-          <a class="bouton" href="/seance?seance=point-carriere&amp;sujet=Reconversion#demande" data-libelle="Séance offerte">Séance point carrière offerte</a>
-          <a href="/carriere#bilans" class="lien-fleche" data-libelle="Carrière &amp; talents">Voir le détail</a>
-        </p>
-      </article><article class="fiche" data-fiche="creer" hidden>
-        <p class="fiche-pour">Pour vous · <span>Je crée mon entreprise</span></p>
-        <h3 class="fiche-titre">Création d’entreprise</h3>
-        <p class="fiche-detail">De l’idée au lancement : création d’entreprise (méthode C.R.E.A.) et audit de création, pour partir sur des bases solides.</p>
-        <p class="fiche-pole">Pôle Entreprises &amp; dirigeants</p>
-        <p class="fiche-actions">
-          <a class="bouton" href="/seance?seance=diagnostic&amp;sujet=Cr%C3%A9ation%20d%E2%80%99entreprise#demande" data-libelle="Séance offerte">Séance diagnostic entrepreneur offerte</a>
-          <a href="/entreprises#thematiques" class="lien-fleche" data-libelle="Entreprises">Voir le détail</a>
-        </p>
-      </article><article class="fiche" data-fiche="diriger" hidden>
-        <p class="fiche-pour">Pour vous · <span>Je dirige une activité</span></p>
-        <h3 class="fiche-titre">Coaching de dirigeant</h3>
-        <p class="fiche-detail">3 à 10 séances autour d’objectifs définis : vision, pilotage, tarifs, clients, leadership. Bilan de dirigeant en 3 séances (V.I.P.©).</p>
-        <p class="fiche-pole">Pôle Entreprises &amp; dirigeants</p>
-        <p class="fiche-actions">
-          <a class="bouton" href="/seance?seance=diagnostic&amp;sujet=Pilotage%20d%E2%80%99activit%C3%A9#demande" data-libelle="Séance offerte">Séance diagnostic entrepreneur offerte</a>
-          <a href="/entreprises#coachings" class="lien-fleche" data-libelle="Entreprises">Voir le détail</a>
-        </p>
-      </article><article class="fiche" data-fiche="equipe" hidden>
-        <p class="fiche-pour">Pour vous · <span>Je manage une équipe</span></p>
-        <h3 class="fiche-titre">Management et cohésion</h3>
-        <p class="fiche-detail">Harmonie et cohésion d’équipe, analyse de pratiques, recrutement et intégration, gestion de conflits.</p>
-        <p class="fiche-pole">Pôle Entreprises &amp; dirigeants</p>
-        <p class="fiche-actions">
-          <a class="bouton" href="/seance?seance=diagnostic&amp;sujet=Management%20%2F%20RH#demande" data-libelle="Séance offerte">Séance diagnostic entrepreneur offerte</a>
-          <a href="/entreprises#thematiques" class="lien-fleche" data-libelle="Entreprises">Voir le détail</a>
-        </p>
-      </article><article class="fiche" data-fiche="equilibre" hidden>
-        <p class="fiche-pour">Pour vous · <span>Je veux retrouver l’équilibre</span></p>
-        <h3 class="fiche-titre">Coaching Équilibre</h3>
-        <p class="fiche-detail">Des séances à la demande pour mieux vous connaître, apprivoiser le stress et équilibrer vos sphères de vie.</p>
-        <p class="fiche-pole">Pôle Bien-être &amp; équilibre</p>
-        <p class="fiche-actions">
-          <a class="bouton" href="/seance?seance=point-carriere&amp;sujet=Bien-%C3%AAtre#demande" data-libelle="Séance offerte">Séance point carrière offerte</a>
-          <a href="/bien-etre#objectifs" class="lien-fleche" data-libelle="Bien-être">Voir le détail</a>
-        </p>
-      </article>
-      <span class="fiche-anneau" aria-hidden="true"></span>
+    <div class="orienteur-fiche" id="orienteur-fiche" data-visuel data-effet="orienteur" data-etape="0">
+      <div class="trajectoire" aria-hidden="true">
+        <svg viewBox="0 0 600 110">
+          <path class="traj-fond" d="M30 84 C 150 84, 190 30, 300 30 S 470 86, 570 44"/>
+          <path class="traj-or" d="M30 84 C 150 84, 190 30, 300 30 S 470 86, 570 44" pathLength="100" stroke-dasharray="100 100" stroke-dashoffset="100"/>
+          <circle class="traj-n traj-n1" cx="30" cy="84" r="8"/>
+          <circle class="traj-n traj-n2" cx="300" cy="30" r="8"/>
+          <circle class="traj-n traj-n3" cx="570" cy="44" r="10"/>
+        </svg>
+        <ol class="traj-etiquettes"><li>Vous</li><li data-ref="etiquette-formule">Formule</li><li>1 h offerte</li></ol>
+      </div>
+      <div class="fiche" aria-live="polite">
+        <p class="fiche-pour" data-ref="pour">Par où commencer</p>
+        <h3 class="fiche-titre" data-ref="titre">Votre point de départ s’affiche ici</h3>
+        <p class="fiche-detail" data-ref="detail">Répondez aux deux questions : l’accompagnement par lequel on commence le plus souvent s’inscrit ici, avec sa formule.</p>
+        <p class="fiche-formule" data-ref="formule" hidden></p>
+        <p class="fiche-actions"><a class="bouton" data-ref="lien" href="/seance#demande" data-libelle="Séance offerte">Réserver ma séance offerte</a> <a class="lien-fleche fiche-voir" data-ref="voir" href="/carriere" data-libelle="Carrière &amp; talents" hidden>Voir le détail</a></p>
+        <p class="fiche-ensuite">Ensuite : réponse sous 48 heures pour fixer votre heure offerte, au cabinet ou en visio. Le programme et son budget se décident ensemble.</p>
+        <span hidden data-ref="texte-etape2">Encore une question : comment aimeriez-vous avancer ?</span>
+      </div>
     </div>
   </div>
+  <script type="application/json" id="orienteur-donnees">{"situations":[{"cle":"voie","libelle":"Je cherche ma voie","titre":"Bilan d’orientation","detail":"5 séances pour identifier vos talents, choisir une voie et construire votre projet (méthode B.I.L.A.N.©).","lien":"/seance?seance=point-carriere&sujet=Orientation#demande","voir":"/carriere#bilans"},{"cle":"emploi","libelle":"Je cherche un emploi","titre":"Recherche d’emploi","detail":"Analyse des offres, CV, lettre, préparation des entretiens, pitch de parcours et prise de poste (méthode E.M.P.L.O.I.©).","lien":"/seance?seance=point-carriere&sujet=Emploi#demande","voir":"/carriere#thematiques"},{"cle":"evoluer","libelle":"Je veux évoluer ou me reconvertir","titre":"Bilan de compétences ou de carrière","detail":"Faire le point, valider vos acquis par la VAE ou définir un nouveau projet : bilan de carrière en 3 séances (360©) ou de compétences en 5 à 8 (ORIENTACTION®).","lien":"/seance?seance=point-carriere&sujet=Bilan%20de%20comp%C3%A9tences#demande","voir":"/carriere#bilans"},{"cle":"entreprendre","libelle":"Je crée ou je dirige une activité","titre":"Création et coaching de dirigeant","detail":"De l’idée au lancement (méthode C.R.E.A.), puis 3 à 10 séances de coaching : vision, pilotage, tarifs, clients, leadership.","lien":"/seance?seance=diagnostic&sujet=Cr%C3%A9ation%20d%E2%80%99entreprise#demande","voir":"/entreprises#coachings"},{"cle":"equipe","libelle":"Je manage une équipe","titre":"Management et cohésion","detail":"Harmonie et cohésion d’équipe, analyse de pratiques, recrutement et intégration, gestion de conflits.","lien":"/seance?seance=diagnostic&sujet=Management%20%2F%20RH#demande","voir":"/entreprises#thematiques"},{"cle":"equilibre","libelle":"Je veux retrouver l’équilibre","titre":"Coaching Équilibre","detail":"Des séances à la demande pour mieux vous connaître, apprivoiser le stress et équilibrer vos sphères de vie.","lien":"/seance?seance=bien-etre&sujet=Bien-%C3%AAtre#demande","voir":"/bien-etre#objectifs"}],"formules":[{"cle":"pouce","titre":"Coup de Pouce","court":"une séance unique, avec un support pédagogique"},{"cle":"main","titre":"Main dans la Main","court":"des séances individuelles, au rythme de votre projet"},{"cle":"cote","titre":"Côte à Côte","court":"des séances collectives, avec un programme adapté"}]}</script>
 </section>
-<section class="poles" id="accompagnements">
+<section class="clair poles suite" id="accompagnements">
   <div class="conteneur">
-    <p class="surtitre ">Quatre accompagnements</p>
-    <h2 class="titre-section titre-large" data-anime="lignes">Un accompagnement <em>global</em> et personnalisé, tout au long de votre parcours</h2>
+    <p class="surtitre ">Trois accompagnements</p>
+    <h2 class="titre-section " data-anime="lignes">Un accompagnement global et personnalisé</h2>
   </div>
-  <div class="poles-piste" tabindex="0" role="region" aria-label="Quatre accompagnements">
+  <div class="poles-piste" tabindex="0" role="region" aria-label="Trois accompagnements" data-piste>
     <article class="pole" data-fx="vitesse" data-fx-force="2" style="--i:0">
       <figure class="media pole-media" data-grok data-fx="zoom" style="--cadrage:50% 45%;aspect-ratio:4 / 5">
   <picture>
-    <img src="/assets/images/grok/accueil-carriere-1600.webp" srcset="/assets/images/grok/accueil-carriere-1024.webp 1024w, /assets/images/grok/accueil-carriere-1168.webp 1168w, /assets/images/grok/accueil-carriere-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 24vw" alt="Une personne de dos, à un bureau face à une fenêtre ouverte sur les collines" width="1600" height="2000" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/accueil-carriere-1600.webp" srcset="/assets/images/grok/accueil-carriere-1024.webp 1024w, /assets/images/grok/accueil-carriere-1168.webp 1168w, /assets/images/grok/accueil-carriere-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 31vw" alt="Une personne de dos, à un bureau face à une fenêtre ouverte sur les collines" width="1600" height="2000" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
       <div class="pole-texte">
-        <h3 class="pole-titre">Carrière</h3>
-        <p class="pole-mots">Orientation · Emploi · Transitions</p>
-        <p>Trouver sa voie, décrocher un emploi, évoluer, changer de poste ou de métier.</p>
-        <a href="/carriere" class="lien-fleche" data-libelle="Carrière &amp; talents">Découvrir<span class="visuellement-cache"> : Carrière</span></a>
+        <h3 class="pole-titre">Carrière &amp; talents</h3>
+        <p class="pole-mots">Orientation · Emploi · Bilans · VAE</p>
+        <p>Trouver sa voie, décrocher un emploi, faire le point par un bilan, évoluer ou changer de métier.</p>
+        <a href="/carriere" class="lien-fleche" data-libelle="Carrière &amp; talents" aria-label="Découvrir : Carrière & talents">Découvrir</a>
       </div>
     </article><article class="pole" data-fx="vitesse" data-fx-force="2" style="--i:1">
       <figure class="media pole-media" data-grok data-fx="zoom" style="--cadrage:50% 45%;aspect-ratio:4 / 5">
   <picture>
-    <img src="/assets/images/grok/accueil-entreprise-1600.webp" srcset="/assets/images/grok/accueil-entreprise-1024.webp 1024w, /assets/images/grok/accueil-entreprise-1168.webp 1168w, /assets/images/grok/accueil-entreprise-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 24vw" alt="Une petite équipe de dos autour d’une table de travail, en fin de journée" width="1600" height="2000" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/accueil-entreprise-1600.webp" srcset="/assets/images/grok/accueil-entreprise-1024.webp 1024w, /assets/images/grok/accueil-entreprise-1168.webp 1168w, /assets/images/grok/accueil-entreprise-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 31vw" alt="Une petite équipe de dos autour d’une table de travail, en fin de journée" width="1600" height="2000" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
       <div class="pole-texte">
-        <h3 class="pole-titre">Entreprise</h3>
-        <p class="pole-mots">Création · Management · Appui RH</p>
+        <h3 class="pole-titre">Entreprises &amp; dirigeants</h3>
+        <p class="pole-mots">Création · Pilotage · Management · RH</p>
         <p>Créer, diriger, recruter, faire grandir une équipe et sécuriser les transitions.</p>
-        <a href="/entreprises" class="lien-fleche" data-libelle="Entreprises">Découvrir<span class="visuellement-cache"> : Entreprise</span></a>
+        <a href="/entreprises" class="lien-fleche" data-libelle="Entreprises" aria-label="Découvrir : Entreprises & dirigeants">Découvrir</a>
       </div>
     </article><article class="pole" data-fx="vitesse" data-fx-force="2" style="--i:2">
       <figure class="media pole-media" data-grok data-fx="zoom" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
   <picture>
-    <img src="/assets/images/grok/accueil-talents-1600.webp" srcset="/assets/images/grok/accueil-talents-1024.webp 1024w, /assets/images/grok/accueil-talents-1168.webp 1168w, /assets/images/grok/accueil-talents-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 24vw" alt="Des cartes vierges classées en groupes sur une table en noyer" width="1600" height="2000" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/accueil-bienetre-1600.webp" srcset="/assets/images/grok/accueil-bienetre-1024.webp 1024w, /assets/images/grok/accueil-bienetre-1168.webp 1168w, /assets/images/grok/accueil-bienetre-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 31vw" alt="Un fauteuil en lin près d’une fenêtre, une tasse de tisane fumante" width="1600" height="2000" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
       <div class="pole-texte">
-        <h3 class="pole-titre">Talents</h3>
-        <p class="pole-mots">Bilans · Profils · Compétences</p>
-        <p>Bilan de compétences, d’orientation ou de carrière, profils de personnalité, VAE.</p>
-        <a href="/carriere#bilans" class="lien-fleche" data-libelle="Carrière &amp; talents">Découvrir<span class="visuellement-cache"> : Talents</span></a>
-      </div>
-    </article><article class="pole" data-fx="vitesse" data-fx-force="2" style="--i:3">
-      <figure class="media pole-media" data-grok data-fx="zoom" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
-  <picture>
-    <img src="/assets/images/grok/accueil-bienetre-1600.webp" srcset="/assets/images/grok/accueil-bienetre-1024.webp 1024w, /assets/images/grok/accueil-bienetre-1168.webp 1168w, /assets/images/grok/accueil-bienetre-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 24vw" alt="Un fauteuil en lin près d’une fenêtre, une tasse de tisane fumante" width="1600" height="2000" loading="lazy" decoding="async">
-  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
-</figure>
-      <div class="pole-texte">
-        <h3 class="pole-titre">Bien-être</h3>
-        <p class="pole-mots">Qualité de vie · Équilibre · Épanouissement</p>
-        <p>Mieux se connaître, gérer son stress, retrouver l’équilibre, au travail comme à la maison.</p>
-        <a href="/bien-etre" class="lien-fleche" data-libelle="Bien-être">Découvrir<span class="visuellement-cache"> : Bien-être</span></a>
+        <h3 class="pole-titre">Bien-être &amp; équilibre</h3>
+        <p class="pole-mots">Stress · Équilibre · Qualité de vie</p>
+        <p>Mieux se connaître, apprivoiser le stress, retrouver l’équilibre, au travail comme à la maison.</p>
+        <a href="/bien-etre" class="lien-fleche" data-libelle="Bien-être" aria-label="Découvrir : Bien-être & équilibre">Découvrir</a>
       </div>
     </article>
   </div>
+  <p class="poles-points" aria-hidden="true" data-points><span class="actif"></span><span></span><span></span></p>
 </section>
-<section class="clair etapes" id="methode">
-  <div class="conteneur">
-    <div class="etapes-tete">
-      <p class="surtitre ">La méthode</p>
-      <h2 class="titre-section " data-anime="lignes">Trois temps, <em>à votre rythme</em></h2>
-      <p>Chaque accompagnement est co-construit selon vos besoins, vos objectifs et votre budget.</p>
-    </div>
-    <div class="etapes-corps">
-    <div class="etapes-fil" data-effet="etapes" data-visuel aria-hidden="true"><span class="etapes-trait"></span><span class="etapes-point"></span></div>
-    <ol class="etapes-liste"><li class="etape">
-      <span class="etape-n" aria-hidden="true">1</span>
-      <h3>Entretien découverte <span class="pastille-or">Offert</span></h3>
-      <p>Un premier échange pour poser le diagnostic : vos besoins, vos attentes, vos objectifs et les modalités qui vous conviennent.</p>
-    </li><li class="etape">
-      <span class="etape-n" aria-hidden="true">2</span>
-      <h3>Programme adapté</h3>
-      <p>Nous choisissons ensemble les prestations, ou nous les construisons à deux à partir des thèmes retenus.</p>
-    </li><li class="etape">
-      <span class="etape-n" aria-hidden="true">3</span>
-      <h3>Déroulé</h3>
-      <p>Contractualisation, démarrage, outils et supports mis à votre disposition, points et ajustements réguliers.</p>
-    </li></ol>
-    </div>
-  </div>
-</section>
-<section class="formules" id="formules">
-  <div class="conteneur">
-    <div class="formules-tete">
-      <p class="surtitre ">Trois façons d’avancer</p>
-      <h2 class="titre-section " data-anime="lignes">Seul, à deux <em>ou ensemble</em></h2>
-      <p>Individuel ou collectif, ponctuel ou dans la durée, à la carte ou sur mesure.</p>
-    </div>
-    <ul class="formules-liste" data-effet="formules" data-visuel><li class="formule formule--pouce">
-      <div class="formule-scene" aria-hidden="true"><span class="formule-point" style="--i:0"></span></div>
-      <h3>Coup de Pouce</h3>
-      <p class="formule-sous">Méthode ponctuelle</p>
-      <p>Une séance unique, avec un support pédagogique, en séance ou en autonomie : pour débloquer une situation ou amorcer un changement.</p>
-    </li><li class="formule formule--main">
-      <div class="formule-scene" aria-hidden="true"><span class="formule-point" style="--i:0"></span><span class="formule-point" style="--i:1"></span></div>
-      <h3>Main dans la Main</h3>
-      <p class="formule-sous">Méthode accompagnée</p>
-      <p>Des séances individuelles et personnalisées, au rythme de votre projet.</p>
-    </li><li class="formule formule--cote">
-      <div class="formule-scene" aria-hidden="true"><span class="formule-point" style="--i:0"></span><span class="formule-point" style="--i:1"></span><span class="formule-point" style="--i:2"></span><span class="formule-point" style="--i:3"></span><span class="formule-point" style="--i:4"></span><span class="formule-point" style="--i:5"></span><span class="formule-point" style="--i:6"></span></div>
-      <h3>Côte à Côte</h3>
-      <p class="formule-sous">Méthode collective guidée</p>
-      <p>Des séances de groupe, d’équipe ou de famille, avec une animation, un programme et une durée adaptés.</p>
-    </li></ul>
-  </div>
-</section>
-<section class="clair melanie" id="melanie">
+<section class="melanie" id="melanie">
   <div class="conteneur melanie-grille">
     <figure class="media melanie-media" data-fx="parallaxe" data-fx-force="8" style="--cadrage:46% 32%;aspect-ratio:4 / 5">
   <picture>
-    <img src="/assets/images/portrait-sourire-1280.webp" srcset="/assets/images/portrait-sourire-640.webp 640w, /assets/images/portrait-sourire-960.webp 960w, /assets/images/portrait-sourire-1280.webp 1280w, /assets/images/portrait-sourire-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 40vw" alt="Mélanie Neumann, le visage appuyé sur la main, souriante" width="1280" height="1600" loading="lazy" decoding="async">
+    <img src="/assets/images/portrait-sourire-1280.webp" srcset="/assets/images/portrait-sourire-640.webp 640w, /assets/images/portrait-sourire-960.webp 960w, /assets/images/portrait-sourire-1280.webp 1280w, /assets/images/portrait-sourire-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 40vw" alt="Mélanie Neumann, le visage appuyé sur la main, souriante" width="1280" height="1600" loading="lazy" decoding="async">
   </picture>
 </figure>
     <div class="melanie-texte">
       <p class="surtitre ">Votre interlocutrice</p>
       <h2 class="titre-section titre-large" data-anime="lignes">Mélanie <em>Neumann</em></h2>
+      <blockquote class="melanie-citation"><p>Replacer l’humain au cœur de la performance, de l’épanouissement et de la réussite.</p></blockquote>
       <ul class="roles" data-effet="roles" aria-label="Ses trois rôles">
         <li>Agitatrice de changement</li><li>Révélatrice de potentiel</li><li>Facilitatrice en réussite</li>
       </ul>
       <p>Après 13 années dans le secteur de la santé, j’ai fait ma propre reconversion vers le coaching et l’évolution professionnelle. Depuis plus de 10 ans, j’accompagne les transitions : évolutions de carrière, reconversions, prises de poste, projets d’entreprise et questions de management.</p>
-      <p>Ma conviction : replacer l’humain au cœur de la performance, de l’épanouissement et de la réussite. Mes valeurs : bienveillance, exigence, éthique et humanisme.</p>
-      <dl class="chiffres-or">
+      <p>Mes valeurs : bienveillance, exigence, éthique et humanisme.</p>
+      <dl class="chiffres">
         <div><dt><span data-compteur="10">10</span>+</dt><dd>ans d’accompagnement des transitions</dd></div>
         <div><dt><span data-compteur="13">13</span></dt><dd>années dans le secteur de la santé</dd></div>
         <div><dt><span data-compteur="1000">1 000</span>+</dt><dd>personnes accompagnées</dd></div>
@@ -342,52 +236,84 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </dl>
     </div>
   </div>
-  <div class="conteneur diplomes" id="diplomes">
-    <h3 class="diplomes-titre">Diplômes et certifications</h3>
-    <p class="diplomes-aide"><span class="aide-toucher">Touchez un certificat pour l’agrandir</span><span class="aide-souris">Cliquez sur un certificat pour l’agrandir</span></p>
-    <ul class="diplomes-liste" data-anime="cascade"><li><button type="button" class="diplome" data-visionneuse="0" aria-haspopup="dialog">
-      <figure class="media diplome-media" style="--cadrage:50% 50%;aspect-ratio:10 / 7">
-  <picture>
-    <img src="/assets/images/diplome-coach-947.webp" srcset="/assets/images/diplome-coach-480.webp 480w, /assets/images/diplome-coach-947.webp 947w" sizes="(max-width: 760px) 44vw, 220px" alt="" width="947" height="663" loading="lazy" decoding="async">
-  </picture>
-</figure>
-      <span class="diplome-titre">Coach professionnelle</span><span class="diplome-detail">Certificat de coach professionnel</span>
-    </button></li><li><button type="button" class="diplome" data-visionneuse="1" aria-haspopup="dialog">
-      <figure class="media diplome-media" style="--cadrage:50% 50%;aspect-ratio:10 / 7">
-  <picture>
-    <img src="/assets/images/diplome-bilan-841.webp" srcset="/assets/images/diplome-bilan-480.webp 480w, /assets/images/diplome-bilan-841.webp 841w" sizes="(max-width: 760px) 44vw, 220px" alt="" width="841" height="589" loading="lazy" decoding="async">
-  </picture>
-</figure>
-      <span class="diplome-titre">Consultante en bilan de compétences</span><span class="diplome-detail">Certificat de compétences, méthode ORIENTACTION</span>
-    </button></li><li><button type="button" class="diplome" data-visionneuse="2" aria-haspopup="dialog">
-      <figure class="media diplome-media" style="--cadrage:50% 50%;aspect-ratio:10 / 7">
-  <picture>
-    <img src="/assets/images/diplome-vae-1169.webp" srcset="/assets/images/diplome-vae-480.webp 480w, /assets/images/diplome-vae-1169.webp 1169w" sizes="(max-width: 760px) 44vw, 220px" alt="" width="1169" height="818" loading="lazy" decoding="async">
-  </picture>
-</figure>
-      <span class="diplome-titre">Consultante en VAE</span><span class="diplome-detail">Certificat de compétences, méthode ORIENTACTION</span>
-    </button></li><li><button type="button" class="diplome" data-visionneuse="3" aria-haspopup="dialog">
-      <figure class="media diplome-media" style="--cadrage:50% 50%;aspect-ratio:10 / 7">
-  <picture>
-    <img src="/assets/images/diplome-serum-1080.webp" srcset="/assets/images/diplome-serum-480.webp 480w, /assets/images/diplome-serum-1080.webp 1080w" sizes="(max-width: 760px) 44vw, 220px" alt="" width="1080" height="756" loading="lazy" decoding="async">
-  </picture>
-</figure>
-      <span class="diplome-titre">Praticienne SERUM</span><span class="diplome-detail">Formation à l’analyse comportementale, 2024</span>
-    </button></li><li><button type="button" class="diplome" data-visionneuse="4" aria-haspopup="dialog">
-      <figure class="media diplome-media" style="--cadrage:50% 50%;aspect-ratio:10 / 7">
-  <picture>
-    <img src="/assets/images/diplome-art-therapie-1169.webp" srcset="/assets/images/diplome-art-therapie-480.webp 480w, /assets/images/diplome-art-therapie-1169.webp 1169w" sizes="(max-width: 760px) 44vw, 220px" alt="" width="1169" height="818" loading="lazy" decoding="async">
-  </picture>
-</figure>
-      <span class="diplome-titre">Praticienne en art-thérapie</span><span class="diplome-detail">Certificat de praticienne, avril 2025</span>
-    </button></li></ul>
+</section>
+<section class="avis suite" id="avis">
+  <div class="conteneur avis-grille">
+    <div class="avis-tete">
+      <p class="surtitre ">Ils m’ont fait confiance</p>
+      <h2 class="titre-section " data-anime="lignes">Pourquoi pas <span class="colle">vous ?</span></h2>
+      <div class="avis-note" data-effet="etoiles" data-visuel><span class="etoiles" aria-hidden="true"><svg viewBox="0 0 24 24" style="--i:0"><path d="M12 2.6l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 16.9l-5.8 3.2 1.4-6.4-4.9-4.4 6.5-.7z"/></svg><svg viewBox="0 0 24 24" style="--i:1"><path d="M12 2.6l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 16.9l-5.8 3.2 1.4-6.4-4.9-4.4 6.5-.7z"/></svg><svg viewBox="0 0 24 24" style="--i:2"><path d="M12 2.6l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 16.9l-5.8 3.2 1.4-6.4-4.9-4.4 6.5-.7z"/></svg><svg viewBox="0 0 24 24" style="--i:3"><path d="M12 2.6l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 16.9l-5.8 3.2 1.4-6.4-4.9-4.4 6.5-.7z"/></svg><svg viewBox="0 0 24 24" style="--i:4"><path d="M12 2.6l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 16.9l-5.8 3.2 1.4-6.4-4.9-4.4 6.5-.7z"/></svg></span><p><strong>5 sur 5</strong> · Plus de 30 avis 5 étoiles sur Google</p></div>
+      <p><a class="lien-fleche" href="https://www.google.com/search?q=NEUMANN+M%C3%A9lanie+Coaching+%26+Formation+%C3%89pinal+avis" target="_blank" rel="noopener">Lire les avis sur Google<span class="visuellement-cache"> (nouvel onglet)</span></a></p>
+    </div>
+    <div class="avis-liste"><figure class="citation citation--grande">
+      <blockquote><p data-anime="mots">Première rencontre fructueuse car Mélanie maîtrise son sujet et se montre généreuse en conseils et informations pertinentes. Je m’engage dans un coaching avec elle avec grand plaisir.</p></blockquote>
+      <figcaption>Valérie</figcaption>
+    </figure><figure class="citation">
+      <blockquote><p data-anime="mots">Mélanie est à l’écoute et très professionnelle. Le côté humain est un vrai plus dans cet accompagnement. Je ne regrette pas ma démarche. Encore merci.</p></blockquote>
+      <figcaption>Loïc</figcaption>
+    </figure></div>
+  </div>
+</section>
+<section class="clair etapes" id="methode">
+  <div class="conteneur">
+    <div class="etapes-tete">
+      <p class="surtitre ">Comment ça se passe</p>
+      <h2 class="titre-section " data-anime="lignes">Trois temps, à votre rythme</h2>
+      <p>Chaque accompagnement est co-construit selon vos besoins, vos objectifs et votre budget.</p>
+    </div>
+    <div class="etapes-corps">
+      <div class="etapes-fil" data-effet="etapes" data-visuel aria-hidden="true"><span class="etapes-trait"></span><span class="etapes-point"></span></div>
+      <ol class="etapes-liste"><li class="etape">
+        <span class="etape-n" aria-hidden="true">1</span>
+        <h3>Entretien découverte</h3>
+        <p class="etape-duree">1 h, offerte</p>
+        <p>Un premier échange pour poser le diagnostic : vos besoins, vos attentes, vos objectifs et les modalités qui vous conviennent.</p>
+      </li><li class="etape">
+        <span class="etape-n" aria-hidden="true">2</span>
+        <h3>Programme adapté</h3>
+        <p class="etape-duree">D’une à 24 séances</p>
+        <p>Nous choisissons ensemble les prestations, ou nous les construisons à deux, avec le programme et son budget.</p>
+      </li><li class="etape">
+        <span class="etape-n" aria-hidden="true">3</span>
+        <h3>Déroulé</h3>
+        <p class="etape-duree">Points réguliers</p>
+        <p>Contractualisation, démarrage, outils et supports mis à votre disposition, points et ajustements réguliers.</p>
+      </li></ol>
+    </div>
+    <div class="formules-bloc" id="formules">
+      <h3 class="formules-titre">Trois façons d’avancer</h3>
+      <ul class="formules-liste" data-effet="formules" data-visuel tabindex="0" aria-label="Trois façons d’avancer"><li class="formule formule--pouce">
+        <div class="formule-scene" aria-hidden="true"><span class="formule-point" style="--i:0"></span></div>
+        <p class="formule-qui">Vous</p>
+        <h4>Coup de Pouce</h4>
+        <p class="formule-sous">Méthode ponctuelle</p>
+        <p>Une séance unique, avec un support pédagogique, en séance ou en autonomie : pour débloquer une situation ou amorcer un changement.</p>
+      </li><li class="formule formule--main">
+        <div class="formule-scene" aria-hidden="true"><span class="formule-point" style="--i:0"></span><span class="formule-point formule-point--melanie" style="--i:1"></span></div>
+        <p class="formule-qui">Vous et Mélanie</p>
+        <h4>Main dans la Main</h4>
+        <p class="formule-sous">Méthode accompagnée</p>
+        <p>Des séances individuelles et personnalisées, au rythme de votre projet.</p>
+      </li><li class="formule formule--cote">
+        <div class="formule-scene" aria-hidden="true"><span class="formule-point" style="--i:0"></span><span class="formule-point" style="--i:1"></span><span class="formule-point" style="--i:2"></span><span class="formule-point" style="--i:3"></span><span class="formule-point" style="--i:4"></span><span class="formule-point" style="--i:5"></span><span class="formule-point" style="--i:6"></span></div>
+        <p class="formule-qui">Votre groupe, votre équipe ou votre famille</p>
+        <h4>Côte à Côte</h4>
+        <p class="formule-sous">Méthode collective guidée</p>
+        <p>Des séances de groupe, d’équipe ou de famille, avec une animation, un programme et une durée adaptés.</p>
+      </li></ul>
+    </div>
+    <div class="budget">
+      <p class="budget-titre">Combien ça coûte ?</p>
+      <p class="budget-texte">Aucun tarif unique : le programme et son budget sont définis ensemble à l’issue de l’entretien découverte, selon vos besoins et vos objectifs.</p>
+      <a href="/seance#demande" class="lien-fleche" data-libelle="Séance offerte">Réserver l’entretien offert</a>
+    </div>
   </div>
 </section>
 <section class="methodes" id="methodes">
   <div class="conteneur">
     <div class="methodes-tete">
-      <p class="surtitre ">Des méthodes sérieuses et reconnues</p>
-      <h2 class="titre-section " data-anime="lignes">Des outils <span class="colle"><em>signés</em>,</span> choisis pour vous</h2>
+      <p class="surtitre ">Sur quoi je m’appuie</p>
+      <h2 class="titre-section " data-anime="lignes">Des méthodes signées, des certifications reconnues</h2>
       <p>Chaque bilan s’appuie sur une méthode éprouvée : on sait où l’on va, et pourquoi.</p>
     </div>
     <ul class="sigles" data-effet="sigles" data-visuel><li class="sigle">
@@ -402,39 +328,57 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </li><li class="sigle">
       <p class="sigle-nom" aria-label="V.I.P.©"><span class="sigle-lettres"><span class="sigle-l" style="--i:0">V</span><span class="sigle-l" style="--i:1">.</span><span class="sigle-l" style="--i:2">I</span><span class="sigle-l" style="--i:3">.</span><span class="sigle-l" style="--i:4">P</span><span class="sigle-l" style="--i:5">.</span></span><sup aria-hidden="true">©</sup></p>
       <p class="sigle-sert">Bilan de dirigeant et Bilan Signature</p>
-    </li><li class="sigle">
-      <p class="sigle-nom" aria-label="E.M.P.L.O.I.©"><span class="sigle-lettres"><span class="sigle-l" style="--i:0">E</span><span class="sigle-l" style="--i:1">.</span><span class="sigle-l" style="--i:2">M</span><span class="sigle-l" style="--i:3">.</span><span class="sigle-l" style="--i:4">P</span><span class="sigle-l" style="--i:5">.</span><span class="sigle-l" style="--i:6">L</span><span class="sigle-l" style="--i:7">.</span><span class="sigle-l" style="--i:8">O</span><span class="sigle-l" style="--i:9">.</span><span class="sigle-l" style="--i:10">I</span><span class="sigle-l" style="--i:11">.</span></span><sup aria-hidden="true">©</sup></p>
-      <p class="sigle-sert">Recherche d’emploi</p>
-    </li><li class="sigle">
-      <p class="sigle-nom" aria-label="I.M.P.A.C.T.©"><span class="sigle-lettres"><span class="sigle-l" style="--i:0">I</span><span class="sigle-l" style="--i:1">.</span><span class="sigle-l" style="--i:2">M</span><span class="sigle-l" style="--i:3">.</span><span class="sigle-l" style="--i:4">P</span><span class="sigle-l" style="--i:5">.</span><span class="sigle-l" style="--i:6">A</span><span class="sigle-l" style="--i:7">.</span><span class="sigle-l" style="--i:8">C</span><span class="sigle-l" style="--i:9">.</span><span class="sigle-l" style="--i:10">T</span><span class="sigle-l" style="--i:11">.</span></span><sup aria-hidden="true">©</sup></p>
-      <p class="sigle-sert">Impact professionnel et prise de parole</p>
-    </li><li class="sigle">
-      <p class="sigle-nom" aria-label="S.A.N.T.É.©"><span class="sigle-lettres"><span class="sigle-l" style="--i:0">S</span><span class="sigle-l" style="--i:1">.</span><span class="sigle-l" style="--i:2">A</span><span class="sigle-l" style="--i:3">.</span><span class="sigle-l" style="--i:4">N</span><span class="sigle-l" style="--i:5">.</span><span class="sigle-l" style="--i:6">T</span><span class="sigle-l" style="--i:7">.</span><span class="sigle-l" style="--i:8">É</span><span class="sigle-l" style="--i:9">.</span></span><sup aria-hidden="true">©</sup></p>
-      <p class="sigle-sert">Hygiène de vie et équilibre</p>
-    </li><li class="sigle">
-      <p class="sigle-nom" aria-label="360©"><span class="sigle-lettres"><span class="sigle-l" style="--i:0">3</span><span class="sigle-l" style="--i:1">6</span><span class="sigle-l" style="--i:2">0</span></span><sup aria-hidden="true">©</sup></p>
-      <p class="sigle-sert">Bilan de carrière, audit à 360°</p>
     </li></ul>
-    <div class="approches">
-      <h3>Approches</h3>
-      <ul data-anime="cascade"><li>Coaching professionnel</li><li>Analyse comportementale</li><li>Psychologie positive</li><li>Conduite du changement</li><li>Médiation artistique</li></ul>
+    <div class="methodes-bas">
+      <div class="sigles-autres">
+        <h3>Et aussi</h3>
+        <ul><li><span class="sa-nom">E.M.P.L.O.I.©</span><span class="sa-sert">Recherche d’emploi</span></li><li><span class="sa-nom">I.M.P.A.C.T.©</span><span class="sa-sert">Impact professionnel et prise de parole</span></li><li><span class="sa-nom">S.A.N.T.É.©</span><span class="sa-sert">Hygiène de vie et équilibre</span></li><li><span class="sa-nom">360©</span><span class="sa-sert">Bilan de carrière, audit à 360°</span></li></ul>
+      </div>
+      <div class="approches">
+        <h3>Approches</h3>
+        <p>Coaching professionnel · Analyse comportementale · Psychologie positive · Conduite du changement · Médiation artistique</p>
+      </div>
     </div>
-  </div>
-</section>
-<section class="clair avis" id="avis">
-  <div class="conteneur avis-grille">
-    <div class="avis-tete">
-      <p class="surtitre ">Ils m’ont fait confiance</p>
-      <h2 class="titre-section " data-anime="lignes">Pourquoi pas <span class="colle"><em>vous</em> ?</span></h2>
-      <div class="avis-note" data-effet="etoiles" data-visuel><span class="etoiles" aria-hidden="true"><svg viewBox="0 0 24 24" style="--i:0"><path d="M12 2.6l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 16.9l-5.8 3.2 1.4-6.4-4.9-4.4 6.5-.7z"/></svg><svg viewBox="0 0 24 24" style="--i:1"><path d="M12 2.6l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 16.9l-5.8 3.2 1.4-6.4-4.9-4.4 6.5-.7z"/></svg><svg viewBox="0 0 24 24" style="--i:2"><path d="M12 2.6l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 16.9l-5.8 3.2 1.4-6.4-4.9-4.4 6.5-.7z"/></svg><svg viewBox="0 0 24 24" style="--i:3"><path d="M12 2.6l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 16.9l-5.8 3.2 1.4-6.4-4.9-4.4 6.5-.7z"/></svg><svg viewBox="0 0 24 24" style="--i:4"><path d="M12 2.6l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 16.9l-5.8 3.2 1.4-6.4-4.9-4.4 6.5-.7z"/></svg></span><p><strong>5 sur 5</strong> · Plus de 30 avis 5 étoiles sur Google</p></div>
+    <div class="diplomes" id="diplomes">
+      <h3 class="diplomes-titre">Diplômes et certifications</h3>
+      <p class="diplomes-aide"><span class="aide-toucher">Touchez un certificat pour l’agrandir</span><span class="aide-souris">Cliquez sur un certificat pour l’agrandir</span></p>
+      <ul class="diplomes-liste" data-effet="diplomes"><li style="--i:0"><button type="button" class="diplome" data-visionneuse="0" aria-haspopup="dialog">
+        <figure class="media diplome-media" style="--cadrage:50% 50%;aspect-ratio:10 / 7">
+  <picture>
+    <img src="/assets/images/diplome-coach-947.webp" srcset="/assets/images/diplome-coach-480.webp 480w, /assets/images/diplome-coach-947.webp 947w" sizes="(max-width: 760px) 44vw, 220px" alt="" width="947" height="663" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="diplome-titre">Coach professionnelle</span><span class="diplome-detail">Certificat de coach professionnel</span>
+      </button></li><li style="--i:1"><button type="button" class="diplome" data-visionneuse="1" aria-haspopup="dialog">
+        <figure class="media diplome-media" style="--cadrage:50% 50%;aspect-ratio:10 / 7">
+  <picture>
+    <img src="/assets/images/diplome-bilan-841.webp" srcset="/assets/images/diplome-bilan-480.webp 480w, /assets/images/diplome-bilan-841.webp 841w" sizes="(max-width: 760px) 44vw, 220px" alt="" width="841" height="589" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="diplome-titre">Consultante en bilan de compétences</span><span class="diplome-detail">Certificat de compétences, méthode ORIENTACTION</span>
+      </button></li><li style="--i:2"><button type="button" class="diplome" data-visionneuse="2" aria-haspopup="dialog">
+        <figure class="media diplome-media" style="--cadrage:50% 50%;aspect-ratio:10 / 7">
+  <picture>
+    <img src="/assets/images/diplome-vae-1169.webp" srcset="/assets/images/diplome-vae-480.webp 480w, /assets/images/diplome-vae-1169.webp 1169w" sizes="(max-width: 760px) 44vw, 220px" alt="" width="1169" height="818" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="diplome-titre">Consultante en VAE</span><span class="diplome-detail">Certificat de compétences, méthode ORIENTACTION</span>
+      </button></li><li style="--i:3"><button type="button" class="diplome" data-visionneuse="3" aria-haspopup="dialog">
+        <figure class="media diplome-media" style="--cadrage:50% 50%;aspect-ratio:10 / 7">
+  <picture>
+    <img src="/assets/images/diplome-serum-1080.webp" srcset="/assets/images/diplome-serum-480.webp 480w, /assets/images/diplome-serum-1080.webp 1080w" sizes="(max-width: 760px) 44vw, 220px" alt="" width="1080" height="756" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="diplome-titre">Praticienne SERUM</span><span class="diplome-detail">Formation à l’analyse comportementale, 2024</span>
+      </button></li><li style="--i:4"><button type="button" class="diplome" data-visionneuse="4" aria-haspopup="dialog">
+        <figure class="media diplome-media" style="--cadrage:50% 50%;aspect-ratio:10 / 7">
+  <picture>
+    <img src="/assets/images/diplome-art-therapie-1169.webp" srcset="/assets/images/diplome-art-therapie-480.webp 480w, /assets/images/diplome-art-therapie-1169.webp 1169w" sizes="(max-width: 760px) 44vw, 220px" alt="" width="1169" height="818" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="diplome-titre">Praticienne en art-thérapie</span><span class="diplome-detail">Certificat de praticienne, avril 2025</span>
+      </button></li></ul>
     </div>
-    <div class="avis-liste"><figure class="citation">
-      <blockquote><p data-anime="mots">Première rencontre fructueuse car Mélanie maîtrise son sujet et se montre généreuse en conseils et informations pertinentes. Je m’engage dans un coaching avec elle avec grand plaisir.</p></blockquote>
-      <figcaption>Valérie</figcaption>
-    </figure><figure class="citation">
-      <blockquote><p data-anime="mots">Mélanie est à l’écoute et très professionnelle. Le côté humain est un vrai plus dans cet accompagnement. Je ne regrette pas ma démarche. Encore merci.</p></blockquote>
-      <figcaption>Loïc</figcaption>
-    </figure></div>
   </div>
 </section>
 <section class="fin-appel" id="appel">
@@ -442,12 +386,18 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="conteneur fin-grille">
     <div>
       <h2 class="fin-titre" data-anime="lignes">Commençons par une heure, <em>offerte.</em></h2>
-      <p class="fin-texte">Une heure pour faire le point, au cabinet à Épinal ou en visio. Confidentielle, sans engagement, réponse sous 48 heures.</p>
+      <p class="fin-texte">Une heure pour faire le point, au cabinet à Épinal ou en visio. Confidentielle et sans engagement.</p>
+      <p class="fin-actions"><a href="/seance#demande" class="bouton" data-libelle="Séance offerte" data-survol="magnetique">Réserver ma séance offerte</a></p>
     </div>
-    <ul class="fin-seances" data-anime="cascade">
-      <li><a href="/seance?seance=point-carriere#demande" class="fin-carte" data-libelle="Séance offerte"><span class="fin-carte-titre">Séance point carrière</span><span class="fin-carte-texte">Emploi, poste, reconversion, création : faire le point sur votre parcours.</span><span class="fin-carte-fleche" aria-hidden="true">→</span></a></li>
-      <li><a href="/seance?seance=diagnostic#demande" class="fin-carte" data-libelle="Séance offerte"><span class="fin-carte-titre">Séance diagnostic entrepreneur</span><span class="fin-carte-texte">Tarifs, pilotage, clients, leadership : prendre du recul sur votre activité.</span><span class="fin-carte-fleche" aria-hidden="true">→</span></a></li>
-    </ul>
+    <div class="fin-suite">
+      <p class="fin-suite-titre">Et ensuite</p>
+      <ol class="fin-etapes" data-anime="cascade">
+        <li><span class="fin-n" aria-hidden="true">1</span>Vous remplissez la demande, en deux minutes.</li>
+        <li><span class="fin-n" aria-hidden="true">2</span>Réponse sous 48 heures, par SMS ou par e-mail.</li>
+        <li><span class="fin-n" aria-hidden="true">3</span>Une heure offerte, au cabinet ou en visio.</li>
+      </ol>
+      <p class="fin-budget">Le programme et son budget se décident ensemble, à l’issue de cette heure.</p>
+    </div>
   </div>
 </section>
 <div class="visionneuse" data-visionneuse-boite data-recouvrement role="dialog" aria-modal="true" aria-label="Diplômes et certifications" hidden>
@@ -476,7 +426,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
     <nav aria-label="Le site">
       <p class="pied-titre">Le site</p>
-      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/carriere" data-libelle="Carrière &amp; talents">Carrière &amp; talents</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/bien-etre" data-libelle="Bien-être">Bien-être</a></li><li><a href="/seance" data-libelle="Séance offerte">Séance offerte</a></li></ul>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/carriere" data-libelle="Carrière &amp; talents">Carrière &amp; talents</a></li><li><a href="/carriere#bilans" data-libelle="Carrière &amp; talents">Bilans</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/bien-etre" data-libelle="Bien-être">Bien-être</a></li><li><a href="/seance" data-libelle="Séance offerte">Séance offerte</a></li></ul>
     </nav>
     <div>
       <p class="pied-titre">Suivre Mélanie</p>

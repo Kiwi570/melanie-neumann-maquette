@@ -1,4 +1,5 @@
-/* Carrière & talents : quatre verbes en très grand, puis un bandeau panoramique qui s'ouvre. */
+/* Carrière & talents v2 : quatre verbes en très grand, bandeau avec la carte « pour qui », objectifs sur le noir,
+   bilans réservables et coachings sur l'ivoire (choisir), thématiques en trois groupes. */
 import { html } from '../../outils/gabarit.mjs';
 import { titre, surtitre, fin, reglette } from '../gabarits/blocs.mjs';
 
@@ -8,6 +9,7 @@ const pastilles = (b) => html`<span class="pastilles" aria-hidden="true">${Array
 
 export default (c) => {
   const d = c.donnees.carriere;
+  const parGroupe = [0, 1, 2].map((g) => d.thematiques.filter((t) => t.groupe === g));
   return html`
 <section class="po po--verbes ecran" id="debut">
   <div class="conteneur pv-grille">
@@ -22,22 +24,24 @@ export default (c) => {
 </section>
 <div class="pv-bandeau" data-section>
   ${c.media({ nom: 'grok/carriere-ouverture', alt: c.s('carriere.alt'), cadrage: '50% 55%', classe: 'pv-media', sizes: '100vw', attrs: 'data-anime="rideau"' })}
+  <div class="pv-public">
+    <p class="pv-public-titre">${c.t('carriere.publicTitre')}</p>
+    <p>${c.t('carriere.publicTexte')}</p>
+  </div>
 </div>
 
-<section class="clair objectifs" id="objectifs">
+<section class="objectifs objectifs--verbes suite" id="objectifs">
   <div class="conteneur">
     ${surtitre(c, 'carriere.objectifsSurtitre')}
     ${titre(c, 'carriere.objectifs', { apres: false })}
-    <ol class="objectifs-liste" data-anime="cascade">${d.objectifs.map((o, i) => html`<li class="objectif">
-      <span class="objectif-n" aria-hidden="true">0${i + 1}</span>
+    <ol class="objectifs-liste" data-anime="cascade">${d.objectifs.map((o) => html`<li class="objectif">
       <h3>${o.verbe}</h3>
       <ul>${o.items.map((x) => html`<li>${x}</li>`)}</ul>
     </li>`)}</ol>
-    <p class="objectifs-public"><strong>${c.t('carriere.publicTitre')}</strong> ${c.t('carriere.publicTexte')}</p>
   </div>
 </section>
 
-<section class="bilans" id="bilans">
+<section class="clair bilans" id="bilans">
   <div class="conteneur">
     ${surtitre(c, 'carriere.bilansSurtitre')}
     ${titre(c, 'carriere.bilans', { apres: false })}
@@ -45,14 +49,14 @@ export default (c) => {
     <ul class="bilans-liste" data-effet="seances" data-visuel>${d.bilans.map((b) => html`<li class="bilan">
       <h3 class="bilan-titre">${b.titre}</h3>
       <p class="bilan-seances">${pastilles(b)}<span>${b.duree}</span></p>
-      <p class="bilan-texte">${b.texte}</p>
-      <p class="bilan-methode">${b.methode}</p>
+      <p class="bilan-texte">${b.texte} <span class="bilan-methode">${b.methode}</span></p>
+      <p class="bilan-action">${c.lien('seance', { ancre: 'demande', params: `seance=point-carriere&sujet=${encodeURIComponent(b.sujet)}`, classe: 'lien-fleche', texte: c.t('carriere.bilanReserver'), attrs: `aria-label="${c.s('carriere.bilanReserver')} : ${b.titre}"` })}</p>
     </li>`)}</ul>
     <p class="bilans-vae">${d.vae}</p>
   </div>
 </section>
 
-<section class="clair coachings" id="coachings">
+<section class="clair coachings suite" id="coachings">
   <div class="conteneur">
     ${surtitre(c, 'carriere.coachingsSurtitre')}
     ${titre(c, 'carriere.coachings', { apres: false })}
@@ -69,10 +73,13 @@ export default (c) => {
     <div>
       ${surtitre(c, 'carriere.thematiquesSurtitre')}
       ${titre(c, 'carriere.thematiques', { apres: false })}
-      <dl class="them-liste" data-anime="cascade">${d.thematiques.map((t) => html`<div class="them">
-        <dt>${t.titre}${t.methode ? html` <span class="them-methode">${t.methode}</span>` : ''}</dt>
-        <dd>${t.texte}</dd>
-      </div>`)}</dl>
+      <div class="them-groupes" data-anime="cascade">${parGroupe.map((liste, g) => html`<div class="them-groupe">
+        <h3 class="them-groupe-titre"><span class="them-groupe-n" aria-hidden="true">${g + 1}</span>${c.t(`carriere.thematiquesGroupe${g + 1}`)}</h3>
+        <dl class="them-liste">${liste.map((t) => html`<div class="them">
+          <dt>${t.titre}${t.methode ? html` <span class="them-methode">${t.methode}</span>` : ''}</dt>
+          <dd>${t.texte}</dd>
+        </div>`)}</dl>
+      </div>`)}</div>
     </div>
   </div>
 </section>

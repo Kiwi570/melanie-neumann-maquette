@@ -2,20 +2,26 @@
  "seances": [
   {
    "valeur": "point-carriere",
-   "titre": "Séance point carrière",
-   "texte": "Emploi, changement de poste, reconversion, création d’entreprise.",
+   "titre": "Ma carrière",
+   "texte": "Point carrière : emploi, poste, bilan, reconversion.",
    "icone": "M6 24 L13 15 L18 19 L26 8 M20 8 h6 v6"
   },
   {
    "valeur": "diagnostic",
-   "titre": "Diagnostic entrepreneur",
-   "texte": "Tarifs, pilotage de l’activité, recherche de clients, leadership.",
+   "titre": "Mon entreprise",
+   "texte": "Diagnostic entrepreneur : tarifs, pilotage, clients, leadership.",
    "icone": "M6 26 V16 M12 26 V11 M18 26 V14 M24 26 V6"
   },
   {
+   "valeur": "bien-etre",
+   "titre": "Mon équilibre",
+   "texte": "Stress, équilibre de vie, qualité de vie au travail.",
+   "icone": "M16 5 C 24 11 24 21 16 27 C 8 21 8 11 16 5 Z"
+  },
+  {
    "valeur": "autre",
-   "titre": "Une autre demande",
-   "texte": "Bien-être, entreprise, bilan : on en parle ensemble.",
+   "titre": "Autre chose",
+   "texte": "On en parle ensemble.",
    "icone": "M6 9 h20 v13 H13 l-5 4 v-4 H6 z"
   }
  ],
@@ -35,11 +41,15 @@
   "Évolution",
   "Reconversion",
   "Bilan de compétences",
+  "Bilan de carrière",
+  "Bilan Signature",
+  "Profil de personnalité",
   "VAE",
   "Création d’entreprise",
   "Pilotage d’activité",
   "Management / RH",
-  "Bien-être"
+  "Bien-être",
+  "Qualité de vie au travail"
  ],
  "deja": [
   {
@@ -66,7 +76,7 @@
   }
  ],
  "textes": {
-  "q1": "Quelle séance vous ressemble ?",
+  "q1": "De quoi souhaitez-vous parler ?",
   "lieu": "Où préférez-vous la séance ?",
   "q2": "Parlez-moi de votre situation",
   "sujet": "Objet de votre demande",
@@ -103,7 +113,8 @@
   "rayonsLoin": "Visio · partout en France",
   "progression": "Progression",
   "recap": "Récapitulatif",
-  "seanceLibelle": "Séance"
+  "seanceLibelle": "Sujet",
+  "itineraire": "Voir le plan et l’itinéraire"
  },
  "deroule": [
   {

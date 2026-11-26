@@ -1,4 +1,5 @@
-/* Entreprises & dirigeants : ouverture scindée, texte à gauche, image à droite sur toute la hauteur. */
+/* Entreprises & dirigeants v2 : ouverture scindée (image fondue dans le noir), objectifs en très grand sur le noir,
+   thématiques en grille composée et coachings sur l'ivoire, diagnostic et appel final sur le noir. */
 import { html } from '../../outils/gabarit.mjs';
 import { titre, surtitre, fin, reglette } from '../gabarits/blocs.mjs';
 
@@ -14,38 +15,35 @@ export default (c) => {
     <p class="po-intro masque-ecran-bas" data-ouv>${c.t('entreprises.texte')}</p>
     <p class="po-actions" data-ouv>${c.lien('seance', { ancre: 'demande', params: 'seance=diagnostic', classe: 'bouton', texte: c.t('entreprises.action'), attrs: 'data-action-principale data-survol="magnetique"' })}</p>
     <p class="po-info" data-info-cle data-ouv><span class="point-or" aria-hidden="true"></span>${c.t('entreprises.info')}</p>
-    <ul class="ps-verbes masque-ecran-tres-bas" data-ouv>${d.verbes.map((v) => html`<li>${v}</li>`)}</ul>
   </div>
   <div class="ps-image" data-iris-centre>
     ${c.media({ nom: 'grok/entreprises-ouverture', alt: c.s('entreprises.alt'), cadrage: '50% 45%', priorite: true, classe: 'ps-media', sizes: '(max-width: 760px) 100vw, 48vw', attrs: 'data-fx="parallaxe" data-fx-force="7"' })}
   </div>
 </section>
 
-<section class="clair objectifs" id="objectifs">
+<section class="objectifs objectifs--verbes suite" id="objectifs">
   <div class="conteneur">
     ${surtitre(c, 'entreprises.objectifsSurtitre')}
     ${titre(c, 'entreprises.objectifs', { apres: false })}
-    <ol class="objectifs-liste" data-anime="cascade">${d.objectifs.map((o, i) => html`<li class="objectif">
-      <span class="objectif-n" aria-hidden="true">0${i + 1}</span>
+    <ol class="objectifs-liste" data-anime="cascade">${d.objectifs.map((o) => html`<li class="objectif">
       <h3>${o.verbe}</h3>
       <ul>${o.items.map((x) => html`<li>${x}</li>`)}</ul>
     </li>`)}</ol>
   </div>
 </section>
 
-<section class="thematiques-cartes" id="thematiques">
+<section class="clair thematiques-cartes" id="thematiques">
   <div class="conteneur">
     ${surtitre(c, 'entreprises.thematiquesSurtitre')}
     ${titre(c, 'entreprises.thematiques', { apres: false })}
-    <ul class="tc-liste" data-visuel>${d.thematiques.map((t, i) => html`<li class="tc" data-fx="vitesse" data-fx-force="2">
-      <span class="tc-n" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span>
+    <ul class="tc-liste" data-visuel>${d.thematiques.map((t, i) => html`<li class="tc${i === 0 ? ' tc--grande' : ''}" data-fx="vitesse" data-fx-force="2">
       <h3>${t.titre}</h3>
       <ul>${t.items.map((x) => html`<li>${x}</li>`)}</ul>
     </li>`)}</ul>
   </div>
 </section>
 
-<section class="clair coachings" id="coachings">
+<section class="clair coachings suite" id="coachings">
   <div class="conteneur">
     ${surtitre(c, 'entreprises.coachingsSurtitre')}
     ${titre(c, 'entreprises.coachings', { apres: false })}

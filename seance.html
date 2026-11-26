@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1" data-curseur>
+<html lang="fr" data-v="2" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -36,15 +36,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <link rel="preload" href="/assets/fonts/dm-serif-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/dm-serif-display-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/manrope-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="stylesheet" href="/assets/css/formulaire-par-etapes.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="stylesheet" href="/assets/css/formulaire-par-etapes.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#0E0C0A">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -75,9 +75,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="entete-nom"><span>Mélanie Neumann</span><small>Carrière &amp; Bien-être</small></span>
     </a>
     <nav data-nav aria-label="Navigation principale">
-      <ul><li><a href="/carriere" data-libelle="Carrière &amp; talents">Carrière &amp; talents</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/bien-etre" data-libelle="Bien-être">Bien-être</a></li></ul>
+      <ul><li><a href="/carriere" data-libelle="Carrière &amp; talents">Carrière &amp; talents</a></li><li><a href="/carriere#bilans" data-libelle="Carrière &amp; talents">Bilans</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/bien-etre" data-libelle="Bien-être">Bien-être</a></li></ul>
     </nav>
     <div class="entete-actions">
+      <a class="entete-tel" href="tel:+33623155532" aria-label="Appeler 06 23 15 55 32">06 23 15 55 32</a>
       <a class="bouton entete-action" href="/seance#demande" data-libelle="Séance offerte">Séance offerte</a>
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
       <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
@@ -102,7 +103,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <span id="menu-ferme" aria-hidden="true"></span>
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
-  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/carriere" class="menu-lien" data-libelle="Carrière &amp; talents">Carrière &amp; talents</a></li><li style="--i:2"><a href="/entreprises" class="menu-lien" data-libelle="Entreprises">Entreprises</a></li><li style="--i:3"><a href="/bien-etre" class="menu-lien" data-libelle="Bien-être">Bien-être</a></li><li style="--i:4"><a href="/seance" class="menu-lien" data-libelle="Séance offerte" aria-current="page">Séance offerte</a></li></ul>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/carriere" class="menu-lien" data-libelle="Carrière &amp; talents">Carrière &amp; talents</a></li><li style="--i:2"><a href="/carriere#bilans" class="menu-lien" data-libelle="Carrière &amp; talents">Bilans</a></li><li style="--i:3"><a href="/entreprises" class="menu-lien" data-libelle="Entreprises">Entreprises</a></li><li style="--i:4"><a href="/bien-etre" class="menu-lien" data-libelle="Bien-être">Bien-être</a></li><li style="--i:5"><a href="/seance" class="menu-lien" data-libelle="Séance offerte" aria-current="page">Séance offerte</a></li></ul>
   <p class="menu-actions"><a class="bouton" href="/seance#demande" data-libelle="Séance offerte">Réserver ma séance offerte</a> <a class="bouton bouton--contour" href="tel:+33623155532">Appeler 06 23 15 55 32</a></p>
 </div>
 <main id="contenu" tabindex="-1">
@@ -125,15 +126,16 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
   </div>
   <ul class="conteneur ph-choix" data-ouv>
-    <li><button type="button" class="ph-carte" data-choix-seance="point-carriere"><span class="ph-carte-titre">Point carrière</span><span>Emploi, changement de poste, reconversion, création d’entreprise.</span></button></li>
-    <li><button type="button" class="ph-carte" data-choix-seance="diagnostic"><span class="ph-carte-titre">Diagnostic entrepreneur</span><span>Tarifs, pilotage de l’activité, recherche de clients, leadership.</span></button></li>
+    <li><button type="button" class="ph-carte" data-choix-seance="point-carriere"><span class="ph-carte-titre">Ma carrière</span><span>Emploi, poste, bilan, reconversion.</span></button></li>
+    <li><button type="button" class="ph-carte" data-choix-seance="diagnostic"><span class="ph-carte-titre">Mon entreprise</span><span>Tarifs, pilotage, clients, leadership.</span></button></li>
+    <li><button type="button" class="ph-carte" data-choix-seance="bien-etre"><span class="ph-carte-titre">Mon équilibre</span><span>Stress, équilibre de vie, qualité de vie au travail.</span></button></li>
   </ul>
 </section>
 <section class="clair demande" id="demande">
   <div class="conteneur demande-grille">
     <div class="fpe" data-module="formulaire-par-etapes">
       <p class="surtitre ">Votre demande</p>
-      <h2 class="titre-section " data-anime="lignes">Trois étapes, <em>deux minutes</em></h2>
+      <h2 class="titre-section " data-anime="lignes">Trois étapes, deux minutes</h2>
       <p class="fpe__note">Démonstration : aucune donnée n’est envoyée.</p>
       <div class="fpe__carton">
         <form class="fpe__form" action="#" method="post" novalidate>
@@ -142,9 +144,9 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
             <div class="fpe__barre" aria-hidden="true"><span></span></div>
             <p class="fpe__etat" aria-live="polite"></p>
           </div>
-          <fieldset class="fpe__etape" data-etape="La séance">
-            <legend class="fpe__legende"><h3 class="fpe__titre">Quelle séance vous ressemble ?</h3></legend>
-            <div class="fpe__groupe fpe__cartes" data-libelle="Séance"><label class="fpe__carte"><input type="radio" name="seance" value="point-carriere" required><svg class="fpe__icone" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 24 L13 15 L18 19 L26 8 M20 8 h6 v6"/></svg><span class="fpe__carte-titre">Séance point carrière</span><span class="fpe__carte-texte">Emploi, changement de poste, reconversion, création d’entreprise.</span></label><label class="fpe__carte"><input type="radio" name="seance" value="diagnostic"><svg class="fpe__icone" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26 V16 M12 26 V11 M18 26 V14 M24 26 V6"/></svg><span class="fpe__carte-titre">Diagnostic entrepreneur</span><span class="fpe__carte-texte">Tarifs, pilotage de l’activité, recherche de clients, leadership.</span></label><label class="fpe__carte"><input type="radio" name="seance" value="autre"><svg class="fpe__icone" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 9 h20 v13 H13 l-5 4 v-4 H6 z"/></svg><span class="fpe__carte-titre">Une autre demande</span><span class="fpe__carte-texte">Bien-être, entreprise, bilan : on en parle ensemble.</span></label></div>
+          <fieldset class="fpe__etape" data-etape="Le sujet">
+            <legend class="fpe__legende"><h3 class="fpe__titre">De quoi souhaitez-vous parler ?</h3></legend>
+            <div class="fpe__groupe fpe__cartes" data-libelle="Sujet"><label class="fpe__carte"><input type="radio" name="seance" value="point-carriere" required><svg class="fpe__icone" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 24 L13 15 L18 19 L26 8 M20 8 h6 v6"/></svg><span class="fpe__carte-titre">Ma carrière</span><span class="fpe__carte-texte">Point carrière : emploi, poste, bilan, reconversion.</span></label><label class="fpe__carte"><input type="radio" name="seance" value="diagnostic"><svg class="fpe__icone" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26 V16 M12 26 V11 M18 26 V14 M24 26 V6"/></svg><span class="fpe__carte-titre">Mon entreprise</span><span class="fpe__carte-texte">Diagnostic entrepreneur : tarifs, pilotage, clients, leadership.</span></label><label class="fpe__carte"><input type="radio" name="seance" value="bien-etre"><svg class="fpe__icone" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 5 C 24 11 24 21 16 27 C 8 21 8 11 16 5 Z"/></svg><span class="fpe__carte-titre">Mon équilibre</span><span class="fpe__carte-texte">Stress, équilibre de vie, qualité de vie au travail.</span></label><label class="fpe__carte"><input type="radio" name="seance" value="autre"><svg class="fpe__icone" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 9 h20 v13 H13 l-5 4 v-4 H6 z"/></svg><span class="fpe__carte-titre">Autre chose</span><span class="fpe__carte-texte">On en parle ensemble.</span></label></div>
             <fieldset class="fpe__groupe">
               <legend class="fpe__groupe-titre">Où préférez-vous la séance ? <i aria-hidden="true">*</i></legend>
               <div class="fpe__puces"><label class="fpe__puce"><input type="radio" name="lieu" value="cabinet" required><span class="fpe__choix-texte">Au cabinet, à Épinal</span></label><label class="fpe__puce"><input type="radio" name="lieu" value="visio"><span class="fpe__choix-texte">En visioconférence</span></label></div>
@@ -152,7 +154,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           </fieldset>
           <fieldset class="fpe__etape" data-etape="Situation">
             <legend class="fpe__legende"><h3 class="fpe__titre">Parlez-moi de votre situation</h3></legend>
-            <div class="fpe__champ"><label for="f-sujet">Objet de votre demande <i aria-hidden="true">*</i></label><select id="f-sujet" name="sujet" required><option value="">Choisir un objet</option><option value="Orientation">Orientation</option><option value="Emploi">Emploi</option><option value="Évolution">Évolution</option><option value="Reconversion">Reconversion</option><option value="Bilan de compétences">Bilan de compétences</option><option value="VAE">VAE</option><option value="Création d’entreprise">Création d’entreprise</option><option value="Pilotage d’activité">Pilotage d’activité</option><option value="Management / RH">Management / RH</option><option value="Bien-être">Bien-être</option></select></div>
+            <div class="fpe__champ"><label for="f-sujet">Objet de votre demande <i aria-hidden="true">*</i></label><select id="f-sujet" name="sujet" required><option value="">Choisir un objet</option><option value="Orientation">Orientation</option><option value="Emploi">Emploi</option><option value="Évolution">Évolution</option><option value="Reconversion">Reconversion</option><option value="Bilan de compétences">Bilan de compétences</option><option value="Bilan de carrière">Bilan de carrière</option><option value="Bilan Signature">Bilan Signature</option><option value="Profil de personnalité">Profil de personnalité</option><option value="VAE">VAE</option><option value="Création d’entreprise">Création d’entreprise</option><option value="Pilotage d’activité">Pilotage d’activité</option><option value="Management / RH">Management / RH</option><option value="Bien-être">Bien-être</option><option value="Qualité de vie au travail">Qualité de vie au travail</option></select></div>
             <div class="fpe__champ"><label for="f-situation">La situation que vous souhaitez aborder <i aria-hidden="true">*</i></label><textarea id="f-situation" name="situation" rows="4" minlength="10" required aria-describedby="f-situation-aide"></textarea><p class="fpe__aide" id="f-situation-aide">Quelques lignes suffisent.</p></div>
             <div class="fpe__champ"><label for="f-clarifier">Ce que vous aimeriez clarifier</label><textarea id="f-clarifier" name="clarifier" rows="3"></textarea></div>
             <fieldset class="fpe__groupe">
@@ -198,7 +200,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <aside class="recoit" aria-label="Qui vous reçoit">
       <figure class="media recoit-media" data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 35%;aspect-ratio:3 / 4">
   <picture>
-    <img src="/assets/images/portrait-nb-1440.webp" srcset="/assets/images/portrait-nb-480.webp 480w, /assets/images/portrait-nb-960.webp 960w, /assets/images/portrait-nb-1440.webp 1440w" sizes="(max-width: 900px) 70vw, 30vw" alt="Portrait en noir et blanc de Mélanie Neumann, souriante" width="1440" height="1920" loading="lazy" decoding="async">
+    <img src="/assets/images/portrait-nb-1440.webp" srcset="/assets/images/portrait-nb-480.webp 480w, /assets/images/portrait-nb-960.webp 960w, /assets/images/portrait-nb-1440.webp 1440w" sizes="(max-width: 900px) 70vw, 30vw" alt="Portrait de Mélanie Neumann, souriante" width="1440" height="1920" loading="lazy" decoding="async">
   </picture>
 </figure>
       <p class="surtitre">Qui vous reçoit</p>
@@ -207,11 +209,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </aside>
   </div>
 </section>
-<section class="deroule" id="deroule">
+<section class="clair deroule suite" id="deroule">
   <div class="conteneur der-grille">
     <div>
       <p class="surtitre ">Et ensuite</p>
-      <h2 class="titre-section " data-anime="lignes">Comment se passe <em>la séance</em></h2>
+      <h2 class="titre-section " data-anime="lignes">Comment se passe la séance</h2>
       <ol class="der-liste" data-anime="cascade"><li><span class="diag-n" aria-hidden="true">1</span><div><h3>Vous remplissez la demande</h3><p>Trois étapes courtes, en deux minutes.</p></div></li><li><span class="diag-n" aria-hidden="true">2</span><div><h3>Réponse sous 48 heures</h3><p>Votre demande est examinée, puis vous êtes recontacté par SMS ou par e-mail.</p></div></li><li><span class="diag-n" aria-hidden="true">3</span><div><h3>Le rendez-vous est fixé</h3><p>Au cabinet à Épinal ou en visio, une heure, offerte.</p></div></li><li><span class="diag-n" aria-hidden="true">4</span><div><h3>La séance</h3><p>Bilan de votre situation, priorités et leviers, plan d’action, et un accompagnement sur mesure si c’est utile, sans engagement.</p></div></li></ol>
     </div>
     <figure class="media der-media" data-grok data-anime="rideau" style="--cadrage:50% 55%;aspect-ratio:4 / 3">
@@ -221,14 +223,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
   </div>
 </section>
-<section class="clair contact" id="contact">
+<section class="contact" id="contact">
   <div class="conteneur ct-grille">
     <div>
       <p class="surtitre ">Contact et accès</p>
-      <h2 class="titre-section " data-anime="lignes">Au cabinet <em>ou à distance</em></h2>
+      <h2 class="titre-section " data-anime="lignes">Au cabinet ou à distance</h2>
       <figure class="rayons" data-effet="rayons" data-visuel>
         <svg viewBox="0 0 320 320" aria-hidden="true">
-          <circle class="rayon" cx="160" cy="160" r="150" fill="none" stroke="rgba(131,94,30,.25)" stroke-width="1.5" stroke-dasharray="4 6" style="--i:0"/><circle class="rayon" cx="160" cy="160" r="112" fill="none" stroke="rgba(131,94,30,.45)" stroke-width="1.5" stroke-dasharray="0" style="--i:1"/><circle class="rayon" cx="160" cy="160" r="74" fill="none" stroke="rgba(131,94,30,.45)" stroke-width="1.5" stroke-dasharray="0" style="--i:2"/>
+          <circle class="rayon" cx="160" cy="160" r="150" fill="none" stroke="rgba(210,165,78,.3)" stroke-width="1.5" stroke-dasharray="4 6" style="--i:0"/><circle class="rayon" cx="160" cy="160" r="112" fill="none" stroke="rgba(210,165,78,.5)" stroke-width="1.5" stroke-dasharray="0" style="--i:1"/><circle class="rayon" cx="160" cy="160" r="74" fill="none" stroke="rgba(210,165,78,.5)" stroke-width="1.5" stroke-dasharray="0" style="--i:2"/>
           <circle cx="160" cy="160" r="12" fill="#D2A54E"/>
           <circle cx="160" cy="160" r="26" fill="none" stroke="#D2A54E" stroke-width="1.5" opacity=".6"/>
         </svg>
@@ -238,6 +240,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         </figcaption>
       </figure>
       <p class="carte-legende">Le cabinet à Épinal (Vosges) ; séances en visio partout en France</p>
+      <p><a class="lien-fleche" href="https://www.openstreetmap.org/search?query=83%20rue%20Saint-Michel%2C%2088000%20%C3%89pinal" target="_blank" rel="noopener">Voir le plan et l’itinéraire<span class="visuellement-cache"> (nouvel onglet)</span></a></p>
     </div>
     <div>
       <dl class="coordonnees">
@@ -266,7 +269,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
     <nav aria-label="Le site">
       <p class="pied-titre">Le site</p>
-      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/carriere" data-libelle="Carrière &amp; talents">Carrière &amp; talents</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/bien-etre" data-libelle="Bien-être">Bien-être</a></li><li><a href="/seance" data-libelle="Séance offerte" aria-current="page">Séance offerte</a></li></ul>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/carriere" data-libelle="Carrière &amp; talents">Carrière &amp; talents</a></li><li><a href="/carriere#bilans" data-libelle="Carrière &amp; talents">Bilans</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/bien-etre" data-libelle="Bien-être">Bien-être</a></li><li><a href="/seance" data-libelle="Séance offerte" aria-current="page">Séance offerte</a></li></ul>
     </nav>
     <div>
       <p class="pied-titre">Suivre Mélanie</p>

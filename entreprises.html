@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1" data-curseur>
+<html lang="fr" data-v="2" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -36,14 +36,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <link rel="preload" href="/assets/fonts/dm-serif-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/dm-serif-display-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/manrope-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#0E0C0A">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -74,9 +74,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="entete-nom"><span>Mélanie Neumann</span><small>Carrière &amp; Bien-être</small></span>
     </a>
     <nav data-nav aria-label="Navigation principale">
-      <ul><li><a href="/carriere" data-libelle="Carrière &amp; talents">Carrière &amp; talents</a></li><li><a href="/entreprises" data-libelle="Entreprises" aria-current="page">Entreprises</a></li><li><a href="/bien-etre" data-libelle="Bien-être">Bien-être</a></li></ul>
+      <ul><li><a href="/carriere" data-libelle="Carrière &amp; talents">Carrière &amp; talents</a></li><li><a href="/carriere#bilans" data-libelle="Carrière &amp; talents">Bilans</a></li><li><a href="/entreprises" data-libelle="Entreprises" aria-current="page">Entreprises</a></li><li><a href="/bien-etre" data-libelle="Bien-être">Bien-être</a></li></ul>
     </nav>
     <div class="entete-actions">
+      <a class="entete-tel" href="tel:+33623155532" aria-label="Appeler 06 23 15 55 32">06 23 15 55 32</a>
       <a class="bouton entete-action" href="/seance#demande" data-libelle="Séance offerte">Séance offerte</a>
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
       <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
@@ -101,7 +102,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <span id="menu-ferme" aria-hidden="true"></span>
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
-  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/carriere" class="menu-lien" data-libelle="Carrière &amp; talents">Carrière &amp; talents</a></li><li style="--i:2"><a href="/entreprises" class="menu-lien" data-libelle="Entreprises" aria-current="page">Entreprises</a></li><li style="--i:3"><a href="/bien-etre" class="menu-lien" data-libelle="Bien-être">Bien-être</a></li><li style="--i:4"><a href="/seance" class="menu-lien" data-libelle="Séance offerte">Séance offerte</a></li></ul>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/carriere" class="menu-lien" data-libelle="Carrière &amp; talents">Carrière &amp; talents</a></li><li style="--i:2"><a href="/carriere#bilans" class="menu-lien" data-libelle="Carrière &amp; talents">Bilans</a></li><li style="--i:3"><a href="/entreprises" class="menu-lien" data-libelle="Entreprises" aria-current="page">Entreprises</a></li><li style="--i:4"><a href="/bien-etre" class="menu-lien" data-libelle="Bien-être">Bien-être</a></li><li style="--i:5"><a href="/seance" class="menu-lien" data-libelle="Séance offerte">Séance offerte</a></li></ul>
   <p class="menu-actions"><a class="bouton" href="/seance#demande" data-libelle="Séance offerte">Réserver ma séance offerte</a> <a class="bouton bouton--contour" href="tel:+33623155532">Appeler 06 23 15 55 32</a></p>
 </div>
 <main id="contenu" tabindex="-1">
@@ -112,7 +113,6 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p class="po-intro masque-ecran-bas" data-ouv>Des accompagnements sur mesure pour les porteurs de projet, les indépendants, les chefs d’entreprise, les managers et leurs équipes : enjeux humains, organisationnels et stratégiques.</p>
     <p class="po-actions" data-ouv><a href="/seance?seance=diagnostic#demande" class="bouton" data-libelle="Séance offerte" data-action-principale data-survol="magnetique">Réserver mon diagnostic entrepreneur</a></p>
     <p class="po-info" data-info-cle data-ouv><span class="point-or" aria-hidden="true"></span>1 h offerte · tarifs, pilotage, clients, leadership</p>
-    <ul class="ps-verbes masque-ecran-tres-bas" data-ouv><li>Diriger</li><li>Piloter</li><li>Recruter</li><li>Accompagner</li></ul>
   </div>
   <div class="ps-image" data-iris-centre>
     <figure class="media ps-media" data-grok data-fx="parallaxe" data-fx-force="7" style="--cadrage:50% 45%">
@@ -122,68 +122,57 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
   </div>
 </section>
-<section class="clair objectifs" id="objectifs">
+<section class="objectifs objectifs--verbes suite" id="objectifs">
   <div class="conteneur">
     <p class="surtitre ">Quatre objectifs</p>
-    <h2 class="titre-section " data-anime="lignes">Diriger, piloter, <em>recruter, accompagner</em></h2>
+    <h2 class="titre-section " data-anime="lignes">Diriger, piloter, recruter, accompagner</h2>
     <ol class="objectifs-liste" data-anime="cascade"><li class="objectif">
-      <span class="objectif-n" aria-hidden="true">01</span>
       <h3>Diriger</h3>
       <ul><li>Créer son entreprise</li><li>Diriger son activité</li><li>Cultiver son leadership</li></ul>
     </li><li class="objectif">
-      <span class="objectif-n" aria-hidden="true">02</span>
       <h3>Piloter</h3>
       <ul><li>Faire le point</li><li>Dessiner sa stratégie</li><li>Développer son activité</li></ul>
     </li><li class="objectif">
-      <span class="objectif-n" aria-hidden="true">03</span>
       <h3>Recruter</h3>
       <ul><li>Évaluer les talents</li><li>Sélectionner les profils</li><li>Faciliter l’intégration</li></ul>
     </li><li class="objectif">
-      <span class="objectif-n" aria-hidden="true">04</span>
       <h3>Accompagner</h3>
       <ul><li>Manager une équipe</li><li>Sécuriser une transition</li><li>Veiller à la QVCT</li><li>Développer les compétences</li></ul>
     </li></ol>
   </div>
 </section>
-<section class="thematiques-cartes" id="thematiques">
+<section class="clair thematiques-cartes" id="thematiques">
   <div class="conteneur">
     <p class="surtitre ">Thématiques</p>
-    <h2 class="titre-section " data-anime="lignes">De l’idée <em>à l’équipe</em></h2>
-    <ul class="tc-liste" data-visuel><li class="tc" data-fx="vitesse" data-fx-force="2">
-      <span class="tc-n" aria-hidden="true">01</span>
+    <h2 class="titre-section " data-anime="lignes">De l’idée à l’équipe</h2>
+    <ul class="tc-liste" data-visuel><li class="tc tc--grande" data-fx="vitesse" data-fx-force="2">
       <h3>Création</h3>
       <ul><li>Création d’entreprise (méthode C.R.E.A.)</li><li>Audit création</li></ul>
     </li><li class="tc" data-fx="vitesse" data-fx-force="2">
-      <span class="tc-n" aria-hidden="true">02</span>
       <h3>Gestion d’activité</h3>
       <ul><li>Bilan dirigeant (méthode V.I.P.©)</li><li>Piliers d’entreprise</li><li>Pilotage</li><li>Pitch</li></ul>
     </li><li class="tc" data-fx="vitesse" data-fx-force="2">
-      <span class="tc-n" aria-hidden="true">03</span>
       <h3>Leadership</h3>
       <ul><li>Compétences personnelles</li><li>Leadership aligné (SERUM®)</li><li>Prise de parole</li><li>Présence et leadership (I.M.P.A.C.T.©)</li><li>Vie équilibrée (S.A.N.T.É.©)</li></ul>
     </li><li class="tc" data-fx="vitesse" data-fx-force="2">
-      <span class="tc-n" aria-hidden="true">04</span>
       <h3>Recrutement</h3>
       <ul><li>Profil professionnel</li><li>Audit recrutement</li><li>Recrutement efficace</li><li>Audit OSMOZ</li><li>Intégration facilitée</li></ul>
     </li><li class="tc" data-fx="vitesse" data-fx-force="2">
-      <span class="tc-n" aria-hidden="true">05</span>
       <h3>Management</h3>
       <ul><li>Harmonie et cohésion d’équipe</li><li>Analyse de pratiques</li></ul>
     </li><li class="tc" data-fx="vitesse" data-fx-force="2">
-      <span class="tc-n" aria-hidden="true">06</span>
       <h3>Transitions</h3>
       <ul><li>Bilan de compétences (ORIENTACTION®)</li><li>Parcours VAE</li><li>Reclassement professionnel</li></ul>
     </li><li class="tc" data-fx="vitesse" data-fx-force="2">
-      <span class="tc-n" aria-hidden="true">07</span>
       <h3>QVCT</h3>
       <ul><li>Diagnostic QVCT</li><li>Bien-être en entreprise</li><li>Gestion de conflits</li></ul>
     </li></ul>
   </div>
 </section>
-<section class="clair coachings" id="coachings">
+<section class="clair coachings suite" id="coachings">
   <div class="conteneur">
     <p class="surtitre ">Consultations individuelles</p>
-    <h2 class="titre-section " data-anime="lignes">Le coaching <em>de dirigeant</em></h2>
+    <h2 class="titre-section " data-anime="lignes">Le coaching de dirigeant</h2>
     <p class="coachings-texte">Prendre une décision, structurer une croissance, installer sa posture : le nombre de séances suit vos objectifs.</p>
     <div class="reglette" data-effet="reglette" data-visuel>
   <div class="reglette-axe" aria-hidden="true"><span class="reglette-grad" style="--x:0%">1</span><span class="reglette-grad" style="--x:8.695652173913043%">3</span><span class="reglette-grad" style="--x:21.73913043478261%">6</span><span class="reglette-grad" style="--x:39.130434782608695%">10</span><span class="reglette-grad" style="--x:47.82608695652174%">12</span><span class="reglette-grad" style="--x:73.91304347826086%">18</span><span class="reglette-grad" style="--x:100%">24</span></div>
@@ -209,7 +198,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
     <div>
       <p class="surtitre ">Séance diagnostic entrepreneur</p>
-      <h2 class="titre-section " data-anime="lignes">Une heure pour <em>prendre du recul</em></h2>
+      <h2 class="titre-section " data-anime="lignes">Une heure pour prendre du recul</h2>
       <p class="diag-texte">Pour celles et ceux qui ont une activité ou un projet d’entreprise et ne savent pas par où commencer. Offerte, confidentielle et sans engagement.</p>
       <ol class="diag-liste" data-anime="cascade"><li><span class="diag-n" aria-hidden="true">1</span><div><h3>Faire le bilan</h3><p>Votre activité, vos préoccupations, vos objectifs.</p></div></li><li><span class="diag-n" aria-hidden="true">2</span><div><h3>Identifier vos leviers</h3><p>Et clarifier vos priorités.</p></div></li><li><span class="diag-n" aria-hidden="true">3</span><div><h3>Construire un plan d’action</h3><p>Adapté à votre situation.</p></div></li><li><span class="diag-n" aria-hidden="true">4</span><div><h3>Aller plus loin, si besoin</h3><p>Un accompagnement sur mesure, sans engagement de votre part.</p></div></li></ol>
       <p><a href="/seance?seance=diagnostic#demande" class="bouton" data-libelle="Séance offerte">Réserver mon diagnostic</a></p>
@@ -220,13 +209,19 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="fin-lueur" data-effet="lueur" data-visuel aria-hidden="true"><span></span></div>
   <div class="conteneur fin-grille">
     <div>
-      <h2 class="fin-titre" data-anime="lignes">Commençons par une heure, <em>offerte.</em></h2>
-      <p class="fin-texte">Une heure pour faire le point, au cabinet à Épinal ou en visio. Confidentielle, sans engagement, réponse sous 48 heures.</p>
+      <h2 class="fin-titre" data-anime="lignes">Votre diagnostic commence par une heure, <em>offerte.</em></h2>
+      <p class="fin-texte">Tarifs, pilotage, clients, leadership : une heure pour prendre du recul sur votre activité, au cabinet à Épinal ou en visio.</p>
+      <p class="fin-actions"><a href="/seance?seance=diagnostic#demande" class="bouton" data-libelle="Séance offerte" data-survol="magnetique">Réserver mon diagnostic entrepreneur</a></p>
     </div>
-    <ul class="fin-seances" data-anime="cascade">
-      <li><a href="/seance?seance=point-carriere#demande" class="fin-carte" data-libelle="Séance offerte"><span class="fin-carte-titre">Séance point carrière</span><span class="fin-carte-texte">Emploi, poste, reconversion, création : faire le point sur votre parcours.</span><span class="fin-carte-fleche" aria-hidden="true">→</span></a></li>
-      <li><a href="/seance?seance=diagnostic#demande" class="fin-carte" data-libelle="Séance offerte"><span class="fin-carte-titre">Séance diagnostic entrepreneur</span><span class="fin-carte-texte">Tarifs, pilotage, clients, leadership : prendre du recul sur votre activité.</span><span class="fin-carte-fleche" aria-hidden="true">→</span></a></li>
-    </ul>
+    <div class="fin-suite">
+      <p class="fin-suite-titre">Et ensuite</p>
+      <ol class="fin-etapes" data-anime="cascade">
+        <li><span class="fin-n" aria-hidden="true">1</span>Vous remplissez la demande, en deux minutes.</li>
+        <li><span class="fin-n" aria-hidden="true">2</span>Réponse sous 48 heures, par SMS ou par e-mail.</li>
+        <li><span class="fin-n" aria-hidden="true">3</span>Une heure offerte, au cabinet ou en visio.</li>
+      </ol>
+      <p class="fin-budget">Le programme et son budget se décident ensemble, à l’issue de cette heure.</p>
+    </div>
   </div>
 </section>
 </main>
@@ -243,7 +238,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
     <nav aria-label="Le site">
       <p class="pied-titre">Le site</p>
-      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/carriere" data-libelle="Carrière &amp; talents">Carrière &amp; talents</a></li><li><a href="/entreprises" data-libelle="Entreprises" aria-current="page">Entreprises</a></li><li><a href="/bien-etre" data-libelle="Bien-être">Bien-être</a></li><li><a href="/seance" data-libelle="Séance offerte">Séance offerte</a></li></ul>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/carriere" data-libelle="Carrière &amp; talents">Carrière &amp; talents</a></li><li><a href="/carriere#bilans" data-libelle="Carrière &amp; talents">Bilans</a></li><li><a href="/entreprises" data-libelle="Entreprises" aria-current="page">Entreprises</a></li><li><a href="/bien-etre" data-libelle="Bien-être">Bien-être</a></li><li><a href="/seance" data-libelle="Séance offerte">Séance offerte</a></li></ul>
     </nav>
     <div>
       <p class="pied-titre">Suivre Mélanie</p>
