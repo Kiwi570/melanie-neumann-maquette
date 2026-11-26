@@ -1,0 +1,194 @@
+{
+  "avertissements": [
+    "logo pris dans assets/images (logo-clair.svg) : aucun logo dans donnees/images.json, vérifier que ce n'est pas celui du socle"
+  ],
+  "cartes": [
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "droite",
+      "image": "portrait-carnet-1280.webp",
+      "poids": 54784,
+      "sujet": {
+        "x": 600,
+        "y": 77,
+        "l": 556,
+        "h": 516
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "bien-etre",
+      "langue": "fr",
+      "fichier": "assets/partage/bien-etre-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/bienetre-ouverture-1280.webp",
+      "poids": 67780,
+      "sujet": {
+        "x": 640,
+        "y": 0,
+        "l": 525,
+        "h": 525
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 32,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "carriere",
+      "langue": "fr",
+      "fichier": "assets/partage/carriere-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/carriere-ouverture-1280.webp",
+      "poids": 72130,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "entreprises",
+      "langue": "fr",
+      "fichier": "assets/partage/entreprises-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/entreprises-ouverture-1280.webp",
+      "poids": 52919,
+      "sujet": {
+        "x": 709,
+        "y": 138,
+        "l": 409,
+        "h": 492
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "seance",
+      "langue": "fr",
+      "fichier": "assets/partage/seance-fr.jpg",
+      "gabarit": "droite",
+      "image": "portrait-nb-1440.webp",
+      "poids": 53154,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

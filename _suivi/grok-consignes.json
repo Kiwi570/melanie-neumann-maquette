@@ -1,0 +1,248 @@
+{
+  "client": "Mélanie Neumann",
+  "activite": "conseil",
+  "direction": "Noir & or, révéler",
+  "date": "2026-11-26T09:47:34.529Z",
+  "images": [
+    {
+      "nom": "accueil-carriere",
+      "fichier": "accueil-carriere.jpg",
+      "page": "Accueil",
+      "emplacement": "carte Carrière des quatre accompagnements",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "texte parasite",
+        "visages"
+      ],
+      "consigne": "A young adult person seen from behind, sitting at a solid walnut desk by a tall window and looking out at fir-covered hills, an open notebook with blank pages and a cup beside them, warm golden side light, the room around in deep warm shadow, sense of a decision being made. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "accueil-entreprise",
+      "fichier": "accueil-entreprise.jpg",
+      "page": "Accueil",
+      "emplacement": "carte Entreprise des quatre accompagnements",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "visages"
+      ],
+      "consigne": "Three people seen from behind and in soft motion blur around a solid walnut table in a small warm office at dusk, sheets of blank paper and coffee cups on the table, one of them standing and pointing at a large blank sheet pinned to the wall, warm lamps, deep warm shadows. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "accueil-talents",
+      "fichier": "accueil-talents.jpg",
+      "page": "Accueil",
+      "emplacement": "carte Talents des quatre accompagnements",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Top-down view of blank ivory cards of different sizes arranged in careful groups on dark walnut wood, a brass paper clip and a sharpened pencil, a thin gold thread linking a few of the cards, soft gold side light, methodical and calm, nothing written anywhere. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "accueil-bienetre",
+      "fichier": "accueil-bienetre.jpg",
+      "page": "Accueil",
+      "emplacement": "carte Bien-être des quatre accompagnements",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A calm reading corner: a linen armchair with a folded wool throw, a steaming cup of herbal tea on a small walnut side table, a green plant in a ceramic pot, soft golden window light, dark warm walls, peaceful and unhurried. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "carriere-ouverture",
+      "fichier": "carriere-ouverture.jpg",
+      "page": "Carrière & talents",
+      "emplacement": "bandeau d'ouverture sous le titre (ordinateur)",
+      "role": "ouverture",
+      "format": "21:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "visages",
+        "paysage qui dérive"
+      ],
+      "consigne": "A person seen from behind walking up a winding forest path between tall fir trees towards a bright golden clearing, early morning mist hanging between the trunks, soft rays of light, a sense of direction and possibility, the path clearly leading forward. Panoramic composition, aspect ratio 21:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. A quiet town surrounded by fir-covered hills in eastern France landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "carriere-ouverture",
+      "fichier": "carriere-ouverture-mobile.jpg",
+      "page": "Carrière & talents",
+      "emplacement": "bandeau d'ouverture sous le titre (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "visages",
+        "paysage qui dérive"
+      ],
+      "consigne": "A person seen from behind walking up a winding forest path between tall fir trees towards a bright golden clearing, early morning mist hanging between the trunks, soft rays of light, a sense of direction and possibility, the path clearly leading forward. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. A quiet town surrounded by fir-covered hills in eastern France landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "entreprises-ouverture",
+      "fichier": "entreprises-ouverture.jpg",
+      "page": "Entreprises & dirigeants",
+      "emplacement": "moitié droite de l'ouverture (ordinateur)",
+      "role": "ouverture",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "mains en trop"
+      ],
+      "consigne": "A business owner seen from behind standing at the large window of a small workshop-office at dusk, hands in pockets, a long walnut worktable behind with neatly arranged blank papers and two cups, warm hanging lamps, dark warm tones, calm and determined. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "entreprises-ouverture",
+      "fichier": "entreprises-ouverture-mobile.jpg",
+      "page": "Entreprises & dirigeants",
+      "emplacement": "moitié droite de l'ouverture (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "mains en trop"
+      ],
+      "consigne": "A business owner seen from behind standing at the large window of a small workshop-office at dusk, hands in pockets, a long walnut worktable behind with neatly arranged blank papers and two cups, warm hanging lamps, dark warm tones, calm and determined. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "bienetre-ouverture",
+      "fichier": "bienetre-ouverture.jpg",
+      "page": "Bien-être & équilibre",
+      "emplacement": "ouverture plein cadre, texte à gauche (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "A quiet room in early morning light, linen curtains half open on the right, a low walnut table with a sheet of thick textured paper and a few soft pastel sticks, a green plant in a ceramic pot, a folded wool throw on an armchair, the left third of the image dark, calm and empty. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "bienetre-ouverture",
+      "fichier": "bienetre-ouverture-mobile.jpg",
+      "page": "Bien-être & équilibre",
+      "emplacement": "ouverture plein cadre, texte à gauche (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "A quiet room in early morning light, linen curtains half open on the right, a low walnut table with a sheet of thick textured paper and a few soft pastel sticks, a green plant in a ceramic pot, a folded wool throw on an armchair, the left third of the image dark, calm and empty. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "bienetre-mediation",
+      "fichier": "bienetre-mediation.jpg",
+      "page": "Bien-être & équilibre",
+      "emplacement": "section médiation artistique",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Close-up of soft pastel strokes in warm ochre, gold and deep blue spreading freely across thick textured ivory paper, a few pastel sticks resting at the edge of the sheet, warm side light raking across the paper grain, abstract and gentle. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "bienetre-qvct",
+      "fichier": "bienetre-qvct.jpg",
+      "page": "Bien-être & équilibre",
+      "emplacement": "section qualité de vie au travail",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A welcoming break room in a small company: a long wooden table, green plants, a teapot and a few cups, soft afternoon light through large windows, chairs neatly pushed in, nobody present, calm and caring. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "entreprises-diagnostic",
+      "fichier": "entreprises-diagnostic.jpg",
+      "page": "Entreprises & dirigeants",
+      "emplacement": "section séance diagnostic",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "A dark walnut desk seen from above at an angle: an open notebook with blank pages, a fountain pen, a cup of black coffee and a small brass hourglass with golden sand running, warm lamp light, deep warm shadows. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "carriere-entretien",
+      "fichier": "carriere-entretien.jpg",
+      "page": "Carrière & talents",
+      "emplacement": "section thématiques (emploi)",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A neatly pressed dark jacket on a wooden hanger near a tall window, a leather document folder resting on a chair below, morning golden light, quiet anticipation before an important interview, nobody present. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "seance-lieu",
+      "fichier": "seance-lieu.jpg",
+      "page": "Séance offerte",
+      "emplacement": "section déroulé de la séance",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "lieu",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "A calm consulting room ready for a first appointment: two comfortable armchairs facing each other at a slight angle, a low walnut table with two glasses of water and a closed notebook, a brushed brass lamp, plants, warm golden light, dark warm walls, quiet and welcoming. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "page-404",
+      "fichier": "404.jpg",
+      "page": "Page 404",
+      "emplacement": "ouverture de la page introuvable (ordinateur)",
+      "role": "404",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "A fork in a misty forest path between tall fir trees at dawn, two paths diverging, golden light filtering through the branches, the left part of the image darker and simple. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "page-404",
+      "fichier": "404-mobile.jpg",
+      "page": "Page 404",
+      "emplacement": "ouverture de la page introuvable (téléphone)",
+      "role": "404",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "A fork in a misty forest path between tall fir trees at dawn, two paths diverging, golden light filtering through the branches, the left part of the image darker and simple. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

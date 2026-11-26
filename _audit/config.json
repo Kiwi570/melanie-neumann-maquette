@@ -1,0 +1,6 @@
+{
+  "siteActuel": "www.melanie-neumann.fr",
+  "pagesTypes": ["/", "/carriere", "/seance"],
+  "effets": ["halo", "orienteur", "etapes", "formules", "roles", "sigles", "etoiles", "lueur", "verbes", "seances", "reglette", "spheres", "cadran", "rayons"],
+  "grille": { "dispenses": {} }
+}

@@ -1,0 +1,29 @@
+{
+  "verbes": ["Diriger", "Piloter", "Recruter", "Accompagner"],
+  "objectifs": [
+    { "verbe": "Diriger", "items": ["Créer son entreprise", "Diriger son activité", "Cultiver son leadership"] },
+    { "verbe": "Piloter", "items": ["Faire le point", "Dessiner sa stratégie", "Développer son activité"] },
+    { "verbe": "Recruter", "items": ["Évaluer les talents", "Sélectionner les profils", "Faciliter l’intégration"] },
+    { "verbe": "Accompagner", "items": ["Manager une équipe", "Sécuriser une transition", "Veiller à la QVCT", "Développer les compétences"] }
+  ],
+  "thematiques": [
+    { "titre": "Création", "items": ["Création d’entreprise (méthode C.R.E.A.)", "Audit création"] },
+    { "titre": "Gestion d’activité", "items": ["Bilan dirigeant (méthode V.I.P.©)", "Piliers d’entreprise", "Pilotage", "Pitch"] },
+    { "titre": "Leadership", "items": ["Compétences personnelles", "Leadership aligné (SERUM®)", "Prise de parole", "Présence et leadership (I.M.P.A.C.T.©)", "Vie équilibrée (S.A.N.T.É.©)"] },
+    { "titre": "Recrutement", "items": ["Profil professionnel", "Audit recrutement", "Recrutement efficace", "Audit OSMOZ", "Intégration facilitée"] },
+    { "titre": "Management", "items": ["Harmonie et cohésion d’équipe", "Analyse de pratiques"] },
+    { "titre": "Transitions", "items": ["Bilan de compétences (ORIENTACTION®)", "Parcours VAE", "Reclassement professionnel"] },
+    { "titre": "QVCT", "items": ["Diagnostic QVCT", "Bien-être en entreprise", "Gestion de conflits"] }
+  ],
+  "coachings": [
+    { "titre": "Coaching Flash", "duree": "Séance unique", "de": 1, "a": 1, "texte": "Pour être guidé dans une décision ou un changement." },
+    { "titre": "Coaching de dirigeant", "duree": "3 à 10 séances", "de": 3, "a": 10, "texte": "Autour d’objectifs définis ensemble. Bilan de dirigeant en 3 séances (V.I.P.©) : valeurs, vision, image, posture et compétences." },
+    { "titre": "Coaching Signature", "duree": "12 à 24 séances", "de": 12, "a": 24, "texte": "Un suivi régulier, ajusté au fil de l’accompagnement." }
+  ],
+  "diagnostic": [
+    { "titre": "Faire le bilan", "texte": "Votre activité, vos préoccupations, vos objectifs." },
+    { "titre": "Identifier vos leviers", "texte": "Et clarifier vos priorités." },
+    { "titre": "Construire un plan d’action", "texte": "Adapté à votre situation." },
+    { "titre": "Aller plus loin, si besoin", "texte": "Un accompagnement sur mesure, sans engagement de votre part." }
+  ]
+}

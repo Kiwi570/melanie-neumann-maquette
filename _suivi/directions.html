@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mélanie Neumann · directions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;600;700&family=Syne:wght@600;800&family=Instrument+Sans:wght@400;600&family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: planche de direction artistique, sobre, pour choisir
+   IDEA: trois échantillons comme des nuanciers posés côte à côte
+   PICTURE: chaque direction montre son premier écran en miniature
+   COLOUR and TYPE: celles de chaque direction ; la planche reste neutre
+   LAYOUT: une colonne par direction, empilées sur téléphone */
+:root{color-scheme:light;--bg:#ECEAE6;--ink:#1A1A1A}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Instrument Sans",system-ui,sans-serif}
+header{padding:28px max(4vw,16px) 8px}
+header h1{font:600 26px/1.1 "Instrument Sans",sans-serif;margin:0 0 6px}
+header p{margin:0;color:#555;max-width:70ch}
+.grille{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding:20px max(4vw,16px) 40px}
+@media(max-width:1000px){.grille{grid-template-columns:minmax(0,1fr)}}
+.dir{background:#fff;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.ecran{padding:26px 24px 24px;min-height:300px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.lettre{font:600 13px/1 "Instrument Sans";letter-spacing:.02em;opacity:.8}
+.titre{margin:18px 0 14px;font-size:38px;line-height:1.04}
+.btn{display:inline-block;padding:12px 18px;border-radius:999px;font-weight:700;font-size:14px}
+.info{font-size:13px;margin-top:10px;opacity:.85}
+.corps{padding:18px 22px 22px;display:grid;gap:14px}
+.corps h3{margin:0 0 4px;font:600 13px/1.2 "Instrument Sans";color:#666}
+.nuancier{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.pastille{border-radius:8px;height:54px;display:flex;align-items:flex-end;padding:6px;font:600 11px/1.1 "Instrument Sans"}
+.leg{font-size:12px;color:#555;margin-top:4px}
+ul{margin:0;padding-left:18px}li{margin:2px 0}
+.reco{background:#1A1A1A;color:#fff;font:600 12px/1 "Instrument Sans";padding:6px 10px;border-radius:999px;position:absolute;top:16px;right:16px}
+/* A */
+.a .ecran{background:#15120E;color:#F4EEE3}
+.a .titre{font-family:"DM Serif Display",serif;font-weight:400}
+.a .titre em{color:#D2A54E}
+.a .btn{background:#D2A54E;color:#15120E;font-family:Manrope}
+.a .halo{position:absolute;right:-60px;top:40px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(210,165,78,.55),rgba(210,165,78,0) 68%)}
+.a .portrait{position:absolute;right:26px;top:70px;width:96px;height:124px;border-radius:60px 60px 10px 10px;background:linear-gradient(160deg,#5b4a35,#2a2219);border:1px solid #D2A54E}
+/* B */
+.b .ecran{background:#FAF7F1;color:#1D1B22}
+.b .titre{font-family:Syne,sans-serif;font-weight:800;letter-spacing:-.01em}
+.b .titre em{font-style:normal;color:#1F2E7A;background:linear-gradient(transparent 58%,#E0A23A 58% 90%,transparent 90%)}
+.b .btn{background:#1F2E7A;color:#fff}
+.b .touche{position:absolute;right:18px;top:62px;width:120px;height:120px}
+/* C */
+.c .ecran{background:#F3EDE6;color:#1E3A33}
+.c .titre{font-family:Fraunces,serif;font-weight:500}
+.c .titre em{color:#A3402D}
+.c .btn{background:#A3402D;color:#fff}
+.c .boussole{position:absolute;right:22px;top:58px;width:118px;height:118px;border-radius:50%;border:2px solid #1E3A33;display:grid;place-items:center}
+.c .aiguille{width:6px;height:92px;background:linear-gradient(#A3402D 50%,#1E3A33 50%);border-radius:3px;transform:rotate(38deg)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Mélanie Neumann · trois directions</h1>
+  <p>Palette, typographies, idée et plan de l'accueil. Les contrastes sont mesurés (texte des boutons et mots en couleur). Le niveau visé est celui de tes favorites (Efficience, Fit-Tri, Artic, Nolanis), sans reprendre leur idée.</p>
+</header>
+<main class="grille">
+
+<section class="dir a">
+  <div class="ecran">
+    <span class="reco">Recommandée</span>
+    <div class="halo"></div><div class="portrait" aria-hidden="true"></div>
+    <div>
+      <div class="lettre">A · NOIR &amp; OR, RÉVÉLER</div>
+      <div class="titre">Soyez l'<em>artiste</em><br>de votre<br>trajectoire</div>
+    </div>
+    <div><span class="btn">Réserver la séance offerte</span><div class="info">1 h offerte · à Épinal ou en visio</div></div>
+  </div>
+  <div class="corps">
+    <div><h3>Palette</h3>
+      <div class="nuancier">
+        <div class="pastille" style="background:#15120E;color:#F4EEE3">#15120E</div>
+        <div class="pastille" style="background:#F4EEE3;color:#15120E">#F4EEE3</div>
+        <div class="pastille" style="background:#D2A54E;color:#15120E">#D2A54E</div>
+        <div class="pastille" style="background:#835E1E;color:#F4EEE3">#835E1E</div>
+      </div>
+      <div class="leg">Noir chaud dominant (ouvertures, chiffres, appel final) · ivoire pour les sections pratiques · or des boutons (8,2:1 avec le texte noir) · bronze pour le mot en couleur sur ivoire (5,1:1).</div>
+    </div>
+    <div><h3>Typographies</h3>DM Serif Display (titres, un mot en italique or) · Manrope (texte, 17 px)</div>
+    <div><h3>Idée</h3>Ses couleurs à elle (visuels noir et or de son blog) et son rôle de « révélatrice de potentiel » : une lumière d'or qui suit la souris et révèle. Elle reste à l'ouverture et sur quelques détails, jamais en décor partout.</div>
+    <div><h3>Accueil</h3><ul><li>Ouverture : portrait de Mélanie dans un halo d'or</li><li>« Où en êtes-vous ? » : 6 situations, la recommandation se compose</li><li>Quatre accompagnements en grandes cartes photo</li><li>Trois étapes, de la séance offerte au déroulé</li><li>Coup de Pouce · Main dans la Main · Côte à Côte</li><li>Mélanie : parcours et chiffres (10 ans, 1 000 personnes)</li><li>Méthodes signées, avis, ressources, appel final</li></ul></div>
+    <div><h3>Animations</h3>Intro : un point d'or s'allume, le titre monte, le halo file vers le portrait · lumière au pointeur · sigles des méthodes qui s'allument lettre à lettre · trois formules dont les cartes se rejoignent au défilement · compteurs · voile en iris doré.</div>
+  </div>
+</section>
+
+<section class="dir b">
+  <div class="ecran">
+    <svg class="touche" viewBox="0 0 120 120" aria-hidden="true"><path d="M10 90 C40 40, 70 110, 110 30" stroke="#E0A23A" stroke-width="18" fill="none" stroke-linecap="round"/><path d="M14 40 C50 20, 70 60, 104 64" stroke="#1F2E7A" stroke-width="10" fill="none" stroke-linecap="round" opacity=".85"/></svg>
+    <div>
+      <div class="lettre">B · L'ATELIER DE TRAJECTOIRE</div>
+      <div class="titre">Soyez l'<em>artiste</em><br>de votre trajectoire</div>
+    </div>
+    <div><span class="btn">Réserver la séance offerte</span><div class="info">1 h offerte · à Épinal ou en visio</div></div>
+  </div>
+  <div class="corps">
+    <div><h3>Palette</h3>
+      <div class="nuancier">
+        <div class="pastille" style="background:#FAF7F1;color:#1D1B22;border:1px solid #ddd">#FAF7F1</div>
+        <div class="pastille" style="background:#1F2E7A;color:#fff">#1F2E7A</div>
+        <div class="pastille" style="background:#E0A23A;color:#1D1B22">#E0A23A</div>
+        <div class="pastille" style="background:#1D1B22;color:#FAF7F1">#1D1B22</div>
+      </div>
+      <div class="leg">Papier blanc dominant · outremer pour les bandes d'offre et l'appel final (texte blanc 12:1) · ocre en touches de pinceau · encre pour le texte.</div>
+    </div>
+    <div><h3>Typographies</h3>Syne (titres gras, très grands) · Instrument Sans (texte)</div>
+    <div><h3>Idée</h3>Sa médiation artistique et son accroche : chaque titre souligné d'un coup de pinceau qui se pose au défilement, les quatre pôles comme quatre pigments d'un nuancier.</div>
+    <div><h3>Accueil</h3><ul><li>Ouverture typographique, portrait encadré d'une touche de peinture</li><li>« Composez votre palette » : situation → pôle et formule</li><li>Les quatre pôles en nuancier qui s'ouvre</li><li>Méthode, formules, Mélanie, avis, appel final</li></ul></div>
+    <div><h3>Animations</h3>Traits de pinceau qui se peignent · titres mot à mot · nuancier qui s'éventaille · voile en vague.</div>
+  </div>
+</section>
+
+<section class="dir c">
+  <div class="ecran">
+    <div class="boussole" aria-hidden="true"><div class="aiguille"></div></div>
+    <div>
+      <div class="lettre">C · GRÈS &amp; SAPIN, ÉPINAL</div>
+      <div class="titre">Soyez l'<em>artiste</em><br>de votre<br>trajectoire</div>
+    </div>
+    <div><span class="btn">Réserver la séance offerte</span><div class="info">1 h offerte · à Épinal ou en visio</div></div>
+  </div>
+  <div class="corps">
+    <div><h3>Palette</h3>
+      <div class="nuancier">
+        <div class="pastille" style="background:#F3EDE6;color:#1E3A33;border:1px solid #ddd">#F3EDE6</div>
+        <div class="pastille" style="background:#1E3A33;color:#F3EDE6">#1E3A33</div>
+        <div class="pastille" style="background:#A3402D;color:#fff">#A3402D</div>
+        <div class="pastille" style="background:#E59A84;color:#1E3A33">#E59A84</div>
+      </div>
+      <div class="leg">Sable dominant · vert sapin pour les bandes (10,6:1) · grès rose des Vosges pour les boutons (texte blanc 6,3:1) · grès clair sur fond sapin.</div>
+    </div>
+    <div><h3>Typographies</h3>Fraunces (titres, italique douce) · Instrument Sans (texte)</div>
+    <div><h3>Idée</h3>L'orientation, son premier métier, ancrée à Épinal : une boussole dont l'aiguille pointe vers l'accompagnement qui correspond à la situation choisie.</div>
+    <div><h3>Accueil</h3><ul><li>Ouverture : la question « Où en êtes-vous ? » et la boussole</li><li>Accompagnements, étapes, formules</li><li>Le cabinet à Épinal, Mélanie, avis, appel final</li></ul></div>
+    <div><h3>Animations</h3>Aiguille qui s'oriente · cartes qui se rangent · photos en parallaxe · voile en rideau.</div>
+  </div>
+</section>
+
+</main>
+</body>
+</html>

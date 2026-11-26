@@ -1,0 +1,29 @@
+{
+  "questions": [
+    "Mieux me connaître et entretenir une relation plus équilibrée avec moi-même",
+    "Adopter un mode de vie plus sain et équilibrer mes différentes sphères de vie",
+    "Apprendre à déconnecter et préserver mon énergie",
+    "Gérer mes émotions et renforcer ma confiance en moi",
+    "Comprendre et gérer mon stress",
+    "Vivre sereinement ma parentalité et préserver l’équilibre familial",
+    "Apaiser les tensions et les conflits familiaux",
+    "Améliorer la qualité de vie au travail"
+  ],
+  "objectifs": [
+    { "titre": "Consultation", "texte": "Un Coaching Flash, en séance unique, pour prendre une décision, débloquer une situation ou amorcer un changement." },
+    { "titre": "Équilibre", "texte": "Vie équilibrée (S.A.N.T.É.©), équilibre stratégique entre vie professionnelle et personnelle, déconnexion utile, psychologie positive." },
+    { "titre": "Stress", "texte": "Reconnaître le stress et les émotions, lâcher-prise, pleine conscience, ancrage mental et corporel." },
+    { "titre": "Parentalité", "texte": "Concilier responsabilités familiales et vie professionnelle, gérer les conflits familiaux (SERUM®)." },
+    { "titre": "Qualité de vie", "texte": "Diagnostic QVCT, bien-être en entreprise, gestion de conflits." }
+  ],
+  "sante": ["Sommeil", "Alimentation", "Activité physique", "Gestion du stress", "Cadre de vie"],
+  "qvct": [
+    { "titre": "Diagnostic QVCT", "texte": "Identifier les points forts et les axes d’amélioration." },
+    { "titre": "Bien-être en entreprise", "texte": "Prévenir les risques psychosociaux." },
+    { "titre": "Gestion de conflits", "texte": "Avec la méthode SERUM®, pour comprendre les dynamiques relationnelles." }
+  ],
+  "consultations": [
+    { "titre": "Coaching Flash", "texte": "Séance unique : une décision, un déblocage, un changement à amorcer." },
+    { "titre": "Coaching Équilibre", "texte": "Séances à la demande : mieux se connaître, ancrer un changement dans sa vie personnelle." }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "nom": "Mélanie Neumann",
+  "adresse": "https://melanie-neumann-maquette.vercel.app",
+  "siteActuel": "www.melanie-neumann.fr",
+  "version": 1,
+  "langues": [
+    "fr"
+  ],
+  "navigation": [
+    "accueil",
+    "carriere",
+    "entreprises",
+    "bien-etre",
+    "seance"
+  ],
+  "actionEntete": {
+    "page": "seance",
+    "ancre": "demande"
+  },
+  "couleurs": {
+    "fond": "#0E0C0A",
+    "texte": "#F4EEE3",
+    "voile": "#A87E33",
+    "theme": "#0E0C0A",
+    "ouverture": "#0E0C0A",
+    "menu": "#0E0C0A"
+  },
+  "formeVoile": "iris",
+  "contact": {
+    "telephone": "06 23 15 55 32",
+    "telephoneLien": "+33623155532",
+    "email": "contact@melanie-neumann.fr",
+    "adresse": "83 rue Saint-Michel, 88000 Épinal",
+    "linkedin": "https://www.linkedin.com/in/melanie-neumann-pro/",
+    "facebook": "https://www.facebook.com/melanie.neumann.cep",
+    "instagram": "https://www.instagram.com/melanieneumann.epinal/"
+  },
+  "polices": [
+    "/assets/fonts/dm-serif-display-latin-400-normal.woff2",
+    "/assets/fonts/dm-serif-display-latin-400-italic.woff2",
+    "/assets/fonts/manrope-latin-400-normal.woff2"
+  ],
+  "imagePartage": "portrait-carnet-1280.webp",
+  "curseur": true
+}

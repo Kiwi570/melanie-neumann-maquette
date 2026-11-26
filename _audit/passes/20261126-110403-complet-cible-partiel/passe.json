@@ -1,0 +1,16 @@
+{
+ "id": "20261126-110403-complet-cible-partiel",
+ "date": "2026-11-26T11:06:10.024Z",
+ "niveau": "complet",
+ "pages": "/,/seance",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 7,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

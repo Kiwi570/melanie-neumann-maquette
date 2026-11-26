@@ -1,0 +1,27 @@
+{
+ "@context": "https://schema.org",
+ "@type": "ProfessionalService",
+ "name": "Mélanie Neumann · Carrière & Bien-être",
+ "url": "https://melanie-neumann-maquette.vercel.app/",
+ "telephone": "+33623155532",
+ "email": "contact@melanie-neumann.fr",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "83 rue Saint-Michel",
+  "postalCode": "88000",
+  "addressLocality": "Épinal",
+  "addressCountry": "FR"
+ },
+ "areaServed": "France",
+ "founder": {
+  "@type": "Person",
+  "name": "Mélanie Neumann",
+  "jobTitle": "Coach professionnelle, consultante en bilan de compétences et en gestion de carrière"
+ },
+ "sameAs": [
+  "https://www.linkedin.com/in/melanie-neumann-pro/",
+  "https://www.facebook.com/melanie.neumann.cep",
+  "https://www.instagram.com/melanieneumann.epinal/"
+ ],
+ "description": "Gestion de carrière, bilans de compétences, VAE, analyse comportementale, création d’entreprise, coaching de dirigeant, conseil RH et bien-être, à Épinal et à distance."
+}

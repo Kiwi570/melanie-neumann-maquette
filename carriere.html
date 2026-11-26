@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="fr" data-v="1" data-curseur>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Carrière &amp; talents · Mélanie Neumann, Épinal</title>
+<meta name="description" content="Orientation, recherche d’emploi, évolution, reconversion, bilans de compétences et VAE : des accompagnements sur mesure pour les particuliers, à Épinal ou à distance.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://melanie-neumann-maquette.vercel.app/carriere">
+<style>:root{--fond:#0E0C0A;--texte:#F4EEE3;--voile-fond:#A87E33;--ouverture-fond:#0E0C0A;--menu-fond:#0E0C0A}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/dm-serif-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/dm-serif-display-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/manrope-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#0E0C0A">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mélanie Neumann">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Carrière &amp; talents · Mélanie Neumann, Épinal">
+<meta property="og:description" content="Orientation, recherche d’emploi, évolution, reconversion, bilans de compétences et VAE : des accompagnements sur mesure pour les particuliers, à Épinal ou à distance.">
+<meta property="og:url" content="https://melanie-neumann-maquette.vercel.app/carriere">
+<meta property="og:image" content="https://melanie-neumann-maquette.vercel.app/assets/partage/carriere-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Un chemin en forêt qui monte vers une clairière, et le titre de la page Carrière &amp; talents">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Mélanie Neumann · Carrière & Bien-être","url":"https://melanie-neumann-maquette.vercel.app/","telephone":"+33623155532","email":"contact@melanie-neumann.fr","address":{"@type":"PostalAddress","streetAddress":"83 rue Saint-Michel","postalCode":"88000","addressLocality":"Épinal","addressCountry":"FR"},"areaServed":"France","founder":{"@type":"Person","name":"Mélanie Neumann","jobTitle":"Coach professionnelle, consultante en bilan de compétences et en gestion de carrière"},"sameAs":["https://www.linkedin.com/in/melanie-neumann-pro/","https://www.facebook.com/melanie.neumann.cep","https://www.instagram.com/melanieneumann.epinal/"],"description":"Gestion de carrière, bilans de compétences, VAE, analyse comportementale, création d’entreprise, coaching de dirigeant, conseil RH et bien-être, à Épinal et à distance."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="64" height="64"><span data-voile-libelle>Carrière &amp; talents</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <span class="ouverture-point" data-ouverture-objet></span>
+  <p class="ouverture-nom">Mélanie Neumann</p>
+  <p class="ouverture-ligne">Carrière &amp; Bien-être · Épinal</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="Mélanie Neumann, Carrière &amp; Bien-être, accueil">
+      <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="entete-nom"><span>Mélanie Neumann</span><small>Carrière &amp; Bien-être</small></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/carriere" data-libelle="Carrière &amp; talents" aria-current="page">Carrière &amp; talents</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/bien-etre" data-libelle="Bien-être">Bien-être</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton entete-action" href="/seance#demande" data-libelle="Séance offerte">Séance offerte</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/carriere" class="menu-lien" data-libelle="Carrière &amp; talents" aria-current="page">Carrière &amp; talents</a></li><li style="--i:2"><a href="/entreprises" class="menu-lien" data-libelle="Entreprises">Entreprises</a></li><li style="--i:3"><a href="/bien-etre" class="menu-lien" data-libelle="Bien-être">Bien-être</a></li><li style="--i:4"><a href="/seance" class="menu-lien" data-libelle="Séance offerte">Séance offerte</a></li></ul>
+  <p class="menu-actions"><a class="bouton" href="/seance#demande" data-libelle="Séance offerte">Réserver ma séance offerte</a> <a class="bouton bouton--contour" href="tel:+33623155532">Appeler 06 23 15 55 32</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="po po--verbes ecran" id="debut">
+  <div class="conteneur pv-grille">
+    <h1 class="pv-titre" data-iris-centre data-effet="verbes" data-visuel data-grille="typo"><span class="visuellement-cache">Carrière &amp; talents : s’aligner, s’orienter, évoluer, changer</span><span class="po-l" aria-hidden="true"><span class="po-li pv-verbe" style="--i:0">S’aligner</span></span><span class="po-l" aria-hidden="true"><span class="po-li pv-verbe" style="--i:1">S’orienter</span></span><span class="po-l" aria-hidden="true"><span class="po-li pv-verbe" style="--i:2">Évoluer</span></span><span class="po-l" aria-hidden="true"><span class="po-li pv-verbe" style="--i:3">Changer</span></span></h1>
+    <div class="pv-texte">
+      <p class="surtitre masque-ecran-tres-bas" data-ouv>Particuliers · carrière, emploi, transitions, talents</p>
+      <p class="po-intro masque-ecran-bas" data-ouv>Trouver sa voie, faire le point, réussir une reconversion, préparer une promotion, faire reconnaître son expérience : des accompagnements sur mesure, pour les jeunes, les étudiants, les salariés, les cadres et les personnes en recherche d’emploi.</p>
+      <p class="po-actions" data-ouv><a href="/seance?seance=point-carriere#demande" class="bouton" data-libelle="Séance offerte" data-action-principale data-survol="magnetique">Réserver ma séance point carrière</a></p>
+      <p class="po-info" data-info-cle data-ouv><span class="point-or" aria-hidden="true"></span>1 h offerte · au cabinet ou en visio</p>
+    </div>
+  </div>
+</section>
+<div class="pv-bandeau" data-section>
+  <figure class="media pv-media" data-grok data-anime="rideau" style="--cadrage:50% 55%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/carriere-ouverture-mobile-640.webp 640w, /assets/images/grok/carriere-ouverture-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/carriere-ouverture-1280.webp" srcset="/assets/images/grok/carriere-ouverture-640.webp 640w, /assets/images/grok/carriere-ouverture-1280.webp 1280w, /assets/images/grok/carriere-ouverture-1920.webp 1920w" sizes="100vw" alt="Une personne de dos sur un chemin forestier qui monte vers une clairière dorée" width="1280" height="549" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+</div>
+<section class="clair objectifs" id="objectifs">
+  <div class="conteneur">
+    <p class="surtitre ">Quatre objectifs</p>
+    <h2 class="titre-section " data-anime="lignes">Ce que vous <em>venez chercher</em></h2>
+    <ol class="objectifs-liste" data-anime="cascade"><li class="objectif">
+      <span class="objectif-n" aria-hidden="true">01</span>
+      <h3>S’aligner</h3>
+      <ul><li>Mieux se connaître</li><li>Entretenir son bien-être</li><li>Cultiver sa posture</li></ul>
+    </li><li class="objectif">
+      <span class="objectif-n" aria-hidden="true">02</span>
+      <h3>S’orienter</h3>
+      <ul><li>Identifier ses talents</li><li>Trouver sa voie</li><li>Trouver un emploi</li></ul>
+    </li><li class="objectif">
+      <span class="objectif-n" aria-hidden="true">03</span>
+      <h3>Évoluer</h3>
+      <ul><li>Faire le point</li><li>Valider ses acquis</li><li>Faciliter sa transition</li></ul>
+    </li><li class="objectif">
+      <span class="objectif-n" aria-hidden="true">04</span>
+      <h3>Changer</h3>
+      <ul><li>Changer de poste</li><li>Changer d’employeur</li><li>Changer de métier</li></ul>
+    </li></ol>
+    <p class="objectifs-public"><strong>Pour qui ?</strong> Jeunes et étudiants, adultes en reconversion ou en recherche d’emploi, salariés, cadres, managers et dirigeants.</p>
+  </div>
+</section>
+<section class="bilans" id="bilans">
+  <div class="conteneur">
+    <p class="surtitre ">Talents · bilans et profils</p>
+    <h2 class="titre-section " data-anime="lignes">Faire le point, <em>séance après séance</em></h2>
+    <p class="bilans-texte">Chaque pastille est une séance. Les bilans s’appuient sur des méthodes signées.</p>
+    <ul class="bilans-liste" data-effet="seances" data-visuel><li class="bilan">
+      <h3 class="bilan-titre">Bilan de compétences</h3>
+      <p class="bilan-seances"><span class="pastilles" aria-hidden="true"><span class="pastille" style="--i:0"></span><span class="pastille" style="--i:1"></span><span class="pastille" style="--i:2"></span><span class="pastille" style="--i:3"></span><span class="pastille" style="--i:4"></span><span class="pastille pastille--option" style="--i:5"></span><span class="pastille pastille--option" style="--i:6"></span><span class="pastille pastille--option" style="--i:7"></span></span><span>5 à 8 séances</span></p>
+      <p class="bilan-texte">Faire le point sur votre situation, vos aspirations et vos atouts, clarifier vos perspectives et définir votre projet professionnel.</p>
+      <p class="bilan-methode">ORIENTACTION®</p>
+    </li><li class="bilan">
+      <h3 class="bilan-titre">Bilan d’orientation</h3>
+      <p class="bilan-seances"><span class="pastilles" aria-hidden="true"><span class="pastille" style="--i:0"></span><span class="pastille" style="--i:1"></span><span class="pastille" style="--i:2"></span><span class="pastille" style="--i:3"></span><span class="pastille" style="--i:4"></span></span><span>5 séances</span></p>
+      <p class="bilan-texte">Identifier vos talents, choisir une voie et construire votre projet.</p>
+      <p class="bilan-methode">B.I.L.A.N.©</p>
+    </li><li class="bilan">
+      <h3 class="bilan-titre">Bilan Signature</h3>
+      <p class="bilan-seances"><span class="pastilles" aria-hidden="true"><span class="pastille" style="--i:0"></span><span class="pastille" style="--i:1"></span><span class="pastille" style="--i:2"></span><span class="pastille" style="--i:3"></span><span class="pastille" style="--i:4"></span></span><span>5 séances</span></p>
+      <p class="bilan-texte">Un bilan personnalisé, avec un shooting photo et une séance d’art-coaching.</p>
+      <p class="bilan-methode">V.I.P.©</p>
+    </li><li class="bilan">
+      <h3 class="bilan-titre">Bilan de carrière</h3>
+      <p class="bilan-seances"><span class="pastilles" aria-hidden="true"><span class="pastille" style="--i:0"></span><span class="pastille" style="--i:1"></span><span class="pastille" style="--i:2"></span></span><span>3 séances</span></p>
+      <p class="bilan-texte">Un audit à 360° de votre parcours.</p>
+      <p class="bilan-methode">360©</p>
+    </li><li class="bilan">
+      <h3 class="bilan-titre">Profil de personnalité</h3>
+      <p class="bilan-seances"><span class="pastilles" aria-hidden="true"><span class="pastille" style="--i:0"></span></span><span>Séance unique</span></p>
+      <p class="bilan-texte">Vos compétences personnelles, sociales, relationnelles, cognitives et comportementales.</p>
+      <p class="bilan-methode">SERUM®</p>
+    </li><li class="bilan">
+      <h3 class="bilan-titre">Profil professionnel</h3>
+      <p class="bilan-seances"><span class="pastilles" aria-hidden="true"><span class="pastille" style="--i:0"></span></span><span>Séance unique</span></p>
+      <p class="bilan-texte">Les environnements professionnels qui correspondent à votre profil.</p>
+      <p class="bilan-methode">SERUM®</p>
+    </li></ul>
+    <p class="bilans-vae">La VAE (validation des acquis de l’expérience) se prépare aussi avec la méthode ORIENTACTION®, pour faire reconnaître votre expérience par un diplôme.</p>
+  </div>
+</section>
+<section class="clair coachings" id="coachings">
+  <div class="conteneur">
+    <p class="surtitre ">Coachings individuels</p>
+    <h2 class="titre-section " data-anime="lignes">Du coup de pouce <em>au long cours</em></h2>
+    <p class="coachings-texte">Le nombre de séances suit vos objectifs : une seule pour débloquer, plusieurs mois pour transformer.</p>
+    <div class="reglette" data-effet="reglette" data-visuel>
+  <div class="reglette-axe" aria-hidden="true"><span class="reglette-grad" style="--x:0%">1</span><span class="reglette-grad" style="--x:8.695652173913043%">3</span><span class="reglette-grad" style="--x:21.73913043478261%">6</span><span class="reglette-grad" style="--x:39.130434782608695%">10</span><span class="reglette-grad" style="--x:47.82608695652174%">12</span><span class="reglette-grad" style="--x:73.91304347826086%">18</span><span class="reglette-grad" style="--x:100%">24</span></div>
+  <ul class="reglette-lignes"><li class="reglette-ligne" style="--de:0%;--a:0%;--i:0">
+    <div class="reglette-texte"><h3>Coaching Flash</h3><p class="reglette-duree">Séance unique</p><p>Pour débloquer une situation ou amorcer un changement.</p></div>
+    <div class="reglette-piste" aria-hidden="true"><span class="reglette-plage"></span></div>
+  </li><li class="reglette-ligne" style="--de:8.695652173913043%;--a:39.130434782608695%;--i:1">
+    <div class="reglette-texte"><h3>Coaching Professionnel</h3><p class="reglette-duree">3 à 10 séances</p><p>Avec des objectifs définis : carrière, dirigeant, managérial, scolaire, efficacité professionnelle.</p></div>
+    <div class="reglette-piste" aria-hidden="true"><span class="reglette-plage"></span></div>
+  </li><li class="reglette-ligne" style="--de:47.82608695652174%;--a:100%;--i:2">
+    <div class="reglette-texte"><h3>Coaching Signature</h3><p class="reglette-duree">12 à 24 séances</p><p>Un suivi régulier, des objectifs ajustés au fil de l’accompagnement.</p></div>
+    <div class="reglette-piste" aria-hidden="true"><span class="reglette-plage"></span></div>
+  </li><li class="reglette-ligne" style="--de:0%;--a:100%;--i:3">
+    <div class="reglette-texte"><h3>Coaching Équilibre</h3><p class="reglette-duree">Séances à la demande</p><p>Centré sur la vie personnelle, au rythme qui vous convient.</p></div>
+    <div class="reglette-piste" aria-hidden="true"><span class="reglette-plage reglette-plage--libre"></span></div>
+  </li></ul>
+</div>
+  </div>
+</section>
+<section class="thematiques" id="thematiques">
+  <div class="conteneur them-grille">
+    <div class="them-media-col">
+      <figure class="media them-media" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/carriere-entretien-1600.webp" srcset="/assets/images/grok/carriere-entretien-1024.webp 1024w, /assets/images/grok/carriere-entretien-1168.webp 1168w, /assets/images/grok/carriere-entretien-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 38vw" alt="Une veste sur un cintre près d’une fenêtre, un porte-documents posé sur une chaise" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    </div>
+    <div>
+      <p class="surtitre ">Thématiques</p>
+      <h2 class="titre-section " data-anime="lignes">Ce qu’on peut <em>travailler ensemble</em></h2>
+      <dl class="them-liste" data-anime="cascade"><div class="them">
+        <dt>Se connaître <span class="them-methode">SERUM®</span></dt>
+        <dd>Profil de personnalité.</dd>
+      </div><div class="them">
+        <dt>Bien-être <span class="them-methode">S.A.N.T.É.©</span></dt>
+        <dd>Compétences personnelles (intelligence émotionnelle, organisation, communication, créativité) et hygiène de vie.</dd>
+      </div><div class="them">
+        <dt>Posture <span class="them-methode">I.M.P.A.C.T.©</span></dt>
+        <dd>Impact professionnel et prise de parole en public.</dd>
+      </div><div class="them">
+        <dt>Orientation <span class="them-methode">B.I.L.A.N.©</span></dt>
+        <dd>Bilan d’orientation.</dd>
+      </div><div class="them">
+        <dt>Emploi <span class="them-methode">E.M.P.L.O.I.©</span></dt>
+        <dd>Analyse d’offre, CV, lettre, préparation d’entretien ou de soutenance, pitch de parcours, intégration à la prise de poste.</dd>
+      </div><div class="them">
+        <dt>Évolution <span class="them-methode">ORIENTACTION®</span></dt>
+        <dd>Bilan de carrière à 360°, bilan de compétences et parcours VAE.</dd>
+      </div><div class="them">
+        <dt>Changement</dt>
+        <dd>Promotion, reclassement et outplacement, reconversion.</dd>
+      </div></dl>
+    </div>
+  </div>
+</section>
+<section class="fin-appel" id="appel">
+  <div class="fin-lueur" data-effet="lueur" data-visuel aria-hidden="true"><span></span></div>
+  <div class="conteneur fin-grille">
+    <div>
+      <h2 class="fin-titre" data-anime="lignes">Commençons par une heure, <em>offerte.</em></h2>
+      <p class="fin-texte">Une heure pour faire le point, au cabinet à Épinal ou en visio. Confidentielle, sans engagement, réponse sous 48 heures.</p>
+    </div>
+    <ul class="fin-seances" data-anime="cascade">
+      <li><a href="/seance?seance=point-carriere#demande" class="fin-carte" data-libelle="Séance offerte"><span class="fin-carte-titre">Séance point carrière</span><span class="fin-carte-texte">Emploi, poste, reconversion, création : faire le point sur votre parcours.</span><span class="fin-carte-fleche" aria-hidden="true">→</span></a></li>
+      <li><a href="/seance?seance=diagnostic#demande" class="fin-carte" data-libelle="Séance offerte"><span class="fin-carte-titre">Séance diagnostic entrepreneur</span><span class="fin-carte-texte">Tarifs, pilotage, clients, leadership : prendre du recul sur votre activité.</span><span class="fin-carte-fleche" aria-hidden="true">→</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-tete">
+    <img src="/assets/images/logo.svg" alt="" width="56" height="56">
+    <p class="pied-accroche">Votre parcours est une œuvre unique : soyez l’artiste de votre trajectoire.</p>
+  </div>
+  <div class="conteneur pied-grille">
+    <div>
+      <p class="pied-titre">Le cabinet</p>
+      <p>83 rue Saint-Michel, 88000 Épinal<br>Sur rendez-vous à Épinal, ou en visio partout en France</p>
+      <p><a href="tel:+33623155532">06 23 15 55 32</a><br><span class="pied-email">contact@melanie-neumann.fr</span></p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/carriere" data-libelle="Carrière &amp; talents" aria-current="page">Carrière &amp; talents</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/bien-etre" data-libelle="Bien-être">Bien-être</a></li><li><a href="/seance" data-libelle="Séance offerte">Séance offerte</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre Mélanie</p>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/melanie-neumann-pro/" target="_blank" rel="noopener">LinkedIn<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="https://www.instagram.com/melanieneumann.epinal/" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="https://www.facebook.com/melanie.neumann.cep" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · Politique de confidentialité · CGV : à compléter</p><p>Maquette de démonstration : les formulaires sont simulés, rien n’est envoyé.</p><p>© Mélanie Neumann</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33623155532">Appeler</a>
+  <a class="bouton" href="/seance#demande" data-libelle="Séance offerte">Séance offerte</a>
+</div>
+</body>
+</html>

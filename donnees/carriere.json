@@ -1,0 +1,32 @@
+{
+  "objectifs": [
+    { "verbe": "S’aligner", "items": ["Mieux se connaître", "Entretenir son bien-être", "Cultiver sa posture"] },
+    { "verbe": "S’orienter", "items": ["Identifier ses talents", "Trouver sa voie", "Trouver un emploi"] },
+    { "verbe": "Évoluer", "items": ["Faire le point", "Valider ses acquis", "Faciliter sa transition"] },
+    { "verbe": "Changer", "items": ["Changer de poste", "Changer d’employeur", "Changer de métier"] }
+  ],
+  "bilans": [
+    { "titre": "Bilan de compétences", "min": 5, "max": 8, "duree": "5 à 8 séances", "methode": "ORIENTACTION®", "texte": "Faire le point sur votre situation, vos aspirations et vos atouts, clarifier vos perspectives et définir votre projet professionnel." },
+    { "titre": "Bilan d’orientation", "min": 5, "max": 5, "duree": "5 séances", "methode": "B.I.L.A.N.©", "texte": "Identifier vos talents, choisir une voie et construire votre projet." },
+    { "titre": "Bilan Signature", "min": 5, "max": 5, "duree": "5 séances", "methode": "V.I.P.©", "texte": "Un bilan personnalisé, avec un shooting photo et une séance d’art-coaching." },
+    { "titre": "Bilan de carrière", "min": 3, "max": 3, "duree": "3 séances", "methode": "360©", "texte": "Un audit à 360° de votre parcours." },
+    { "titre": "Profil de personnalité", "min": 1, "max": 1, "duree": "Séance unique", "methode": "SERUM®", "texte": "Vos compétences personnelles, sociales, relationnelles, cognitives et comportementales." },
+    { "titre": "Profil professionnel", "min": 1, "max": 1, "duree": "Séance unique", "methode": "SERUM®", "texte": "Les environnements professionnels qui correspondent à votre profil." }
+  ],
+  "vae": "La VAE (validation des acquis de l’expérience) se prépare aussi avec la méthode ORIENTACTION®, pour faire reconnaître votre expérience par un diplôme.",
+  "coachings": [
+    { "titre": "Coaching Flash", "duree": "Séance unique", "de": 1, "a": 1, "texte": "Pour débloquer une situation ou amorcer un changement." },
+    { "titre": "Coaching Professionnel", "duree": "3 à 10 séances", "de": 3, "a": 10, "texte": "Avec des objectifs définis : carrière, dirigeant, managérial, scolaire, efficacité professionnelle." },
+    { "titre": "Coaching Signature", "duree": "12 à 24 séances", "de": 12, "a": 24, "texte": "Un suivi régulier, des objectifs ajustés au fil de l’accompagnement." },
+    { "titre": "Coaching Équilibre", "duree": "Séances à la demande", "libre": true, "texte": "Centré sur la vie personnelle, au rythme qui vous convient." }
+  ],
+  "thematiques": [
+    { "titre": "Se connaître", "texte": "Profil de personnalité.", "methode": "SERUM®" },
+    { "titre": "Bien-être", "texte": "Compétences personnelles (intelligence émotionnelle, organisation, communication, créativité) et hygiène de vie.", "methode": "S.A.N.T.É.©" },
+    { "titre": "Posture", "texte": "Impact professionnel et prise de parole en public.", "methode": "I.M.P.A.C.T.©" },
+    { "titre": "Orientation", "texte": "Bilan d’orientation.", "methode": "B.I.L.A.N.©" },
+    { "titre": "Emploi", "texte": "Analyse d’offre, CV, lettre, préparation d’entretien ou de soutenance, pitch de parcours, intégration à la prise de poste.", "methode": "E.M.P.L.O.I.©" },
+    { "titre": "Évolution", "texte": "Bilan de carrière à 360°, bilan de compétences et parcours VAE.", "methode": "ORIENTACTION®" },
+    { "titre": "Changement", "texte": "Promotion, reclassement et outplacement, reconversion.", "methode": "" }
+  ]
+}

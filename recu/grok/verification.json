@@ -1,0 +1,405 @@
+{
+  "date": "2026-11-26T10:18:45.404Z",
+  "plan": "/home/claude/melanie-neumann-maquette/plan-images.json",
+  "attendus": 17,
+  "recus": 17,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [
+    {
+      "fichier": "carriere-ouverture.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A person seen from behind walking up a winding forest path between tall fir trees towards a bright golden clearing, early morning mist hanging between the trunks, soft rays of light, a sense of direction and possibility, the path clearly leading forward. Panoramic composition, aspect ratio 21:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. A quiet town surrounded by fir-covered hills in eastern France landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "carriere-ouverture-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "A person seen from behind walking up a winding forest path between tall fir trees towards a bright golden clearing, early morning mist hanging between the trunks, soft rays of light, a sense of direction and possibility, the path clearly leading forward. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. A quiet town surrounded by fir-covered hills in eastern France landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "entreprises-ouverture-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "A business owner seen from behind standing at the large window of a small workshop-office at dusk, hands in pockets, a long walnut worktable behind with neatly arranged blank papers and two cups, warm hanging lamps, dark warm tones, calm and determined. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "bienetre-ouverture.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A quiet room in early morning light, linen curtains half open on the right, a low walnut table with a sheet of thick textured paper and a few soft pastel sticks, a green plant in a ceramic pot, a folded wool throw on an armchair, the left third of the image dark, calm and empty. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "bienetre-ouverture-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "A quiet room in early morning light, linen curtains half open on the right, a low walnut table with a sheet of thick textured paper and a few soft pastel sticks, a green plant in a ceramic pot, a folded wool throw on an armchair, the left third of the image dark, calm and empty. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "seance-lieu.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A calm consulting room ready for a first appointment: two comfortable armchairs facing each other at a slight angle, a low walnut table with two glasses of water and a closed notebook, a brushed brass lamp, plants, warm golden light, dark warm walls, quiet and welcoming. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "404.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A fork in a misty forest path between tall fir trees at dawn, two paths diverging, golden light filtering through the branches, the left part of the image darker and simple. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "404-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "A fork in a misty forest path between tall fir trees at dawn, two paths diverging, golden light filtering through the branches, the left part of the image darker and simple. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ],
+  "images": [
+    {
+      "nom": "grok/accueil-carriere",
+      "attendu": "accueil-carriere.jpg",
+      "fichier": "accueil-carriere.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/accueil-entreprise",
+      "attendu": "accueil-entreprise.jpg",
+      "fichier": "accueil-entreprise.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/accueil-talents",
+      "attendu": "accueil-talents.jpg",
+      "fichier": "accueil-talents.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/accueil-bienetre",
+      "attendu": "accueil-bienetre.jpg",
+      "fichier": "accueil-bienetre.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/carriere-ouverture",
+      "attendu": "carriere-ouverture.jpg",
+      "fichier": "carriere-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A person seen from behind walking up a winding forest path between tall fir trees towards a bright golden clearing, early morning mist hanging between the trunks, soft rays of light, a sense of direction and possibility, the path clearly leading forward. Panoramic composition, aspect ratio 21:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. A quiet town surrounded by fir-covered hills in eastern France landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/carriere-ouverture",
+      "mobile": true,
+      "attendu": "carriere-ouverture-mobile.jpg",
+      "fichier": "carriere-ouverture-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A person seen from behind walking up a winding forest path between tall fir trees towards a bright golden clearing, early morning mist hanging between the trunks, soft rays of light, a sense of direction and possibility, the path clearly leading forward. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. A quiet town surrounded by fir-covered hills in eastern France landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/entreprises-ouverture",
+      "attendu": "entreprises-ouverture.jpg",
+      "fichier": "entreprises-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/entreprises-ouverture",
+      "mobile": true,
+      "attendu": "entreprises-ouverture-mobile.jpg",
+      "fichier": "entreprises-ouverture-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A business owner seen from behind standing at the large window of a small workshop-office at dusk, hands in pockets, a long walnut worktable behind with neatly arranged blank papers and two cups, warm hanging lamps, dark warm tones, calm and determined. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/bienetre-ouverture",
+      "attendu": "bienetre-ouverture.jpg",
+      "fichier": "bienetre-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A quiet room in early morning light, linen curtains half open on the right, a low walnut table with a sheet of thick textured paper and a few soft pastel sticks, a green plant in a ceramic pot, a folded wool throw on an armchair, the left third of the image dark, calm and empty. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/bienetre-ouverture",
+      "mobile": true,
+      "attendu": "bienetre-ouverture-mobile.jpg",
+      "fichier": "bienetre-ouverture-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A quiet room in early morning light, linen curtains half open on the right, a low walnut table with a sheet of thick textured paper and a few soft pastel sticks, a green plant in a ceramic pot, a folded wool throw on an armchair, the left third of the image dark, calm and empty. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/bienetre-mediation",
+      "attendu": "bienetre-mediation.jpg",
+      "fichier": "bienetre-mediation.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/bienetre-qvct",
+      "attendu": "bienetre-qvct.jpg",
+      "fichier": "bienetre-qvct.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/entreprises-diagnostic",
+      "attendu": "entreprises-diagnostic.jpg",
+      "fichier": "entreprises-diagnostic.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/carriere-entretien",
+      "attendu": "carriere-entretien.jpg",
+      "fichier": "carriere-entretien.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/seance-lieu",
+      "attendu": "seance-lieu.jpg",
+      "fichier": "seance-lieu.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A calm consulting room ready for a first appointment: two comfortable armchairs facing each other at a slight angle, a low walnut table with two glasses of water and a closed notebook, a brushed brass lamp, plants, warm golden light, dark warm walls, quiet and welcoming. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/page-404",
+      "attendu": "404.jpg",
+      "fichier": "404.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A fork in a misty forest path between tall fir trees at dawn, two paths diverging, golden light filtering through the branches, the left part of the image darker and simple. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/page-404",
+      "mobile": true,
+      "attendu": "404-mobile.jpg",
+      "fichier": "404-mobile.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A fork in a misty forest path between tall fir trees at dawn, two paths diverging, golden light filtering through the branches, the left part of the image darker and simple. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic editorial photograph, warm, confident and quietly hopeful mood, palette of deep warm black, ivory and soft gold highlights, low golden side light, tactile dark walnut wood, natural linen, thick paper and brushed brass, set in a quiet town surrounded by fir-covered hills in eastern France on a late autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+ "seances": [
+  {
+   "valeur": "point-carriere",
+   "titre": "Séance point carrière",
+   "texte": "Emploi, changement de poste, reconversion, création d’entreprise.",
+   "icone": "M6 24 L13 15 L18 19 L26 8 M20 8 h6 v6"
+  },
+  {
+   "valeur": "diagnostic",
+   "titre": "Diagnostic entrepreneur",
+   "texte": "Tarifs, pilotage de l’activité, recherche de clients, leadership.",
+   "icone": "M6 26 V16 M12 26 V11 M18 26 V14 M24 26 V6"
+  },
+  {
+   "valeur": "autre",
+   "titre": "Une autre demande",
+   "texte": "Bien-être, entreprise, bilan : on en parle ensemble.",
+   "icone": "M6 9 h20 v13 H13 l-5 4 v-4 H6 z"
+  }
+ ],
+ "lieux": [
+  {
+   "valeur": "cabinet",
+   "titre": "Au cabinet, à Épinal"
+  },
+  {
+   "valeur": "visio",
+   "titre": "En visioconférence"
+  }
+ ],
+ "sujets": [
+  "Orientation",
+  "Emploi",
+  "Évolution",
+  "Reconversion",
+  "Bilan de compétences",
+  "VAE",
+  "Création d’entreprise",
+  "Pilotage d’activité",
+  "Management / RH",
+  "Bien-être"
+ ],
+ "deja": [
+  {
+   "valeur": "oui",
+   "titre": "Oui"
+  },
+  {
+   "valeur": "non",
+   "titre": "Non"
+  },
+  {
+   "valeur": "ne-sait-pas",
+   "titre": "Je ne sais pas"
+  }
+ ],
+ "recontact": [
+  {
+   "valeur": "sms",
+   "titre": "Par SMS ou téléphone"
+  },
+  {
+   "valeur": "email",
+   "titre": "Par e-mail"
+  }
+ ],
+ "textes": {
+  "q1": "Quelle séance vous ressemble ?",
+  "lieu": "Où préférez-vous la séance ?",
+  "q2": "Parlez-moi de votre situation",
+  "sujet": "Objet de votre demande",
+  "sujetChoisir": "Choisir un objet",
+  "situation": "La situation que vous souhaitez aborder",
+  "situationAide": "Quelques lignes suffisent.",
+  "clarifier": "Ce que vous aimeriez clarifier",
+  "deja": "Avez-vous déjà eu une séance de conseil en évolution professionnelle ou de coaching ?",
+  "q3": "Comment vous joindre ?",
+  "prenom": "Prénom",
+  "nom": "Nom",
+  "email": "E-mail",
+  "tel": "Téléphone",
+  "recontact": "Je préfère être recontacté",
+  "accord": "J’accepte d’être recontacté au sujet de ma demande.",
+  "rgpd": "Vos données servent uniquement à répondre à votre demande. Politique de confidentialité : à compléter.",
+  "obligatoires": "Les champs marqués d’un astérisque sont obligatoires.",
+  "recapTitre": "Tout est juste ?",
+  "recapVide": "Le récapitulatif de vos réponses s’affiche ici.",
+  "retour": "Retour",
+  "continuer": "Continuer",
+  "revenir": "Revenir au récapitulatif",
+  "envoyer": "Envoyer ma demande",
+  "finTitre": "Merci, votre demande est prête.",
+  "finTexte": "Démonstration : rien n’a été envoyé. Sur le site en ligne, Mélanie recevrait votre demande et vous recontacterait sous 48 heures.",
+  "recommencer": "Nouvelle demande",
+  "note": "Démonstration : aucune donnée n’est envoyée.",
+  "adresse": "Adresse",
+  "telephone": "Téléphone",
+  "emailLabel": "E-mail",
+  "reseaux": "Réseaux",
+  "rdv": "Sur rendez-vous",
+  "rayonsCentre": "Épinal · le cabinet",
+  "rayonsLoin": "Visio · partout en France",
+  "progression": "Progression",
+  "recap": "Récapitulatif",
+  "seanceLibelle": "Séance"
+ },
+ "deroule": [
+  {
+   "titre": "Vous remplissez la demande",
+   "texte": "Trois étapes courtes, en deux minutes."
+  },
+  {
+   "titre": "Réponse sous 48 heures",
+   "texte": "Votre demande est examinée, puis vous êtes recontacté par SMS ou par e-mail."
+  },
+  {
+   "titre": "Le rendez-vous est fixé",
+   "texte": "Au cabinet à Épinal ou en visio, une heure, offerte."
+  },
+  {
+   "titre": "La séance",
+   "texte": "Bilan de votre situation, priorités et leviers, plan d’action, et un accompagnement sur mesure si c’est utile, sans engagement."
+  }
+ ]
+}

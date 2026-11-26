@@ -1,0 +1,1564 @@
+{
+  "portrait-carnet": {
+    "nom": "portrait-carnet",
+    "source": "recu/agrandies/portrait-carnet.jpg",
+    "role": "portrait",
+    "alt": "Mélanie Neumann à son bureau, stylo en main, souriante",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "1d521a46b905ab0a",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 38%",
+    "sujet": {
+      "x": 0,
+      "y": 18.8,
+      "l": 92.6,
+      "h": 68.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.47,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.38,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 59,
+      "top": 0,
+      "width": 1536,
+      "height": 1920,
+      "source": [
+        1600,
+        1920
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "portrait-carnet-640.webp",
+      "portrait-carnet-960.webp",
+      "portrait-carnet-1280.webp",
+      "portrait-carnet-1600.webp"
+    ],
+    "poids": {
+      "portrait-carnet-640.webp": 26464,
+      "portrait-carnet-960.webp": 46294,
+      "portrait-carnet-1280.webp": 67626,
+      "portrait-carnet-1600.webp": 89118
+    },
+    "media": "c.media({ nom: 'portrait-carnet', alt: \"Mélanie Neumann à son bureau, stylo en main, souriante\", cadrage: '50% 38%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "portrait-sourire": {
+    "nom": "portrait-sourire",
+    "source": "recu/agrandies/portrait-sourire.jpg",
+    "role": "portrait",
+    "alt": "Mélanie Neumann, le visage appuyé sur la main, souriante",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "e463c1dff8fa6052",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "48% 38%",
+    "sujet": {
+      "x": 7.7,
+      "y": 21.9,
+      "l": 61.8,
+      "h": 71.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.7,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.58,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.33,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1536,
+      "height": 1920,
+      "source": [
+        1600,
+        1920
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "portrait-sourire-640.webp",
+      "portrait-sourire-960.webp",
+      "portrait-sourire-1280.webp",
+      "portrait-sourire-1600.webp"
+    ],
+    "poids": {
+      "portrait-sourire-640.webp": 22644,
+      "portrait-sourire-960.webp": 40288,
+      "portrait-sourire-1280.webp": 58854,
+      "portrait-sourire-1600.webp": 79024
+    },
+    "media": "c.media({ nom: 'portrait-sourire', alt: \"Mélanie Neumann, le visage appuyé sur la main, souriante\", cadrage: '48% 38%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "portrait-nb": {
+    "nom": "portrait-nb",
+    "source": "recu/melanie-neumann.jpg",
+    "role": "portrait",
+    "alt": "Portrait en noir et blanc de Mélanie Neumann, souriante",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a1d20ab3ab423033",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      960,
+      1440
+    ],
+    "mobile": null,
+    "cadrage": "50% 40%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.24,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "portrait-nb-480.webp",
+      "portrait-nb-960.webp",
+      "portrait-nb-1440.webp"
+    ],
+    "poids": {
+      "portrait-nb-480.webp": 17938,
+      "portrait-nb-960.webp": 72250,
+      "portrait-nb-1440.webp": 159906
+    },
+    "media": "c.media({ nom: 'portrait-nb', alt: \"Portrait en noir et blanc de Mélanie Neumann, souriante\", cadrage: '50% 40%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "diplome-coach": {
+    "nom": "diplome-coach",
+    "source": "recu/diplome-certifications-4.jpg",
+    "role": "vignette",
+    "alt": "Certificat de coach professionnel au nom de Mélanie Neumann",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "fbcdb6fe7557dd06",
+    "ratio": "10:7",
+    "largeurs": [
+      480,
+      947
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 12.5,
+      "y": 12.9,
+      "l": 81.3,
+      "h": 78.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.42,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.4,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.38,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.32,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 1,
+      "width": 947,
+      "height": 663,
+      "source": [
+        947,
+        664
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "947 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "diplome-coach-480.webp",
+      "diplome-coach-947.webp"
+    ],
+    "poids": {
+      "diplome-coach-480.webp": 12622,
+      "diplome-coach-947.webp": 32312
+    },
+    "media": "c.media({ nom: 'diplome-coach', alt: \"Certificat de coach professionnel au nom de Mélanie Neumann\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '10 / 7' })"
+  },
+  "diplome-bilan": {
+    "nom": "diplome-bilan",
+    "source": "recu/diplome-certifications-5.png",
+    "role": "vignette",
+    "alt": "Certificat de compétences de consultante en bilan de compétences",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b4e92f7539d57455",
+    "ratio": "10:7",
+    "largeurs": [
+      480,
+      841
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 3,
+      "width": 841,
+      "height": 589,
+      "source": [
+        841,
+        595
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "841 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "diplome-bilan-480.webp",
+      "diplome-bilan-841.webp"
+    ],
+    "poids": {
+      "diplome-bilan-480.webp": 13738,
+      "diplome-bilan-841.webp": 31732
+    },
+    "media": "c.media({ nom: 'diplome-bilan', alt: \"Certificat de compétences de consultante en bilan de compétences\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '10 / 7' })"
+  },
+  "diplome-vae": {
+    "nom": "diplome-vae",
+    "source": "recu/diplome-certifications.jpg",
+    "role": "vignette",
+    "alt": "Certificat de compétences de consultante en VAE",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "12dd8e7a2fc0174d",
+    "ratio": "10:7",
+    "largeurs": [
+      480,
+      1169
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 4,
+      "width": 1169,
+      "height": 818,
+      "source": [
+        1169,
+        826
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1169 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "diplome-vae-480.webp",
+      "diplome-vae-1169.webp"
+    ],
+    "poids": {
+      "diplome-vae-480.webp": 13944,
+      "diplome-vae-1169.webp": 48322
+    },
+    "media": "c.media({ nom: 'diplome-vae', alt: \"Certificat de compétences de consultante en VAE\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '10 / 7' })"
+  },
+  "diplome-art-therapie": {
+    "nom": "diplome-art-therapie",
+    "source": "recu/diplome-certifications-2.png",
+    "role": "vignette",
+    "alt": "Certificat de praticienne en art-thérapie",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "39c35675ae67b5fc",
+    "ratio": "10:7",
+    "largeurs": [
+      480,
+      1169
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 9.4,
+      "y": 3.9,
+      "l": 81.3,
+      "h": 87.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.07,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 4,
+      "width": 1169,
+      "height": 818,
+      "source": [
+        1169,
+        826
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1169 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "diplome-art-therapie-480.webp",
+      "diplome-art-therapie-1169.webp"
+    ],
+    "poids": {
+      "diplome-art-therapie-480.webp": 35220,
+      "diplome-art-therapie-1169.webp": 146872
+    },
+    "media": "c.media({ nom: 'diplome-art-therapie', alt: \"Certificat de praticienne en art-thérapie\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '10 / 7' })"
+  },
+  "diplome-serum": {
+    "nom": "diplome-serum",
+    "source": "recu/diplome-certifications-3.png",
+    "role": "vignette",
+    "alt": "Attestation de formation à la méthode SERUM, praticienne",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4cea89f459892620",
+    "ratio": "10:7",
+    "largeurs": [
+      480,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 7,
+      "top": 0,
+      "width": 1066,
+      "height": 746,
+      "source": [
+        1080,
+        746
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1080 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "diplome-serum-480.webp",
+      "diplome-serum-1080.webp"
+    ],
+    "poids": {
+      "diplome-serum-480.webp": 16682,
+      "diplome-serum-1080.webp": 70108
+    },
+    "media": "c.media({ nom: 'diplome-serum', alt: \"Attestation de formation à la méthode SERUM, praticienne\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '10 / 7' })"
+  },
+  "grok/accueil-carriere": {
+    "nom": "grok/accueil-carriere",
+    "source": "recu/grok/accueil-carriere.jpg",
+    "role": "galerie",
+    "alt": "Une personne de dos, à un bureau face à une fenêtre ouverte sur les collines",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "abb8fc872c07c05d",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "79% 35%",
+    "sujet": {
+      "x": 45.5,
+      "y": 0,
+      "l": 45.5,
+      "h": 93.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.89,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.48,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.32,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.02,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-carriere-1024.webp",
+      "grok/accueil-carriere-1168.webp",
+      "grok/accueil-carriere-1600.webp"
+    ],
+    "poids": {
+      "grok/accueil-carriere-1024.webp": 58636,
+      "grok/accueil-carriere-1168.webp": 72218,
+      "grok/accueil-carriere-1600.webp": 107094
+    },
+    "media": "c.media({ nom: 'grok/accueil-carriere', alt: \"Une personne de dos, à un bureau face à une fenêtre ouverte sur les collines\", cadrage: '79% 35%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/accueil-entreprise": {
+    "nom": "grok/accueil-entreprise",
+    "source": "recu/grok/accueil-entreprise.jpg",
+    "role": "galerie",
+    "alt": "Une petite équipe de dos autour d'une table de travail, en fin de journée",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "871fd157de2d7208",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "51% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 7.6,
+      "l": 95.5,
+      "h": 90
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.49,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.4,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-entreprise-1024.webp",
+      "grok/accueil-entreprise-1168.webp",
+      "grok/accueil-entreprise-1600.webp"
+    ],
+    "poids": {
+      "grok/accueil-entreprise-1024.webp": 47708,
+      "grok/accueil-entreprise-1168.webp": 59366,
+      "grok/accueil-entreprise-1600.webp": 98576
+    },
+    "media": "c.media({ nom: 'grok/accueil-entreprise', alt: \"Une petite équipe de dos autour d'une table de travail, en fin de journée\", cadrage: '51% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/accueil-talents": {
+    "nom": "grok/accueil-talents",
+    "source": "recu/grok/accueil-talents.jpg",
+    "role": "galerie",
+    "alt": "Des cartes vierges classées en groupes sur une table en noyer",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "11ccf1eca8003bcb",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "46% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 8.7,
+      "l": 81.8,
+      "h": 78.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.36,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 165,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-talents-1024.webp",
+      "grok/accueil-talents-1168.webp",
+      "grok/accueil-talents-1600.webp"
+    ],
+    "poids": {
+      "grok/accueil-talents-1024.webp": 212128,
+      "grok/accueil-talents-1168.webp": 259580,
+      "grok/accueil-talents-1600.webp": 290678
+    },
+    "media": "c.media({ nom: 'grok/accueil-talents', alt: \"Des cartes vierges classées en groupes sur une table en noyer\", cadrage: '46% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/accueil-bienetre": {
+    "nom": "grok/accueil-bienetre",
+    "source": "recu/grok/accueil-bienetre.jpg",
+    "role": "galerie",
+    "alt": "Un fauteuil en lin près d'une fenêtre, une tasse de tisane fumante",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "63972c7a1b902ade",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "21% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 63.6,
+      "h": 90
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.71,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.44,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.39,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.06,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-bienetre-1024.webp",
+      "grok/accueil-bienetre-1168.webp",
+      "grok/accueil-bienetre-1600.webp"
+    ],
+    "poids": {
+      "grok/accueil-bienetre-1024.webp": 77386,
+      "grok/accueil-bienetre-1168.webp": 94812,
+      "grok/accueil-bienetre-1600.webp": 146706
+    },
+    "media": "c.media({ nom: 'grok/accueil-bienetre', alt: \"Un fauteuil en lin près d'une fenêtre, une tasse de tisane fumante\", cadrage: '21% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/carriere-ouverture": {
+    "nom": "grok/carriere-ouverture",
+    "source": "recu/grok/carriere-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Une personne de dos sur un chemin forestier qui monte vers une clairière dorée",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "8eb6880a6715c4d8",
+    "ratio": "21:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "64% 37%"
+    },
+    "cadrage": "56% 43%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 96.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 768,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/carriere-ouverture-640.webp",
+      "grok/carriere-ouverture-1280.webp",
+      "grok/carriere-ouverture-1920.webp",
+      "grok/carriere-ouverture-mobile-640.webp",
+      "grok/carriere-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/carriere-ouverture-640.webp": 38064,
+      "grok/carriere-ouverture-1280.webp": 139928,
+      "grok/carriere-ouverture-1920.webp": 233084,
+      "grok/carriere-ouverture-mobile-640.webp": 170014,
+      "grok/carriere-ouverture-mobile-1080.webp": 304292
+    },
+    "media": "c.media({ nom: 'grok/carriere-ouverture', alt: \"Une personne de dos sur un chemin forestier qui monte vers une clairière dorée\", cadrage: '56% 43%', cadrageMobile: '64% 37%', sizes: '100vw', priorite: true })"
+  },
+  "grok/entreprises-ouverture": {
+    "nom": "grok/entreprises-ouverture",
+    "source": "recu/grok/entreprises-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Un dirigeant de dos devant la grande fenêtre de son atelier-bureau, au crépuscule",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "a1e89c9c8b50ccb7",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 44%"
+    },
+    "cadrage": "53% 44%",
+    "sujet": {
+      "x": 18.2,
+      "y": 28.7,
+      "l": 68.2,
+      "h": 71.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.48,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.4,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 21,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,45 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/entreprises-ouverture-640.webp",
+      "grok/entreprises-ouverture-1280.webp",
+      "grok/entreprises-ouverture-1920.webp",
+      "grok/entreprises-ouverture-mobile-640.webp",
+      "grok/entreprises-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/entreprises-ouverture-640.webp": 24134,
+      "grok/entreprises-ouverture-1280.webp": 70338,
+      "grok/entreprises-ouverture-1920.webp": 131434,
+      "grok/entreprises-ouverture-mobile-640.webp": 28422,
+      "grok/entreprises-ouverture-mobile-1080.webp": 68868
+    },
+    "media": "c.media({ nom: 'grok/entreprises-ouverture', alt: \"Un dirigeant de dos devant la grande fenêtre de son atelier-bureau, au crépuscule\", cadrage: '53% 44%', cadrageMobile: '50% 44%', sizes: '100vw', priorite: true })"
+  },
+  "grok/bienetre-ouverture": {
+    "nom": "grok/bienetre-ouverture",
+    "source": "recu/grok/bienetre-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Une pièce calme au petit matin, une feuille et des pastels sur une table basse",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "80ad5500fe4128db",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "74% 43%"
+    },
+    "cadrage": "76% 31%",
+    "sujet": {
+      "x": 50,
+      "y": 0,
+      "l": 46.9,
+      "h": 83.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.94,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.43,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/bienetre-ouverture-640.webp",
+      "grok/bienetre-ouverture-1280.webp",
+      "grok/bienetre-ouverture-1920.webp",
+      "grok/bienetre-ouverture-mobile-640.webp",
+      "grok/bienetre-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/bienetre-ouverture-640.webp": 15328,
+      "grok/bienetre-ouverture-1280.webp": 52148,
+      "grok/bienetre-ouverture-1920.webp": 91436,
+      "grok/bienetre-ouverture-mobile-640.webp": 51586,
+      "grok/bienetre-ouverture-mobile-1080.webp": 114832
+    },
+    "media": "c.media({ nom: 'grok/bienetre-ouverture', alt: \"Une pièce calme au petit matin, une feuille et des pastels sur une table basse\", cadrage: '76% 31%', cadrageMobile: '74% 43%', sizes: '100vw', priorite: true })"
+  },
+  "grok/bienetre-mediation": {
+    "nom": "grok/bienetre-mediation",
+    "source": "recu/grok/bienetre-mediation.jpg",
+    "role": "galerie",
+    "alt": "Des traits de pastel ocre, or et bleu sur un papier épais",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "11975069dbf23906",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "49% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 205,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/bienetre-mediation-1024.webp",
+      "grok/bienetre-mediation-1168.webp",
+      "grok/bienetre-mediation-1600.webp"
+    ],
+    "poids": {
+      "grok/bienetre-mediation-1024.webp": 241090,
+      "grok/bienetre-mediation-1168.webp": 285146,
+      "grok/bienetre-mediation-1600.webp": 305442
+    },
+    "media": "c.media({ nom: 'grok/bienetre-mediation', alt: \"Des traits de pastel ocre, or et bleu sur un papier épais\", cadrage: '49% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/bienetre-qvct": {
+    "nom": "grok/bienetre-qvct",
+    "source": "recu/grok/bienetre-qvct.jpg",
+    "role": "galerie",
+    "alt": "Une salle de pause lumineuse avec une grande table et des plantes",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "ea17a60ec110c349",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "68% 46%",
+    "sujet": {
+      "x": 18.2,
+      "y": 11.3,
+      "l": 77.3,
+      "h": 86.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.52,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.32,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/bienetre-qvct-1024.webp",
+      "grok/bienetre-qvct-1168.webp",
+      "grok/bienetre-qvct-1600.webp"
+    ],
+    "poids": {
+      "grok/bienetre-qvct-1024.webp": 84938,
+      "grok/bienetre-qvct-1168.webp": 99162,
+      "grok/bienetre-qvct-1600.webp": 141422
+    },
+    "media": "c.media({ nom: 'grok/bienetre-qvct', alt: \"Une salle de pause lumineuse avec une grande table et des plantes\", cadrage: '68% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/entreprises-diagnostic": {
+    "nom": "grok/entreprises-diagnostic",
+    "source": "recu/grok/entreprises-diagnostic.jpg",
+    "role": "galerie",
+    "alt": "Un carnet ouvert, un stylo plume et un sablier en laiton sur un bureau en noyer",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "cb707d5cae947559",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "47% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 125,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/entreprises-diagnostic-1024.webp",
+      "grok/entreprises-diagnostic-1168.webp",
+      "grok/entreprises-diagnostic-1600.webp"
+    ],
+    "poids": {
+      "grok/entreprises-diagnostic-1024.webp": 139776,
+      "grok/entreprises-diagnostic-1168.webp": 171546,
+      "grok/entreprises-diagnostic-1600.webp": 244454
+    },
+    "media": "c.media({ nom: 'grok/entreprises-diagnostic', alt: \"Un carnet ouvert, un stylo plume et un sablier en laiton sur un bureau en noyer\", cadrage: '47% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/carriere-entretien": {
+    "nom": "grok/carriere-entretien",
+    "source": "recu/grok/carriere-entretien.jpg",
+    "role": "galerie",
+    "alt": "Une veste sur un cintre près d'une fenêtre, un porte-documents posé sur une chaise",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "d4ecd438432ff488",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "17% 37%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 54.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.65,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.42,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/carriere-entretien-1024.webp",
+      "grok/carriere-entretien-1168.webp",
+      "grok/carriere-entretien-1600.webp"
+    ],
+    "poids": {
+      "grok/carriere-entretien-1024.webp": 61266,
+      "grok/carriere-entretien-1168.webp": 76108,
+      "grok/carriere-entretien-1600.webp": 115064
+    },
+    "media": "c.media({ nom: 'grok/carriere-entretien', alt: \"Une veste sur un cintre près d'une fenêtre, un porte-documents posé sur une chaise\", cadrage: '17% 37%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/seance-lieu": {
+    "nom": "grok/seance-lieu",
+    "source": "recu/grok/seance-lieu.jpg",
+    "role": "galerie",
+    "alt": "Deux fauteuils face à face et une table basse, prêts pour un premier rendez-vous",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "541d929c767632d8",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "37% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.38,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1344,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,19 fois (source de 1344 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/seance-lieu-1024.webp",
+      "grok/seance-lieu-1168.webp",
+      "grok/seance-lieu-1600.webp"
+    ],
+    "poids": {
+      "grok/seance-lieu-1024.webp": 58850,
+      "grok/seance-lieu-1168.webp": 72884,
+      "grok/seance-lieu-1600.webp": 104594
+    },
+    "media": "c.media({ nom: 'grok/seance-lieu', alt: \"Deux fauteuils face à face et une table basse, prêts pour un premier rendez-vous\", cadrage: '37% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "grok/page-404": {
+    "nom": "grok/page-404",
+    "source": "recu/grok/404.jpg",
+    "role": "404",
+    "alt": "Un chemin forestier qui se sépare en deux dans la brume",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "46932144c20a754b",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "68% 18%"
+    },
+    "cadrage": "70% 26%",
+    "sujet": {
+      "x": 43.8,
+      "y": 0,
+      "l": 56.2,
+      "h": 61.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.88,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.71,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/page-404-640.webp",
+      "grok/page-404-1280.webp",
+      "grok/page-404-1920.webp",
+      "grok/page-404-mobile-640.webp",
+      "grok/page-404-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/page-404-640.webp": 31926,
+      "grok/page-404-1280.webp": 109520,
+      "grok/page-404-1920.webp": 184850,
+      "grok/page-404-mobile-640.webp": 120270,
+      "grok/page-404-mobile-1080.webp": 271474
+    },
+    "media": "c.media({ nom: 'grok/page-404', alt: \"Un chemin forestier qui se sépare en deux dans la brume\", cadrage: '70% 26%', cadrageMobile: '68% 18%', sizes: '100vw', ratio: '16 / 9' })"
+  }
+}

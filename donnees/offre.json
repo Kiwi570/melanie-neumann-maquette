@@ -1,0 +1,267 @@
+{
+ "poles": [
+  {
+   "cle": "carriere",
+   "titre": "Carrière",
+   "mots": "Orientation · Emploi · Transitions",
+   "texte": "Trouver sa voie, décrocher un emploi, évoluer, changer de poste ou de métier.",
+   "page": "carriere",
+   "ancre": "",
+   "image": "grok/accueil-carriere",
+   "alt": "Une personne de dos, à un bureau face à une fenêtre ouverte sur les collines",
+   "cadrage": "50% 45%"
+  },
+  {
+   "cle": "entreprise",
+   "titre": "Entreprise",
+   "mots": "Création · Management · Appui RH",
+   "texte": "Créer, diriger, recruter, faire grandir une équipe et sécuriser les transitions.",
+   "page": "entreprises",
+   "ancre": "",
+   "image": "grok/accueil-entreprise",
+   "alt": "Une petite équipe de dos autour d’une table de travail, en fin de journée",
+   "cadrage": "50% 45%"
+  },
+  {
+   "cle": "talents",
+   "titre": "Talents",
+   "mots": "Bilans · Profils · Compétences",
+   "texte": "Bilan de compétences, d’orientation ou de carrière, profils de personnalité, VAE.",
+   "page": "carriere",
+   "ancre": "bilans",
+   "image": "grok/accueil-talents",
+   "alt": "Des cartes vierges classées en groupes sur une table en noyer",
+   "cadrage": "50% 50%"
+  },
+  {
+   "cle": "bienetre",
+   "titre": "Bien-être",
+   "mots": "Qualité de vie · Équilibre · Épanouissement",
+   "texte": "Mieux se connaître, gérer son stress, retrouver l’équilibre, au travail comme à la maison.",
+   "page": "bien-etre",
+   "ancre": "",
+   "image": "grok/accueil-bienetre",
+   "alt": "Un fauteuil en lin près d’une fenêtre, une tasse de tisane fumante",
+   "cadrage": "50% 50%"
+  }
+ ],
+ "etapes": [
+  {
+   "n": "1",
+   "titre": "Entretien découverte",
+   "offert": "Offert",
+   "texte": "Un premier échange pour poser le diagnostic : vos besoins, vos attentes, vos objectifs et les modalités qui vous conviennent."
+  },
+  {
+   "n": "2",
+   "titre": "Programme adapté",
+   "offert": "",
+   "texte": "Nous choisissons ensemble les prestations, ou nous les construisons à deux à partir des thèmes retenus."
+  },
+  {
+   "n": "3",
+   "titre": "Déroulé",
+   "offert": "",
+   "texte": "Contractualisation, démarrage, outils et supports mis à votre disposition, points et ajustements réguliers."
+  }
+ ],
+ "formules": [
+  {
+   "cle": "pouce",
+   "titre": "Coup de Pouce",
+   "sous": "Méthode ponctuelle",
+   "texte": "Une séance unique, avec un support pédagogique, en séance ou en autonomie : pour débloquer une situation ou amorcer un changement.",
+   "points": 1
+  },
+  {
+   "cle": "main",
+   "titre": "Main dans la Main",
+   "sous": "Méthode accompagnée",
+   "texte": "Des séances individuelles et personnalisées, au rythme de votre projet.",
+   "points": 2
+  },
+  {
+   "cle": "cote",
+   "titre": "Côte à Côte",
+   "sous": "Méthode collective guidée",
+   "texte": "Des séances de groupe, d’équipe ou de famille, avec une animation, un programme et une durée adaptés.",
+   "points": 7
+  }
+ ],
+ "methodes": [
+  {
+   "sigle": "SERUM",
+   "marque": "®",
+   "sert": "Profil de personnalité et profil professionnel"
+  },
+  {
+   "sigle": "ORIENTACTION",
+   "marque": "®",
+   "sert": "Bilan de compétences et parcours VAE"
+  },
+  {
+   "sigle": "B.I.L.A.N.",
+   "marque": "©",
+   "sert": "Bilan d’orientation"
+  },
+  {
+   "sigle": "V.I.P.",
+   "marque": "©",
+   "sert": "Bilan de dirigeant et Bilan Signature"
+  },
+  {
+   "sigle": "E.M.P.L.O.I.",
+   "marque": "©",
+   "sert": "Recherche d’emploi"
+  },
+  {
+   "sigle": "I.M.P.A.C.T.",
+   "marque": "©",
+   "sert": "Impact professionnel et prise de parole"
+  },
+  {
+   "sigle": "S.A.N.T.É.",
+   "marque": "©",
+   "sert": "Hygiène de vie et équilibre"
+  },
+  {
+   "sigle": "360",
+   "marque": "©",
+   "sert": "Bilan de carrière, audit à 360°"
+  }
+ ],
+ "approches": [
+  "Coaching professionnel",
+  "Analyse comportementale",
+  "Psychologie positive",
+  "Conduite du changement",
+  "Médiation artistique"
+ ],
+ "diplomes": [
+  {
+   "image": "diplome-coach",
+   "titre": "Coach professionnelle",
+   "detail": "Certificat de coach professionnel"
+  },
+  {
+   "image": "diplome-bilan",
+   "titre": "Consultante en bilan de compétences",
+   "detail": "Certificat de compétences, méthode ORIENTACTION"
+  },
+  {
+   "image": "diplome-vae",
+   "titre": "Consultante en VAE",
+   "detail": "Certificat de compétences, méthode ORIENTACTION"
+  },
+  {
+   "image": "diplome-serum",
+   "titre": "Praticienne SERUM",
+   "detail": "Formation à l’analyse comportementale, 2024"
+  },
+  {
+   "image": "diplome-art-therapie",
+   "titre": "Praticienne en art-thérapie",
+   "detail": "Certificat de praticienne, avril 2025"
+  }
+ ],
+ "avis": [
+  {
+   "nom": "Valérie",
+   "texte": "Première rencontre fructueuse car Mélanie maîtrise son sujet et se montre généreuse en conseils et informations pertinentes. Je m’engage dans un coaching avec elle avec grand plaisir."
+  },
+  {
+   "nom": "Loïc",
+   "texte": "Mélanie est à l’écoute et très professionnelle. Le côté humain est un vrai plus dans cet accompagnement. Je ne regrette pas ma démarche. Encore merci."
+  }
+ ],
+ "situations": [
+  {
+   "cle": "voie",
+   "libelle": "Je cherche ma voie",
+   "pole": "Carrière & talents",
+   "page": "carriere",
+   "ancre": "bilans",
+   "titre": "Bilan d’orientation",
+   "detail": "5 séances pour identifier vos talents, choisir une voie et construire votre projet (méthode B.I.L.A.N.©).",
+   "seance": "point-carriere",
+   "sujet": "Orientation"
+  },
+  {
+   "cle": "emploi",
+   "libelle": "Je cherche un emploi",
+   "pole": "Carrière & talents",
+   "page": "carriere",
+   "ancre": "thematiques",
+   "titre": "Recherche d’emploi",
+   "detail": "Analyse des offres, CV, lettre, préparation des entretiens, pitch de parcours et prise de poste (méthode E.M.P.L.O.I.©).",
+   "seance": "point-carriere",
+   "sujet": "Emploi"
+  },
+  {
+   "cle": "evoluer",
+   "libelle": "Je veux évoluer",
+   "pole": "Carrière & talents",
+   "page": "carriere",
+   "ancre": "bilans",
+   "titre": "Bilan de carrière ou de compétences",
+   "detail": "Faire le point, valider vos acquis par la VAE, préparer une promotion : de 3 à 8 séances selon le bilan.",
+   "seance": "point-carriere",
+   "sujet": "Évolution"
+  },
+  {
+   "cle": "reconversion",
+   "libelle": "Je veux me reconvertir",
+   "pole": "Carrière & talents",
+   "page": "carriere",
+   "ancre": "bilans",
+   "titre": "Bilan de compétences",
+   "detail": "5 à 8 séances pour faire le point sur vos aspirations et vos atouts, et définir un nouveau projet professionnel (méthode ORIENTACTION®).",
+   "seance": "point-carriere",
+   "sujet": "Reconversion"
+  },
+  {
+   "cle": "creer",
+   "libelle": "Je crée mon entreprise",
+   "pole": "Entreprises & dirigeants",
+   "page": "entreprises",
+   "ancre": "thematiques",
+   "titre": "Création d’entreprise",
+   "detail": "De l’idée au lancement : création d’entreprise (méthode C.R.E.A.) et audit de création, pour partir sur des bases solides.",
+   "seance": "diagnostic",
+   "sujet": "Création d’entreprise"
+  },
+  {
+   "cle": "diriger",
+   "libelle": "Je dirige une activité",
+   "pole": "Entreprises & dirigeants",
+   "page": "entreprises",
+   "ancre": "coachings",
+   "titre": "Coaching de dirigeant",
+   "detail": "3 à 10 séances autour d’objectifs définis : vision, pilotage, tarifs, clients, leadership. Bilan de dirigeant en 3 séances (V.I.P.©).",
+   "seance": "diagnostic",
+   "sujet": "Pilotage d’activité"
+  },
+  {
+   "cle": "equipe",
+   "libelle": "Je manage une équipe",
+   "pole": "Entreprises & dirigeants",
+   "page": "entreprises",
+   "ancre": "thematiques",
+   "titre": "Management et cohésion",
+   "detail": "Harmonie et cohésion d’équipe, analyse de pratiques, recrutement et intégration, gestion de conflits.",
+   "seance": "diagnostic",
+   "sujet": "Management / RH"
+  },
+  {
+   "cle": "equilibre",
+   "libelle": "Je veux retrouver l’équilibre",
+   "pole": "Bien-être & équilibre",
+   "page": "bien-etre",
+   "ancre": "objectifs",
+   "titre": "Coaching Équilibre",
+   "detail": "Des séances à la demande pour mieux vous connaître, apprivoiser le stress et équilibrer vos sphères de vie.",
+   "seance": "point-carriere",
+   "sujet": "Bien-être"
+  }
+ ]
+}
